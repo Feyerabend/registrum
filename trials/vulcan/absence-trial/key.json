@@ -1,0 +1,69 @@
+{
+ "kp699": {
+  "run": 2,
+  "arm": "act",
+  "rep": 1,
+  "model": "claude-opus-5"
+ },
+ "stf47": {
+  "run": 2,
+  "arm": "plain",
+  "rep": 2
+ },
+ "bgqt2": {
+  "run": 1,
+  "arm": "plain",
+  "rep": 1
+ },
+ "dqvj3": {
+  "run": 1,
+  "arm": "plain",
+  "rep": 2
+ },
+ "2wd9s": {
+  "run": 3,
+  "arm": "act",
+  "rep": 2
+ },
+ "3454j": {
+  "run": 3,
+  "arm": "act",
+  "rep": 1
+ },
+ "vw6b8": {
+  "run": 3,
+  "arm": "plain",
+  "rep": 1
+ },
+ "68h3x": {
+  "run": 2,
+  "arm": "plain",
+  "rep": 1
+ },
+ "49shq": {
+  "run": 3,
+  "arm": "plain",
+  "rep": 2
+ },
+ "2tjvw": {
+  "run": 1,
+  "arm": "act",
+  "rep": 2
+ },
+ "35x8v": {
+  "run": 2,
+  "arm": "act",
+  "rep": 2
+ },
+ "v8r5r": {
+  "run": 1,
+  "arm": "act",
+  "rep": 1
+ },
+ "wz7hk": {
+  "run": 2,
+  "arm": "act",
+  "rep": 1,
+  "replaces": "kp699"
+ }
+}

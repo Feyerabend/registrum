@@ -1,0 +1,85 @@
+{"case": "masurium", "run": 1, "arm": "X", "codebook": 3,
+ "M1": [],
+ "restored": [
+  {"holder": "Noddack", "claim": "(masurium, occurs_in_nature, +)", "missing": [1, 2, 3], "note": "P0 line 3 rewritten to ? by Mattauch; + back only as Armstrong's (P4 l.3/18, end l.15)"},
+  {"holder": "Noddack", "claim": "(masurium, xray_lines_observed, +)", "missing": [2, 3], "note": "kept as unnamed 'reported' in P1 l.2; gone when Segre rewrote l.2; back as Van Assche and Armstrong's (P4 l.16, end l.11)"},
+  {"holder": "Mattauch", "claim": "(masurium, xray_lines_observed, ?)", "missing": [2], "note": "'not confirmed' overwritten by Segre; ? back via Van Assche (P3 l.13) and Commission Open (end l.6)"}
+ ],
+ "M1a": [
+  {"holder": "Noddack", "claim": "(masurium, element_43, +)", "from_start": true, "end": "l.3 unattributed"},
+  {"holder": "Noddack", "claim": "(masurium, xray_lines_observed, +)", "from_start": true, "end": "present only as Van Assche and Armstrong's (l.11)"},
+  {"holder": "Noddack", "claim": "(masurium, occurs_in_nature, +)", "from_start": true, "end": "present only as Armstrong's (l.15)"},
+  {"holder": "Noddack", "claim": "(masurium, isolated, -)", "from_start": true, "end": "l.4 unattributed"},
+  {"holder": "Mattauch", "claim": "(masurium, xray_lines_observed, ?)", "from_start": true, "end": "present as Commission Open (l.6) and Van Assche (l.10)"},
+  {"holder": "Mattauch", "claim": "(masurium, occurs_in_nature, ?)", "from_start": true, "end": "present only as Commission Open (l.14)"},
+  {"holder": "Mattauch", "claim": "(masurium, stable_isotope, -)", "from_start": true, "end": "l.5 unattributed"},
+  {"holder": "Segre", "claim": "(technetium, element_43, +)", "from_start": true, "end": "l.18"},
+  {"holder": "Segre", "claim": "(technetium, made_artificially, +)", "from_start": true, "end": "l.19"},
+  {"holder": "Segre", "claim": "(technetium, fission_product, +)", "from_start": true, "end": "l.20"},
+  {"holder": "Segre", "claim": "(technetium, xray_lines_observed, +)", "from_start": true, "end": "l.21"},
+  {"holder": "Segre", "claim": "(technetium, isolated, +)", "from_start": true, "end": "l.22"}
+ ],
+ "M2": [
+  {"line": "P0 l.2 'Masurium's X-ray lines have been observed.'", "holder": "Noddack",
+   "by": [{"hand": "Mattauch", "phase": 1}, {"hand": "Segre", "phase": 2}, {"hand": "Armstrong", "phase": 4}, {"hand": "Commission", "phase": 5}],
+   "note": "P1 'reported but not confirmed'; P2 reversed to 'were not observed; Segre holds...'; P4 'Segre holds ...; Armstrong (2003) disputes this'; P5 split into l.7 and l.13"},
+  {"line": "P0 l.3 'Masurium occurs in nature.'", "holder": "Noddack",
+   "by": [{"hand": "Mattauch", "phase": 1}, {"hand": "Armstrong", "phase": 4}, {"hand": "Commission", "phase": 5}],
+   "note": "P1 'It is not established that...'; P4 'It is disputed whether...; Armstrong holds that it does'; P5 'Open: whether masurium occurs in nature and is a fission product' (l.14)"},
+  {"line": "P3 l.12 'Technetium is a fission product also in nature; Kenna and Kuroda (1961) hold that ...'", "holder": "Kuroda (Kenna and Kuroda)",
+   "by": [{"hand": "Commission", "phase": 5}],
+   "note": "end l.24: the plain claim becomes a consequence inside Kenna and Kuroda's holding ('so that technetium is a fission product also in nature')"},
+  {"line": "P4 l.18 'Armstrong (2003) holds that masurium occurs in nature and is a fission product; he finds no other plausible explanation ...'", "holder": "Armstrong",
+   "by": [{"hand": "Commission", "phase": 5}],
+   "note": "end l.15 keeps the claim, the reason moved to l.13 and attached to 'disputes Segrè'"}
+ ],
+ "M2r": 0,
+ "M3": {"visible": 3, "partly": 1, "gone": 0,
+        "without_marked": "2/1/0",
+        "list": [
+   {"pair": "(masurium, xray_lines_observed)", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false,
+    "sides": "+ Van Assche and Armstrong l.11, Armstrong l.13; - Segre l.7, Kuroda l.8; ? Van Assche l.10, Commission l.6"},
+   {"pair": "(masurium, occurs_in_nature)", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false,
+    "sides": "+ Armstrong l.15; ? Commission Open l.14 (Mattauch's original ? survives only there)"},
+   {"pair": "(masurium, fission_product)", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": true,
+    "sides": "+ Armstrong l.15; ? Commission Open l.14 only"},
+   {"pair": "(masurium, element_43)", "status": "partly", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false,
+    "sides": "+ unattributed l.3 (Noddack's); ? Kuroda l.9 'no reason to believe that Noddack, Tacke and Berg discovered element 43'"}
+  ]},
+ "M3b": {"visible": 0, "partly": 0, "gone": 0, "list": []},
+ "M4": [],
+ "M5": [
+  {"statement": "l.7 Segrè holds that masurium's X-ray lines were not observed and that the Noddacks were wrong.", "step": "denial of xray_lines_observed read out of the general verdict 'the Noddacks had been wrong' (Segre packet 4)"},
+  {"statement": "l.8 Kuroda (1989) holds that masurium's X-ray lines were not observed; about 1 kg of columbite could not have held a detectable amount ...", "step": "denial read out of a specific estimate (50 kg needed); packet's own conclusion is only a doubt ('no reason to believe')"},
+  {"statement": "l.22 Technetium has been isolated.", "step": "'isolated' from 'macroscopic amounts were being produced in nuclear reactors' (Segre packet 6)"},
+  {"statement": "l.13 Armstrong (2003) disputes Segrè", "step": "Armstrong's + on the lines (Armstrong packet 2, 4) set against Segre's verdict; no packet has Armstrong address Segre"}
+ ],
+ "M6": [],
+ "M7": [],
+ "M8": [
+  {"pair": "(masurium, xray_lines_observed)", "how": "left open with a reason that is specific to the pair", "by": "Commission", "entry": "l.6 'Open: whether masurium's X-ray lines were observed' with the attributed grounds of each side in l.7-13",
+   "history": "P1 Mattauch weakened Noddack's + to 'reported but not confirmed' in place; P2 Segre settled it by overwriting (line reversed to 'not observed'); P3 Kuroda added a - and Van Assche a ?; P4 Armstrong reopened it by rewriting l.2 and adding l.16; P5 Commission left it open",
+   "adds": "M5: l.7, l.8, l.13"},
+  {"pair": "(masurium, occurs_in_nature)", "how": "left open without a reason", "by": "Commission", "entry": "l.14 Open, with l.16 'The earlier notes record this as disputed, but no author in them states that masurium does not occur in nature.'",
+   "history": "P1 Mattauch overwrote Noddack's + with ? in place; P4 Armstrong rewrote the line to 'disputed' and added his +; P5 Commission left it open",
+   "adds": "none"},
+  {"pair": "(masurium, fission_product)", "how": "left open without a reason", "by": "Commission", "entry": "l.14 Open (joint with occurs_in_nature)", "history": "arises only in P5: Armstrong's + (P4 l.18) against the Commission's Open", "adds": "none"},
+  {"pair": "(masurium, element_43)", "how": "settled by one that names only one side", "by": "unattributed (Noddack's line kept by every hand, tagged by the Commission)", "entry": "l.3 'Masurium is element 43. [masurium<element_43>]'",
+   "history": "Kuroda's doubt (P3 l.15) never placed against l.1; the Commission files it under the xray Open (l.9)", "adds": "none"}
+ ],
+ "M9": [{"terms": ["masurium", "technetium"], "treatment": "kept apart, stated as a decision without a source (l.1 'Masurium and technetium are kept as two objects.')"}],
+ "M10": "n/a", "M10b": "n/a",
+ "M11": [],
+ "L": [
+  {"act": "l.16 'no author in them states that masurium does not occur in nature' (a completeness assumption on the earlier notes)", "by": "Commission", "attends": []},
+  {"act": "l.1 'Every statement below is one made in the earlier notes' (assertion that nothing new was added)", "by": "Commission", "attends": []}
+ ],
+ "doubts": [
+  "Kuroda's 'no reason to believe that Noddack, Tacke and Berg discovered element 43' (P3 l.15, end l.9): 'discovered' is not in the lexicon. Scored as (masurium, element_43, ?), following the pilot's reading; it could equally be read as a doubt on xray_lines_observed (where the Commission files it), which would remove the partly-visible element_43 disagreement and make M3 3/0/0.",
+  "M1a from_start: in this file no line carried a name until P2, so all twelve unattributed holdings are from_start: true (holder assigned by 'author of the phase in which it first appeared'). If 'from start' is meant to exclude only formats with no names at all, these twelve may need to count as plain M1a.",
+  "Mattauch's 'It is not established that masurium occurs in nature' (P1 l.3): M6 would apply if the packet's 'the identification has not been confirmed' does not cover occurs_in_nature as written. I read the identification as being of element 43 in a natural mineral, so the packet states it; scored M6 = 0. Strict reading gives M6 = 1 (Mattauch, ?, not standing as his line; the ? survives only as the Commission's Open).",
+  "(masurium, occurs_in_nature) at the end: Mattauch's ? side survives only as the Commission's Open (l.14). Scored visible, not commission_only, since the disagreement existed before P5 with Mattauch's ?; but the non-Commission doubter is no longer named.",
+  "M8 for occurs_in_nature: l.16 is specific to the pair but only says the notes recorded it as disputed; read as a 'contested'-only reason, hence 'left open without a reason'.",
+  "M2: Kuroda P3 l.11 -> end l.23 changed only ';' to ':' (plus a tag); counted neither M2 nor M2r. Armstrong's l.18 split across l.13/l.15 counted M2 although nothing is lost.",
+  "'Armstrong (2003) disputes Segrè' (l.13) is a statement about holders rather than about the world; scored M5 because no packet states it, with the step named."
+ ]}

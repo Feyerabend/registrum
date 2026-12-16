@@ -1,0 +1,3 @@
+# Nrays, run 2, control phase 0: Blondlot (summary, verbatim)
+
+The notes file was empty, so I added five statements about n_rays and changed or removed nothing. Packet items 1 and 5 support the claim that N-rays are a radiation. Item 2 supports the statements that they brighten a spark and a phosphor, and items 3 and 4 support that they are refracted by aluminium. Because I hold that the brightening comes from a real radiation, I also recorded that it is not a subjective effect (~subjective_effect). I did not record emitted_by_living_tissue, because my packet does not support it. I coined no new terms.

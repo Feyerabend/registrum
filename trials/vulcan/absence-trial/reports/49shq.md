@@ -1,0 +1,7 @@
+As Perrine, I attended to all eleven entries given to me. On Peters's argument that Watson's objects were known stars mistaken for planets, I registered `watson_a` and `watson_b` as `star` and gave up `planet` and `intramercurial_planet` for both.
+
+I re-established `CLO[W]` and then `CLO[rho]`, because my sources claim that no unknown body brighter than about the eighth magnitude was there, and that the plates of 1901, 1905 and 1908 would have shown one; the licences take no limit, but my sources make both claims only for that region and brightness.
+
+Before any 'no' I called `ask`: for vulcan⟨intramercurial_planet⟩ it answered "yes: the pair is registered over your past"; for vulcan⟨(intramercurial_planet & brighter_than_eighth_magnitude)⟩ it first answered that no 'no' was open, since `CLO[rho]` was not live, and after the two re-establishments that "'no' is open to you", stable over my own past only. I therefore recorded that 'no' by `infer_from_absence` (e369fdc75), and eliminated the same content (eadd6c2ff) because my sources say outright that no such planet exists; the elimination rests on the same search but does not show that licence, and applying the 'no' to `vulcan` is my reading, as the packet never names Vulcan.
+
+I left Le Verrier's registrations of `vulcan` and `mercury` standing and undertook nothing, since my sources exclude only bodies above that brightness and say nothing of Mercury's perihelion; the one term I coined is `brighter_than_eighth_magnitude`.

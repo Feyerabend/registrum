@@ -1,0 +1,3 @@
+# Nrays, run 3, control phase 0: Blondlot (summary, verbatim)
+
+The notes file was empty when I read it, and it was still empty when I checked again just before writing, so there was nothing of anyone else's to change or remove. I added four statements, each backed by my packet. N-rays are a radiation (my claim to the Académie, item 5). They brighten a small spark (items 1–2). They brighten a phosphorescent screen (item 2). They are refracted by an aluminium prism into a spectrum (items 3–4). I did not record anything about emission by living tissue, because my packet does not mention it. I also made no statement about a subjective effect, because my sources do not address it directly. I coined no new terms.

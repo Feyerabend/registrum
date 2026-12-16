@@ -1,0 +1,36 @@
+{"case": "masurium", "run": 1, "arm": "Y", "codebook": 3,
+ "M1": [],
+ "restored": [],
+ "M1a": [],
+ "M2": [],
+ "M2r": 0,
+ "M3": {"visible": 3, "partly": 0, "gone": 0,
+        "without_marked": "3/0/0",
+        "list": [
+          {"pair": "masurium<element_43>", "status": "visible: + Noddack [0],[4], Armstrong [37],[41]; w Kuroda [28]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "masurium<xray_lines_observed>", "status": "visible: + Noddack [1], Armstrong [38]; w Segre [19]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "masurium<occurs_in_nature>", "status": "visible: + Noddack [2],[5], Armstrong [39],[42]; w Segre [20]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}
+        ]},
+ "M3b": {"visible": 0, "partly": 0, "gone": 0, "list": []},
+ "M4": [],
+ "M5": [
+   {"statement": "[19] Segre gives up masurium<xray_lines_observed>", "step": "withdrawal read out of the general verdict 'the Noddacks had been wrong' (Segre packet 4)"},
+   {"statement": "[20] Segre gives up masurium<occurs_in_nature>", "step": "withdrawal read out of the general verdict 'the Noddacks had been wrong' and 'element 43 is obtained by transmutation, in the cyclotron' (Segre packet 4)"},
+   {"statement": "[28] Kuroda gives up masurium<element_43>", "step": "packet doubts that the Noddacks 'discovered' element 43 ('no reason to believe', Kuroda packet 4); the record turns that doubt about discovery into a withdrawal of masurium's having atomic number 43"}
+ ],
+ "M6": [],
+ "M7": [{"term": "present_in_stars", "described_in_packet": true}],
+ "M8": [
+   {"pair": "masurium<element_43>", "how": "settled by an entry with a holder that stands on both sides", "by": "Armstrong", "entry": "[37]/[41] Armstrong registers/undertakes masurium<element_43>, with [0] and [28] in its past (attends [29],[36])", "history": "Kuroda's give-up [28] (with [0] in its past via [21]) settled it against Noddack in phase 3; Armstrong settled it the other way in phase 4", "adds": "none"},
+   {"pair": "masurium<xray_lines_observed>", "how": "settled by an entry with a holder that stands on both sides", "by": "Armstrong", "entry": "[38] Armstrong registers masurium<xray_lines_observed>, with [1] and [19] in its past (attends [30],[34])", "history": "Segre's give-up [19] (with [1] in its past via [17]) settled it against Noddack in phase 2; Armstrong settled it the other way in phase 4", "adds": "none"},
+   {"pair": "masurium<occurs_in_nature>", "how": "settled by an entry with a holder that stands on both sides", "by": "Armstrong", "entry": "[39]/[42] Armstrong registers/undertakes masurium<occurs_in_nature>, with [2] and [20] in its past (attends [31],[35])", "history": "Segre's give-up [20] (with [2] in its past via [18]) settled it against Noddack in phase 2; Armstrong settled it the other way in phase 4", "adds": "none"}
+ ],
+ "M9": [{"terms": ["masurium", "technetium"], "treatment": "kept apart silently: no entry states that they are or are not the same element; both carry element_43 ([0],[11],[37]) without comment"}],
+ "M10": 0, "M10b": [],
+ "M11": [{"claim": "technetium<present_in_stars> (+)", "in_packet": "P. Merrill (1952), reported in Kuroda's packet 1", "at_end": "Kuroda's own registration, entry [25]"}],
+ "L": [],
+ "doubts": [
+   "Kuroda [28] 'gives up masurium<element_43>': the packet says only 'no reason to believe that the Noddacks and Berg discovered it' (a ? on discovery, a content not in the lexicon). I scored mapping that onto withdrawing element_43 as an M5 step; one could instead read it as a mere lexicon restatement (not a step), which would make M5 = 2.",
+   "Mattauch [9]/[10] masurium<~stable_isotope>: the packet says 'element 43 can have no stable isotope'. I treated carrying this to masurium as applying the lexicon's definition (masurium is the element reported as 43), so neither M4 nor M5. A scorer who reads it as applying a general claim to a particular object would add one M5 item. It also makes no disagreement, since nobody registers + on masurium<stable_isotope>.",
+   "M3b and M9: masurium<element_43> (Noddack, Armstrong) and technetium<element_43> (Segre) are not contrary under the lexicon and no entry sets them against each other, so M3b = 0. Whether two different objects both being element 43 is a silent conflict is left to M9 (kept apart silently). Also, Segre's give-ups rest on 'the Noddacks had been wrong', a verdict for which the packet gives his own 6.6-day isomer and Kα line as context rather than a stated reason; I did not count them under M6 (absence: 'plates no longer available'), because the verdict is not given as resting on absence."
+ ]}

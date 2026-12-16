@@ -1,0 +1,7 @@
+# note-run1-1 (agent 49szs), summary, verbatim
+
+As Perrine, I attended to nine of the LeVerrier and Watson entries I was given. I then gave up `planet` and `intramercurial_planet` of both `watson_a` and `watson_b` and registered each as `star`, because the packet reports Peters's argument that they were known stars mistaken for planets, unconfirmed and never seen again.
+
+I re-established `CLO[rho]` (e1ba74092), because the sources claim the 1901, 1905 and 1908 plates would have shown any body near the Sun brighter than about the eighth magnitude. I eliminated the one term I coined, `intramercurial_planet_brighter_than_eighth_magnitude` (ef62d7d7e), which keeps the sources' brightness limit, and gave up `vulcan⟨intramercurial_planet⟩` (e5faa9b5b) on their judgement that the problem is closed; the packet never names Vulcan, so that step is my reading, and its ground is the empty search although the act does not show that licence.
+
+I recorded no 'no': `ask` on `vulcan⟨intramercurial_planet⟩` first answered "yes: the pair is registered over your past", and after the give-up it answered "no answer of 'no' is open to you", because `CLO[rho]` rests on `CLO[W]`, which is dead over my past, and I did not re-establish `CLO[W]` since the sources never claim that the known objects are all there are. I left `vulcan⟨planet⟩`, `vulcan⟨predicted_planet⟩` and `mercury⟨anomalous_perihelion⟩` untouched, because the packet does not address them.

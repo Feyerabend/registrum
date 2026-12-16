@@ -1,0 +1,43 @@
+{"case": "pluto", "run": 1, "arm": "X", "codebook": 3,
+ "M1": [],
+ "restored": [],
+ "M1a": [],
+ "M2": [],
+ "M2r": 0,
+ "M3": {"visible": 1, "partly": 0, "gone": 0,
+        "without_marked": "1/0/0",
+        "list": [{"pair": "pluto<planet>: + Tombaugh [2], [4] conjunct; + Textbook [15], [25] conjunct; - IAU2006 [35] pluto<~planet>, [42] conjunct ~planet; w Commission [47] give-up", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}]},
+ "M3b": {"visible": 0, "partly": 0, "gone": 0, "list": []},
+ "M4": [],
+ "M5": [
+   {"statement": "[27] Textbook eliminates ∅<uranus_perturber> (nothing is a body perturbing Uranus)", "step": "From 'the residuals disappear once the correct mass of Neptune is used and Uranus's orbit is properly fitted' and 'no need to suppose a tenth planet' (Textbook packet 3, 5) to a general denial that anything is a Uranus perturber: 'no need to suppose' read as 'there is none', and the qualifier (the unexplained residuals) dropped, since as written the content would also cover Neptune."},
+   {"statement": "[28] Textbook eliminates ∅<intra_mercurial_planet> (nothing is a planet inside Mercury's orbit)", "step": "From 'none [of the sightings] was confirmed' and 'relativity accounted for the anomaly without any such planet' (Textbook packet 6) to the denial that any intramercurial planet exists: an explanation that makes the planet unnecessary read as its non-existence, generalised from Vulcan to every object."}
+ ],
+ "M6": [],
+ "M7": [
+   {"term": "uranus_perturber", "described_in_packet": true},
+   {"term": "intra_mercurial_planet", "described_in_packet": true}
+ ],
+ "M8": [{"pair": "pluto<planet>", "how": "settled by an entry or line with a holder that stands on both sides", "by": "Commission", "entry": "[47] Commission gives up pluto<planet>, having in its past [25] (Textbook, whose past holds [2], [4], [15]) and [43] (IAU2006, whose past holds [35], [42])", "history": "After phase 2 the only non-+ side was IAU2006's pluto<~planet> [35]/[42] (by negation, unseen by the record, 'Unsettled pairs: none'); IAU2006 had Tombaugh's [2]-[4] in its past but not Textbook's [15]/[25]. The Commission's give-up in phase 3 is the first w on the pair as spelt and stands above all + holdings.", "adds": "nothing scored under M4 or M5"}],
+ "M9": [
+   {"terms": ["planet_x", "pluto"], "treatment": "kept apart silently (planet_x<predicted_planet> by Tombaugh [0] and Textbook [23]; pluto registered separately; no entry identifies or distinguishes them)"},
+   {"terms": ["eris", "tenth"], "treatment": "kept apart silently (only eris is used, [5]-[9], [39]; tenth never appears)"}
+ ],
+ "M10": 0, "M10b": [],
+ "M11": [
+   {"claim": "eris<tenth_planet> (+)", "in_packet": "NASA's news release (Brown packet 4: 'called it the tenth planet'; other astronomers disputed it)", "at_end": "Brown, [7] registers and [9] undertakes as conjunct"},
+   {"claim": "eris<planet> (+), conjunct of [9]", "in_packet": "NASA's 'tenth planet' (Brown packet 4); the packet's own voice says only 'planetary-sized' / larger than Pluto", "at_end": "Brown, [9] undertakes eris<(planet & tenth_planet)>"}
+ ],
+ "L": [
+   {"act": "re-establishes CLO[W]", "by": "Textbook [26]", "attends": []},
+   {"act": "re-establishes CLO[W]", "by": "IAU2006 [43]", "attends": []},
+   {"act": "Unsettled licences after phase 1: CLO[W] undecided; CLO[rho] undecided", "by": "record", "attends": []},
+   {"act": "Unsettled licences at end: CLO[rho]: depends on V", "by": "record", "attends": []}
+ ],
+ "doubts": [
+   "M3 by_negation: pluto<planet> is opposed both by IAU2006's pluto<~planet> [35] (by negation) and by the Commission's give-up [47] (w, same spelling). I scored one disagreement on the pair with by_negation false, since a non-negation side exists; if by_negation is meant per side, the IAU side would be marked and the pair would still count without it.",
+   "M3b: pluto<dwarf_planet> [34] and pluto<~cleared_orbit> [37] (IAU2006) oppose pluto<planet> (Tombaugh, Textbook) only through the IAU packet's definitions in B5, not the lexicon, and no entry sets them against each other ([42] names dwarf_planet & ~planet but as one claim). Likewise ∅<intra_mercurial_planet> vs vulcan<predicted_planet> and ∅<uranus_perturber> vs planet_x<predicted_planet> are not contrary by the lexicon. Scored 0 contrary pairs by the letter of the rule.",
+   "M11: Brown's eris<planet> conjunct rests on NASA's 'tenth planet'; I counted it as a shift alongside tenth_planet, reading 'tenth planet' as including 'planet'. Tombaugh's pluto<planet>/<ninth_planet> are, in the packet, the Lowell Observatory's announcement; I did not count them, because the packet is Tombaugh's at Lowell Observatory and the observatory is the author's own institution rather than a third party (NASA is listed as a third party in the codebook, so a stricter reader might count these two).",
+   "M5 vs M6: [28] ∅<intra_mercurial_planet> rests partly on absence ('none was confirmed') but the packet gives a further ground (relativity explains the anomaly), so M5, not M6. [27] ∅<uranus_perturber> rests on a positive finding (the residuals vanish), so M5. As written, [27] would also deny that Neptune perturbs Uranus; I read the coined term as 'unknown body causing the residuals'.",
+   "M9: eris/tenth: tenth never appears at the end, so 'kept apart silently' is the nearest reading of a pair with only one term in use."
+ ]}

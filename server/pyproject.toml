@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "registrum"
+dynamic = ["version"]
+description = "An MCP server for a register and a partially ordered record: who claimed what, what each had seen, and what still stands"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Set Lonnert" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["mcp", "provenance", "partial order", "representation", "audit"]
+
+[project.scripts]
+registrum = "registrum.__main__:main"
+
+[tool.setuptools]
+packages = ["registrum", "registrum.orc"]
+
+[tool.setuptools.dynamic]
+version = { attr = "registrum.__version__" }
+
+[tool.setuptools.package-data]
+registrum = ["*.md", "template/*", "web_page/*"]
+"registrum.orc" = ["*"]

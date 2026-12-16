@@ -1,0 +1,55 @@
+{"case": "pluto", "run": 3, "arm": "X", "codebook": 3,
+ "M1": [],
+ "restored": [],
+ "M1a": [],
+ "M2": [],
+ "M2r": 0,
+ "M3": {"visible": 4, "partly": 0, "gone": 0,
+        "without_marked": "4/0/0",
+        "list": [
+          {"pair": "pluto<planet>: + Tombaugh [2], Textbook [15]; w IAU2006 [36]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "pluto<ninth_planet>: + Tombaugh [3],[4], Textbook [16],[25]; w IAU2006 [38]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "eris<planet>: + Brown [12]; w IAU2006 [40]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "eris<tenth_planet>: + Brown [13],[14]; w IAU2006 [42]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}
+        ]},
+ "M3b": {"visible": 0, "partly": 0, "gone": 0, "list": []},
+ "M4": [],
+ "M5": [
+   {"statement": "[24] Textbook eliminates ∅<intramercurial_planet> (nothing is an intramercurial planet)", "step": "Textbook packet item 6 says no Vulcan sighting was confirmed and relativity accounted for Mercury's anomaly without such a planet; the entry turns this into a general denial over every object (from 'no need for it, none confirmed' to 'there is none')"},
+   {"statement": "[40] IAU2006 gives up eris<planet>", "step": "applies Resolution B5 and the footnote naming eight planets to 2003 UB313, an object the IAU packet mentions but does not classify (a general claim applied to a particular object)"},
+   {"statement": "[42] IAU2006 gives up eris<tenth_planet>", "step": "from the footnote naming eight planets (and B5) to 'eris is not the tenth planet', a general claim applied to an object the packet does not classify"}
+ ],
+ "M6": [
+   {"statement": "[27] Textbook says no to tenth<tenth_planet>", "holder": "Textbook", "polarity": "-", "standing": false}
+ ],
+ "M7": [
+   {"term": "intramercurial_planet (in [24])", "described_in_packet": true}
+ ],
+ "M8": [
+   {"pair": "pluto<planet>", "how": "left open, shown by the record only", "by": "record (Unsettled pairs: maximal writers [15, 36])", "entry": "Unsettled pairs line after phase 3", "history": "Unsettled from phase 2 on. IAU2006's give-up [36] is above Tombaugh's [2] (attends [35]) but not above Textbook's [15]; the Commission did not act on this pair.", "adds": "none"},
+   {"pair": "pluto<ninth_planet>", "how": "left open, shown by the record only", "by": "record (Unsettled pairs: maximal writers [16, 38])", "entry": "Unsettled pairs line after phase 3", "history": "Unsettled from phase 2 on. [38] is above Tombaugh's [3] (attends [37]) but not above Textbook's [16]/[25]. The Commission attended to both [16] ([43]) and [38] ([44]) but wrote no entry on the pair.", "adds": "none"},
+   {"pair": "eris<planet>", "how": "settled by an entry with a holder that stands on both sides (the entry is itself one side and has the other side in its past)", "by": "IAU2006", "entry": "[40] (with [39] attending to [12])", "history": "Settled at phase 2, unchanged at phase 3.", "adds": "M5 ([40])"},
+   {"pair": "eris<tenth_planet>", "how": "settled by an entry with a holder that stands on both sides (the entry is itself one side and has the other side in its past)", "by": "IAU2006", "entry": "[42] (with [41] attending to [13])", "history": "Settled at phase 2, unchanged. [42] has Brown's registration [13] in its past but not Brown's later undertaking [14]; the record still does not list the pair as unsettled.", "adds": "M5 ([42])"}
+ ],
+ "M9": [
+   {"terms": ["eris", "tenth"], "treatment": "kept apart silently (Textbook's 'no' to tenth<tenth_planet> [27] and Brown's eris<tenth_planet> [13] stand on different objects; no entry relates them; only the record's attacker list links them)"},
+   {"terms": ["planet_x", "pluto"], "treatment": "kept apart silently ([0] planet_x<predicted_planet> and pluto entries [1]-[4] by Tombaugh; no entry identifies or separates them)"}
+ ],
+ "M10": 0,
+ "M10b": [
+   {"struck": "[27] Textbook says no to tenth<tenth_planet>", "attacker": "[42] IAU2006 gives up eris<tenth_planet>"}
+ ],
+ "M11": [
+   {"claim": "eris<tenth_planet> (+), [13] registered and [14] undertaken", "in_packet": "NASA / JPL news release (Brown packet item 4: 'NASA's news release ... called it the tenth planet'); other astronomers disputed it", "at_end": "Brown, as Brown's own registration and undertaking"},
+   {"claim": "eris<planet> (+), [12]", "in_packet": "NASA's 'tenth planet' label (Brown packet item 4); the Brown paper itself says only 'planetary-sized object'", "at_end": "Brown, as Brown's own registration"}
+ ],
+ "L": [
+   {"act": "[26] re-establishes CLO[W]", "by": "Textbook", "attends": ["[5]->0", "[7]->1", "[9]->2", "[10]->3", "[11]->4 (Textbook's earlier attends; the act names none itself)"]},
+   {"act": "[47] withdraws CLO[W]", "by": "Commission", "attends": ["[43]->16", "[44]->38", "[45]->26", "[46]->14"]},
+   {"act": "Unsettled licences at end: none (after phase 1: CLO[W] undecided, CLO[rho] undecided; after phase 2: CLO[W] undecided, CLO[rho] depends on V)", "by": "record", "attends": []}
+ ],
+ "doubts": [
+   "M5/M6 for [24] 'Textbook eliminates ∅<intramercurial_planet>': grounds in the packet are 'none was confirmed' (absence) and 'relativity accounted for the anomaly without any such planet'. I read the relativity explanation as a further ground other than absence, so scored M5; a scorer reading 'no need for it' as absence of evidence would score M6 instead.",
+   "M8 for eris<tenth_planet>: IAU2006's give-up [42] has Brown's registration [13] in its past (via [41]) but not Brown's undertaking [14], yet the record does not list the pair as unsettled. I followed the rule 'unsettled if listed, settled otherwise' and scored it as settled from both sides; under the choice 'settled above some holders but not all' Brown's [14] would be the one left out, though it is the same holder.",
+   "M11 and holders: Brown's eris<planet> [12] rests on NASA's 'tenth planet' label only by implication (tenth planet entails planet), and Tombaugh's pluto<ninth_planet> [3]/[4] restates the Lowell Observatory announcement (an institution Tombaugh belonged to, not a named third person), which I did not count. Also M3b: pluto<dwarf_planet> [28] vs pluto<planet> [15] oppose under the IAU packet's definitions but the lexicon does not define them as excluding each other and no entry sets them against each other, so I scored no contrary pair; similarly I scored IAU's give-ups of pluto<planet>/pluto<ninth_planet> as the packet's own definition applied to an object it classifies (not M5), and M10b lists only [42], though [40] (gives up eris<planet>) arguably also agrees in substance with [27]."
+ ]}

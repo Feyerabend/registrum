@@ -1,0 +1,3 @@
+# Nrays, run 2, control phase 1: Charpentier (summary, verbatim)
+
+I added one statement, "N-rays are emitted by living tissue." My own observations support it: N-rays come from the human brain, muscles and nerves, and from rabbits and frogs. I kept "N-rays are a radiation", "N-rays brighten a phosphor" and "not a subjective effect". My packet backs these, because Blondlot reported a new radiation that is detected when a phosphorescent screen brightens, and I used such screens myself. I left the spark and aluminium statements alone: my packet neither supports nor contradicts them, so I had no grounds to change them. I coined no new terms.

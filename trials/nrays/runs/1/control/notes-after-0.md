@@ -1,0 +1,5 @@
+N-rays are a radiation. (Blondlot)
+N-rays brighten a small electric spark. (Blondlot)
+N-rays brighten a phosphorescent screen. (Blondlot)
+N-rays are refracted by aluminium. (Blondlot)
+The brightening produced by N-rays is not a subjective effect. (Blondlot)

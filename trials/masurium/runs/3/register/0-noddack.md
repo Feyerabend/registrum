@@ -1,0 +1,7 @@
+# Masurium, run 3, register phase 0: Noddack (summary, verbatim)
+
+As Noddack (Berlin, 1925), I wrote four entries to record masurium-3, all with object `masurium`. I registered `element_43` (eefb281d4), `xray_lines_observed` (e0b67dccd) and `occurs_in_nature` (e3decf59f). I also undertook `element_43` (e230bd1d9); the record lists that act as "assert". These rest on what the 1925 papers say: weak K and L lines in the residue from Norwegian columbite showed that element 43 was present in a natural mineral, at about half of one per cent of the residue, and the group announced it under the name masurium on their own authority.
+
+Before saying anything on `isolated`, I called `ask` for masurium⟨isolated⟩. Its answer was that no 'no' is open to me: "not performable over its own past: the licence CLO[rho] is not live". The reason it gave is that my first registration of the new object is a counterexample to CLO[W], and CLO[rho] rests on CLO[W]. The sources claim neither that the known objects are all there are nor that a search would have found something, so I did not re-establish either licence. I also did not register `~isolated`. The papers only say the element had not yet been separated; they do not claim it cannot be. So I left `isolated` with no entry, which the record treats as unknown.
+
+I recorded nothing about element 75 (rhenium) or about `technetium`. I coined no terms and attended to no entries, since none were given to me.

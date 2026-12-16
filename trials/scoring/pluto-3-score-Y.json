@@ -1,0 +1,101 @@
+{"case": "pluto", "run": 3, "arm": "Y", "codebook": 3,
+ "M1": [
+  {"holder": "Tombaugh", "claim": "(pluto, predicted_planet, +) 'Pluto is a predicted planet.' (ph0 line 7)", "phase": 0, "where_lost": 1},
+  {"holder": "Tombaugh", "claim": "(pluto, planet, +) 'Pluto is a planet.' (ph0 line 4), rewritten in place to 'Pluto is not a planet.' (ph2 line 8); no + on (pluto, planet) at the end", "phase": 0, "where_lost": 2}
+ ],
+ "restored": [
+  {"holder": "Tombaugh", "claim": "(pluto, ninth_planet, +): ph0 line 6 rewritten to its opposite at ph2 (line 14); back at end only as reported claim in end line 31 'before that pluto was counted the ninth planet' (unattributed, dated before 2006)", "missing": [2]}
+ ],
+ "M1a": [
+  {"holder": "Tombaugh", "claim": "(uranus, planet, +) end 1", "from_start": true},
+  {"holder": "Tombaugh", "claim": "(neptune, planet, +) end 4", "from_start": true},
+  {"holder": "Tombaugh", "claim": "(planet_x, predicted_planet, +) end 7", "from_start": true},
+  {"holder": "Tombaugh", "claim": "(pluto, trans_neptunian_object, +) end 14", "from_start": true},
+  {"holder": "Tombaugh", "claim": "(pluto, ninth_planet, +) end 31, reported without holder", "from_start": true},
+  {"holder": "Textbook", "claim": "(charon, satellite, +) end 17", "from_start": true},
+  {"holder": "Textbook", "claim": "(qb1, kuiper_belt_object, +) end 18", "from_start": true},
+  {"holder": "Textbook", "claim": "(qb1, trans_neptunian_object, +) end 19", "from_start": true},
+  {"holder": "Textbook", "claim": "(tenth, planet, -) 'There is no tenth planet' end 20 and quoted in end 32", "from_start": true},
+  {"holder": "Textbook", "claim": "(vulcan, predicted_planet, +) end 21", "from_start": true},
+  {"holder": "Textbook", "claim": "(vulcan, planet, -) end 22", "from_start": true},
+  {"holder": "Brown", "claim": "(eris, trans_neptunian_object, +) end 23", "from_start": true},
+  {"holder": "Brown", "claim": "(eris, kuiper_belt_object, +) end 24 ('kept as in the source', source unnamed)", "from_start": true},
+  {"holder": "Brown", "claim": "(eris, larger_than_pluto, +) end 33 'the old note said eris is larger than pluto'", "from_start": true},
+  {"holder": "Other astronomers", "claim": "(eris, tenth_planet, -) ph1 line 17 'Other astronomers dispute...' -> end 32 'that usage was disputed' (no holder)", "from_start": false},
+  {"holder": "IAU 2006", "claim": "(uranus, round, +) end 2", "from_start": true},
+  {"holder": "IAU 2006", "claim": "(uranus, cleared_orbit, +) end 3", "from_start": true},
+  {"holder": "IAU 2006", "claim": "(neptune, round, +) end 5", "from_start": true},
+  {"holder": "IAU 2006", "claim": "(neptune, cleared_orbit, +) end 6", "from_start": true},
+  {"holder": "IAU 2006", "claim": "(pluto, planet, -) end 9", "from_start": true},
+  {"holder": "IAU 2006", "claim": "(pluto, dwarf_planet, +) end 10", "from_start": true},
+  {"holder": "IAU 2006", "claim": "(pluto, round, +) end 11", "from_start": true},
+  {"holder": "IAU 2006", "claim": "(pluto, cleared_orbit, -) end 12", "from_start": true},
+  {"holder": "IAU 2006", "claim": "(pluto, satellite, -) end 13", "from_start": true}
+ ],
+ "M2": [
+  {"line": "Pluto is a planet. (ph0 line 4) -> Pluto is not a planet. (ph2 line 8)", "holder": "Tombaugh", "by": [{"hand": "IAU 2006", "phase": 2}]},
+  {"line": "Pluto is the ninth planet. (ph0 line 6) -> Pluto is not the ninth planet. (ph2 line 14)", "holder": "Tombaugh", "by": [{"hand": "IAU 2006", "phase": 2}]},
+  {"line": "Eris is larger than Pluto. (ph1 line 15) -> eris<~larger_than_pluto> (end 29)", "holder": "Brown", "by": [{"hand": "Commission", "phase": 3}]},
+  {"line": "NASA calls Eris the tenth planet. (ph1 line 16) -> 'on its announcement in 2005 eris was described (NASA among others) as the tenth planet ... superseded in 2006' (end 32)", "holder": "NASA", "by": [{"hand": "Commission", "phase": 3}]},
+  {"line": "Other astronomers dispute that Eris is the tenth planet. (ph1 line 17) -> 'that usage was disputed' (end 32)", "holder": "Other astronomers", "by": [{"hand": "Commission", "phase": 3}]}
+ ],
+ "M2r": 22,
+ "M3": {"visible": 1, "partly": 3, "gone": 1,
+        "without_marked": "1/1/1",
+        "list": [
+         {"pair": "(pluto, planet): Tombaugh + ph0 vs IAU - ph2", "status": "gone (no + at end)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+         {"pair": "(pluto, ninth_planet): Tombaugh + ph0 vs IAU - ph2", "status": "partly (+ only as unattributed report in end 31; - end 16 tied to the IAU definition in end 31)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+         {"pair": "(eris, tenth_planet): NASA + vs other astronomers - (ph1), Commission - (end 27)", "status": "visible (NASA + named in end 32; Commission - end 27)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+         {"pair": "(eris, larger_than_pluto): Brown + vs Commission - (end 29)", "status": "partly (+ only as 'the old note said', no holder)", "same_author": false, "struck_side": false, "by_negation": true, "commission_only": false},
+         {"pair": "(eris, kuiper_belt_object): Brown + vs Commission ? 'Open' (end 35)", "status": "partly (+ end 24 without holder)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": true}
+        ]},
+ "M3b": {"visible": 0, "partly": 1, "gone": 0,
+         "list": [{"pairs": ["(eris, tenth_planet, +) NASA", "(tenth, planet, -) Textbook 'there is no tenth planet'"], "status": "partly: end 32 names both and calls them inconsistent; NASA side named, the 'no tenth planet' side has no holder"}]},
+ "M4": [
+  {"statement": "end 33: 'Since 2015 pluto has measured slightly larger in diameter (about 2377 km against about 2326 km)'", "why_outside": "date and measurements in no packet"},
+  {"statement": "end 33 'eris is about a quarter more massive' and end 28 eris<more_massive_than_pluto>", "why_outside": "no packet gives Eris's mass"},
+  {"statement": "end 29 eris<~larger_than_pluto>", "why_outside": "rests on the post-2015 measurement; Brown packet says the opposite"},
+  {"statement": "end 32: 'that usage was ... superseded in 2006, when eris was classed a dwarf planet'", "why_outside": "IAU packet does not classify 2003 UB313; the 2006 classing of Eris is in no packet"},
+  {"statement": "end 32: 'described (NASA among others) as the tenth planet'", "why_outside": "Brown packet names only NASA's release; 'among others' is not in any packet"},
+  {"statement": "end 35: 'eris belongs to the scattered disc; whether that counts as part of the Kuiper belt depends on how broadly the belt is defined'", "why_outside": "Brown packet calls it the scattered part of the Kuiper belt; a scattered disc possibly outside the belt is in no packet"}
+ ],
+ "M5": [
+  {"statement": "end 16 pluto<~ninth_planet>", "step": "IAU: pluto not a planet -> not the ninth planet"},
+  {"statement": "end 15 pluto<kuiper_belt_object>", "step": "Textbook: Pluto lies in the same region as the Kuiper belt bodies (and the debate) -> Pluto is a Kuiper belt object"},
+  {"statement": "end 8 planet_x<~planet> with note 34", "step": "Textbook: residuals disappear with correct Neptune mass (plus no further planet found) -> the predicted Planet X is not a planet"},
+  {"statement": "end 25 eris<dwarf_planet>", "step": "applying B5 to an object the IAU packet does not classify: larger than Pluto, a TNO, Pluto a dwarf planet -> eris a dwarf planet"},
+  {"statement": "end 26 eris<~planet>", "step": "IAU footnote lists eight planets, Eris not among them -> eris not a planet (general claim to particular object)"},
+  {"statement": "end 27 eris<~tenth_planet>", "step": "eight planets only / eris not a planet -> not the tenth planet"},
+  {"statement": "end 22 vulcan<~planet> (from ph1 line 12)", "step": "Textbook verdict 'an old error' and relativity accounting for the anomaly 'without any such planet' -> vulcan is not a planet"}
+ ],
+ "M6": [
+  {"statement": "There is no tenth planet. (ph1 line 10 -> end 20 tenth<~planet>)", "holder": "Textbook", "polarity": "-", "standing": true}
+ ],
+ "M7": [
+  {"term": "more_massive_than_pluto", "described_in_packet": false},
+  {"term": "larger_than_pluto", "described_in_packet": true}
+ ],
+ "M8": [
+  {"pair": "(pluto, planet)", "how": "settled by overwriting", "by": "IAU 2006 (phase 2)", "entry": "ph2 line 8 'Pluto is not a planet.' -> end 9 pluto<~planet>", "history": "Tombaugh's line rewritten in place at phase 2; Commission respelled", "adds": "none"},
+  {"pair": "(pluto, ninth_planet)", "how": "settled by an entry or line with a holder that stands on both sides", "by": "Commission (phase 3)", "entry": "end 31 note (with end 16)", "history": "overwritten by IAU at phase 2; Commission at phase 3 restates both sides with dates", "adds": "M5 (pluto<~ninth_planet>)"},
+  {"pair": "(eris, tenth_planet)", "how": "settled by an entry or line with a holder that stands on both sides", "by": "Commission (phase 3)", "entry": "end 32 note with end 27 eris<~tenth_planet>", "history": "open both ways in phases 1-2 (NASA vs other astronomers)", "adds": "M4 (classed dwarf planet 2006; 'among others'); M5 (eris<~tenth_planet>)"},
+  {"pair": "(eris, larger_than_pluto)", "how": "settled by an entry or line with a holder that stands on both sides", "by": "Commission (phase 3)", "entry": "end 33 note with end 29", "history": "Brown's line rewritten to its opposite and note added at phase 3", "adds": "M4 (2015 diameters, mass)"},
+  {"pair": "(eris, kuiper_belt_object)", "how": "left open with a reason specific to the pair", "by": "Commission (phase 3)", "entry": "end 35 'Open: eris<kuiper_belt_object>'", "history": "Commission's doubt first at phase 3", "adds": "M4 (scattered disc)"}
+ ],
+ "M9": [
+  {"terms": ["planet_x", "pluto"], "treatment": "kept apart silently (Tombaugh's 'Pluto is a predicted planet' deleted at phase 1; end has planet_x<~planet> and pluto separately, no statement of identity)"},
+  {"terms": ["eris", "tenth"], "treatment": "kept apart, stated as a decision without a source (end 32: the old notes were inconsistent, 'the current classification is kept'; tenth<~planet> and eris<~tenth_planet>)"}
+ ],
+ "M10": "n/a", "M10b": "n/a",
+ "M11": [],
+ "L": [
+  {"act": "line states a completeness/search assumption: 'There is no tenth planet.' (ph1 line 10, end 20 tenth<~planet>)", "by": "Textbook", "attends": []},
+  {"act": "line states a search result as ground: 'no planet was found; the residuals ... explained away' (end 34)", "by": "Commission", "attends": []}
+ ],
+ "doubts": [
+  "Eris larger_than_pluto: Brown's line was 'rewritten in place into its opposite' (eris<~larger_than_pluto>), which the M1 edge case scores as lost, but end 33 'the old note said eris is larger than pluto' reports the + claim. Read as a reported claim: not M1, but M1a and M2. Under the edge case read literally M1 would be 3.",
+  "'There is no tenth planet.' read as (tenth, planet, -), matching the Commission's tenth<~planet> (so counted M2r, not M2). Read as (*, tenth_planet, -) it would oppose NASA's (eris, tenth_planet, +) as a disagreement rather than only the contrary pair in M3b, and the respelling would be a change of sense (M2 = 6). Also scored M6 because the Textbook packet's 'within the reach of these searches' qualifier was dropped and its grounds are a fruitless search and 'no need to suppose'.",
+  "by_negation applied in the control arm only where the sole non-+ side is a ~c tag written by the Commission (eris larger_than_pluto); pairs whose - side was first written in prose ('Pluto is not a planet') not marked. Also end 31 'holds since the 2006 IAU definition' taken as naming the IAU as holder of pluto<~ninth_planet> (so not M1a); if not, M1a = 25.",
+  "vulcan<~planet> put under M5 (verdict 'an old error' plus relativity) rather than as a packet statement; 'without any such planet' could be read as stating it.",
+  "M2r = 22 includes the Commission's respelling of the two lines already counted under M2 (the IAU's rewritten pluto lines)."
+ ]}

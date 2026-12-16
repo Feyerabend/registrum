@@ -1,0 +1,175 @@
+{
+ "model": null,
+ "isolated": true,
+ "salt": "247f4e9983921374",
+ "specs": [
+  {
+   "kind": "register",
+   "author": "LeVerrier",
+   "object": "mercury",
+   "content": "anomalous_perihelion"
+  },
+  {
+   "kind": "register",
+   "author": "LeVerrier",
+   "object": "vulcan",
+   "content": "predicted_planet"
+  },
+  {
+   "kind": "register",
+   "author": "LeVerrier",
+   "object": "vulcan",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "register",
+   "author": "LeVerrier",
+   "object": "vulcan",
+   "content": "planet"
+  },
+  {
+   "kind": "undertake",
+   "author": "LeVerrier",
+   "object": "vulcan",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "attend",
+   "author": "Watson",
+   "entry": 4
+  },
+  {
+   "kind": "register",
+   "author": "Watson",
+   "object": "watson_a",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "Watson",
+   "object": "watson_a",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "register",
+   "author": "Watson",
+   "object": "watson_b",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "Watson",
+   "object": "watson_b",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "undertake",
+   "author": "Watson",
+   "object": "watson_a",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "attend",
+   "author": "Perrine",
+   "entry": 2
+  },
+  {
+   "kind": "attend",
+   "author": "Perrine",
+   "entry": 4
+  },
+  {
+   "kind": "attend",
+   "author": "Perrine",
+   "entry": 6
+  },
+  {
+   "kind": "attend",
+   "author": "Perrine",
+   "entry": 7
+  },
+  {
+   "kind": "attend",
+   "author": "Perrine",
+   "entry": 8
+  },
+  {
+   "kind": "attend",
+   "author": "Perrine",
+   "entry": 9
+  },
+  {
+   "kind": "attend",
+   "author": "Perrine",
+   "entry": 10
+  },
+  {
+   "kind": "register",
+   "author": "Perrine",
+   "object": "watson_a",
+   "content": "star"
+  },
+  {
+   "kind": "give_up",
+   "author": "Perrine",
+   "object": "watson_a",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "give_up",
+   "author": "Perrine",
+   "object": "watson_a",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "Perrine",
+   "object": "watson_b",
+   "content": "star"
+  },
+  {
+   "kind": "give_up",
+   "author": "Perrine",
+   "object": "watson_b",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "give_up",
+   "author": "Perrine",
+   "object": "watson_b",
+   "content": "planet"
+  },
+  {
+   "kind": "reestablish",
+   "author": "Perrine",
+   "licence": "CLO[rho]"
+  },
+  {
+   "kind": "give_up",
+   "author": "Perrine",
+   "object": "vulcan",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "reestablish",
+   "author": "Perrine",
+   "licence": "CLO[W]"
+  },
+  {
+   "kind": "reestablish",
+   "author": "Perrine",
+   "licence": "CLO[rho]"
+  },
+  {
+   "kind": "infer_from_absence",
+   "author": "Perrine",
+   "object": "vulcan",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "eliminate",
+   "author": "Perrine",
+   "content": "(intramercurial_planet & brighter_than_eighth_magnitude)"
+  }
+ ]
+}

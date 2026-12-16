@@ -1,0 +1,7 @@
+# Masurium, run 2, register phase 0: Noddack (summary, verbatim)
+
+I worked as Noddack (Berlin, 1925) on record masurium-2, using only the repr-mcp CLI. My first batch of calls failed at the shell, so nothing was written then. On the retry I wrote five entries:
+- registered masurium⟨element_43⟩ (e572e088c), masurium⟨xray_lines_observed⟩ (ea86a7c1f) and masurium⟨occurs_in_nature⟩ (e4030321b)
+- undertook masurium⟨element_43⟩ (eaac369e4) and masurium⟨occurs_in_nature⟩ (e828aa7c3)
+
+Summary (as Noddack): I registered that masurium is element 43, that its X-ray lines were observed, and that it occurs in nature. Our sources support each of these: Berg's spectrum of the residue from Norwegian columbite showed weak K and L lines, and we took them as evidence that element 43 was present in a natural mineral. I also undertook element_43 and occurs_in_nature, because in 1925 we announced the discovery and named the element on our own authority. We had not separated a weighable amount, so I asked about masurium⟨isolated⟩ before recording any 'no'. The register answered that no 'no' is open to me, because the licence CLO[rho] is not live. It rests on CLO[W], and my first registration of masurium had exhibited a counterexample to CLO[W]. Our sources do not claim that the known objects are all there are, so I re-established nothing and recorded nothing about isolation. I recorded nothing about element 75 or about technetium, and I coined no terms.

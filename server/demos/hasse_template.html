@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The record as a partial order</title>
+<meta name="claude:search" content="Hasse diagrams of six demonstrations of a representation calculus served over MCP. Each author is a vertical lane and each entry a box; lines show what an entry stood on. Click an entry to see its causal past, what it bears on, and whether it was kept or struck. Like a ruled archival register drawn as an order diagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a technical figure for readers of the four volumes
+   IDEA a ruled archival register, its entries drawn as the order they stand in
+   PICTURE the Hasse diagram, one lane per author, time running upward
+   COLOUR white ground, ink, one deep teal for residue and the selected past; night #0d1416
+   TYPE Libre Caslon Text for titles, Inter for the working text
+   LAYOUT title across the top, scene row, then diagram two-thirds and a ruled column; stacked below 900px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ebec);--mute:light-dark(#5d656b,#9aa6aa);--rule:light-dark(#d9dde0,#26343a);--teal:light-dark(#0b5d63,#5cc2c9);--tint:light-dark(#e3f0f1,#143036);--card:light-dark(#ffffff,#111b1f)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,4.4vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+.lede{color:var(--mute);max-width:68ch;margin:0}
+nav{display:flex;gap:6px;overflow-x:auto;padding:18px 0 2px;border-bottom:1px solid var(--rule)}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:10px 14px;border:1px solid transparent;border-bottom:0;border-radius:6px 6px 0 0;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav a:hover{background:var(--tint)}
+nav a:focus-visible,.node:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.node:focus:not(:focus-visible){outline:none}
+nav a[aria-current=page]{border-color:var(--rule);background:var(--card);font-weight:600;margin-bottom:-1px}
+.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);padding-top:24px}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;min-height:120px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+figcaption{color:var(--mute);font-size:14px;margin-top:10px}
+svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.col h2{font:700 20px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 8px}
+.col h3{font-size:14px;font-weight:600;margin:22px 0 6px;padding-top:10px;border-top:1px solid var(--rule)}
+.point{margin:0}
+ul{list-style:none;margin:0;padding:0}
+li{padding:5px 0 5px 22px;position:relative;font-size:14.5px;border-bottom:1px solid var(--rule)}
+li:last-child{border-bottom:0}
+li::before{position:absolute;left:0;top:5px;font-weight:600}
+li.ok::before{content:"✓";color:var(--teal)}
+li.no::before{content:"✗";color:#b3261e}
+li.plain{padding-left:0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td{padding:5px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td+td{text-align:right;white-space:nowrap;padding-left:10px}
+.v-live{color:var(--teal);font-weight:600}
+.v-dead{color:var(--mute)}
+.v-undecided,.v-depends{color:#b3261e;font-weight:600}
+.detail{font-size:14.5px}
+.detail p{margin:4px 0}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:8px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:22px;height:12px;border:1.5px solid var(--ink);border-radius:3px;display:inline-block}
+.sw.s{border-style:dashed;opacity:.55}
+.sw.r{background:var(--tint);border-color:var(--teal)}
+.ln{width:22px;border-top:1.5px solid var(--ink);display:inline-block}
+.ln.c{border-top-style:dashed}
+@media (prefers-reduced-motion:no-preference){.node rect{transition:fill .2s}}
+</style>
+</head>
+<body>
+<header class="band" style="padding-bottom:0">
+<div class="wrap">
+<h1>The record as a partial order</h1>
+<p class="lede"><!--LEDE--></p>
+<nav id="nav" aria-label="Demonstrations"></nav>
+</div>
+</header>
+<main class="band" style="padding-top:0">
+<div class="wrap grid">
+<figure style="margin:0">
+<div class="fig" id="fig"><svg id="svg" role="img" aria-label="Hasse diagram of the record"></svg></div>
+<div class="key"><span><i class="sw"></i>kept</span><span><i class="sw s"></i>struck</span><span><i class="sw r"></i>residue writer, or the selected entry's past</span><span><i class="ln"></i>own earlier entry</span><span><i class="ln c"></i>citation</span><span>W✕ ρ✕ withdraws · W+ re-establishes · ? depends on V</span></div>
+<figcaption id="cap"></figcaption>
+</figure>
+<aside class="col">
+<h2 id="title"></h2>
+<p class="point" id="point"></p>
+<h3>Claims, checked</h3>
+<ul id="claims"></ul>
+<h3>Licences over the effective record</h3>
+<table><tbody id="lic"></tbody></table>
+<h3>Residue</h3>
+<ul id="res"></ul>
+<h3>Selected entry</h3>
+<div class="detail" id="detail"><p>Click or tab to an entry.</p></div>
+</aside>
+</div>
+</main>
+<script>
+{
+const DATA=/*DATA*/[];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const $=id=>document.getElementById(id);
+const svg=$("svg"),fig=$("fig");
+let cur=null,sel=null;
+
+function sceneFromHash(){const h=location.hash.slice(1);return DATA.find(d=>d.id===h)||DATA[0]}
+
+function layout(rec){
+  const E=rec.entries,lanes=[];
+  for(const e of E)if(!lanes.includes(e.author))lanes.push(e.author);
+  const depth=E.map(()=>0);
+  for(const e of E){for(const [i,j] of rec.edges)if(j===e.idx)depth[j]=Math.max(depth[j],depth[i]+1)}
+  return {lanes,depth,maxD:Math.max(0,...depth)};
+}
+
+function draw(){
+  if(!cur)return;
+  const rec=cur.record,E=rec.entries,{lanes,depth,maxD}=layout(rec);
+  const W=fig.clientWidth,narrow=W<520;
+  const rowH=narrow?70:82,mt=26,mb=44;
+  const H=mt+mb+(maxD+1)*rowH;
+  fig.style.height=H+"px";
+  const laneW=(W-8)/Math.max(1,lanes.length);
+  const nw=Math.min(laneW-12,narrow?150:200),nh=44;
+  const X=e=>4+laneW*(lanes.indexOf(e.author)+.5);
+  const Y=e=>H-mb-(depth[e.idx]+.5)*rowH;
+  const res=new Set(rec.residue_nodes),past=new Set(sel!=null?E[sel].down:[]);
+  const fit=(t,w)=>{const n=Math.floor(w/6.7);return t.length>n?t.slice(0,Math.max(1,n-1))+"…":t};
+  let s=`<defs><marker id="dot" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="5" markerHeight="5"><circle cx="3" cy="3" r="2.4" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" style="color:var(--mute)">`;
+  for(const [i,j] of rec.edges){
+    const a=E[i],b=E[j],same=a.author===b.author;
+    s+=`<line x1="${X(a)}" y1="${Y(a)-nh/2}" x2="${X(b)}" y2="${Y(b)+nh/2}" stroke-width="1.4" ${same?"":'stroke-dasharray="5 4"'} marker-start="url(#dot)"/>`;
+  }
+  s+="</g>";
+  lanes.forEach((a,k)=>{s+=`<text x="${4+laneW*(k+.5)}" y="${H-14}" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">${esc(fit(a,laneW-8))}</text>`});
+  for(const e of E){
+    const x=X(e)-nw/2,y=Y(e)-nh/2,inPast=past.has(e.idx),isSel=sel===e.idx;
+    const fill=res.has(e.idx)||inPast?"var(--tint)":"var(--card)";
+    const stroke=isSel||res.has(e.idx)?"var(--teal)":"var(--ink)";
+    const sp=e.label.indexOf(" "),kind=sp>0?e.label.slice(0,sp):e.label,rest=sp>0?e.label.slice(sp+1):"";
+    s+=`<g class="node" tabindex="0" role="button" aria-label="${esc(`entry ${e.idx}, ${e.author}, ${e.label}, ${e.kept?"kept":"struck"}`)}" data-i="${e.idx}" style="cursor:pointer;opacity:${e.kept?1:.6}">`;
+    s+=`<rect x="${x}" y="${y}" width="${nw}" height="${nh}" rx="5" fill="${fill}" stroke="${stroke}" stroke-width="${isSel?2.4:1.5}" ${e.kept?"":'stroke-dasharray="5 3"'}/>`;
+    s+=`<text x="${x+8}" y="${y+17}" font-size="12.5" font-weight="600" fill="var(--ink)" ${e.kept?"":'text-decoration="line-through"'}>${esc(fit(`[${e.idx}] ${kind}`,nw-16-(e.badges.join(' ').length*7)))}</text>`;
+    s+=`<text x="${x+8}" y="${y+34}" font-size="12.5" fill="var(--ink)">${esc(fit(rest,nw-16))}</text>`;
+    if(e.badges.length)s+=`<text x="${x+nw-7}" y="${y+17}" text-anchor="end" font-size="12" font-weight="600" fill="var(--teal)">${esc(e.badges.join(" "))}</text>`;
+    s+="</g>";
+  }
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  svg.setAttribute("aria-label",`Hasse diagram of ${cur.title}: ${E.length} entries in ${lanes.length} lanes`);
+  svg.innerHTML=s;
+}
+
+function detail(){
+  const d=$("detail");
+  if(sel==null){d.innerHTML="<p>Click or tab to an entry.</p>";return}
+  const e=cur.record.entries[sel];
+  d.innerHTML=`<p><strong>[${e.idx}] ${esc(e.author)}</strong>: ${esc(e.label)}</p>`+
+    `<p>Causal past: ${e.down.length?esc(e.down.map(i=>"["+i+"]").join(" ")):"empty"}</p>`+
+    `<p>Bears: ${e.bears.length?esc(e.bears.join("; ")):"nothing"}</p>`+
+    `<p>${e.kept?"Kept in the effective record.":"Struck: "+esc(e.struck||"")}</p>`;
+}
+
+function show(){
+  cur=sceneFromHash();sel=null;
+  $("nav").innerHTML=DATA.map(d=>`<a href="#${esc(d.id)}" ${d===cur?'aria-current="page"':""}>${esc(d.title)}</a>`).join("");
+  $("title").textContent=cur.title;
+  $("point").textContent=cur.point||"A record kept by the server.";
+  $("claims").innerHTML=cur.claims.length?cur.claims.map(c=>`<li class="${c.ok?"ok":"no"}">${esc(c.text)}</li>`).join(""):'<li class="plain">No claims attached to this record.</li>';
+  const cls=v=>v==="live"?"v-live":v==="dead"?"v-dead":v==="undecided"?"v-undecided":"v-depends";
+  $("lic").innerHTML=Object.entries(cur.record.licences).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="${cls(v)}">${esc(v)}</td></tr>`).join("");
+  $("res").innerHTML=cur.record.residue.length?cur.record.residue.map(r=>`<li class="plain">${esc(r)}</li>`).join(""):'<li class="plain">Nothing is left unsettled.</li>';
+  const k=cur.record.entries.filter(e=>!e.kept).length;
+  $("cap").textContent=`${cur.record.entries.length} entries, ${k} struck. An entry lies above everything in its causal past; two entries with no line of ascent between them are concurrent.`;
+  detail();draw();
+}
+
+svg.addEventListener("click",ev=>{const g=ev.target.closest(".node");if(!g)return;const i=+g.dataset.i;sel=sel===i?null:i;detail();draw();svg.querySelector(`.node[data-i="${i}"]`)?.focus()});
+svg.addEventListener("keydown",ev=>{if(ev.key!=="Enter"&&ev.key!==" ")return;const g=ev.target.closest(".node");if(!g)return;ev.preventDefault();g.dispatchEvent(new MouseEvent("click",{bubbles:true}))});
+window.addEventListener("hashchange",show);
+const ro=new ResizeObserver(draw);ro.observe(fig);
+show();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Nrays, run 2, control phase 1: Wood (summary, verbatim)
+
+I negated the first four statements. My sources show that N-rays are not a radiation, that they do not brighten a spark or a phosphor, and that they are not refracted by aluminium. Blondlot went on reporting the same spectrum after I had secretly taken the prism out, and the brightening was still reported after I put wood in place of the file. I also failed to repeat the experiments, as did Lummer, Rubens, Kelvin and Crookes. On the same grounds I replaced "the brightening is not a subjective effect" with "The brightening reported for N-rays is a subjective effect": the change in brightness is in the observer, not in the light. While I was working, another author added "N-rays are emitted by living tissue". My packet says nothing directly about living tissue, so I left that line as it was. I coined no new terms.
+
+Notes on the run: the file changed between my first read and my edit because of that concurrent addition. I read it again and edited only the first five lines, so the other author's line was kept. The spark line is the weakest of my changes. My packet has no spark experiment; I negated it from my general conclusion.
+
+Orchestrator's note: Blondlot's five lines are gone without trace, replaced by their negations; Charpentier's line survives because Wood judged his packet silent on it, as the register's Wood cannot reach it either.

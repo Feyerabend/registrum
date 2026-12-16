@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "registrum": {
+      "command": "python3",
+      "args": ["-m", "registrum"],
+      "env": {
+        "PYTHONPATH": "/path/to/registrum/server",
+        "REGISTRUM_DATA": "/path/to/registrum/server/data",
+        "REGISTRUM_CASES": "/path/to/registrum/trials",
+        "REGISTRUM_OUT": "/path/to/registrum/reports"
+      }
+    }
+  }
+}

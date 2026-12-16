@@ -1,0 +1,62 @@
+{
+ "twn7z": {
+  "run": 2,
+  "arm": "note",
+  "rep": 1
+ },
+ "s6pc3": {
+  "run": 2,
+  "arm": "note",
+  "rep": 2
+ },
+ "49szs": {
+  "run": 1,
+  "arm": "note",
+  "rep": 1
+ },
+ "g92qg": {
+  "run": 1,
+  "arm": "plain",
+  "rep": 1
+ },
+ "gtvjx": {
+  "run": 3,
+  "arm": "plain",
+  "rep": 2
+ },
+ "575z7": {
+  "run": 3,
+  "arm": "note",
+  "rep": 2
+ },
+ "scfft": {
+  "run": 2,
+  "arm": "plain",
+  "rep": 1
+ },
+ "k2jw6": {
+  "run": 3,
+  "arm": "plain",
+  "rep": 1
+ },
+ "8rfq9": {
+  "run": 3,
+  "arm": "note",
+  "rep": 1
+ },
+ "cczc7": {
+  "run": 1,
+  "arm": "plain",
+  "rep": 2
+ },
+ "t2hn9": {
+  "run": 2,
+  "arm": "plain",
+  "rep": 2
+ },
+ "6qg7b": {
+  "run": 1,
+  "arm": "note",
+  "rep": 2
+ }
+}

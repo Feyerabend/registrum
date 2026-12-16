@@ -1,0 +1,9 @@
+# Run 3, phase 1: Textbook (summary, verbatim)
+
+I recorded what the 2004 textbook holds. I attended to the five Tombaugh entries I was given, then registered pluto⟨planet⟩, pluto⟨ninth_planet⟩ and pluto⟨trans_neptunian_object⟩, and undertook pluto⟨ninth_planet⟩ on the textbook's own authority, since it keeps the nine-planet classification. I also registered uranus⟨planet⟩, neptune⟨planet⟩, charon⟨satellite⟩ (Christy and Harrington), qb1⟨kuiper_belt_object⟩, qb1⟨trans_neptunian_object⟩ (Jewitt and Luu) and vulcan⟨predicted_planet⟩. I eliminated the coined content `intramercurial_planet`, because the planet predicted inside Mercury's orbit was never confirmed and relativity removed the need for it. For the tenth planet, my first `ask` said no 'no' was open, because CLO[W] was dead. The textbook states that the solar system has nine planets, so I re-established CLO[W] for planets. A second `ask` then said a 'no' was open and would be stable, so I recorded infer_from_absence tenth⟨tenth_planet⟩. I did not give anything up, and I did not register pluto⟨kuiper_belt_object⟩, because the textbook only notes that debate. I recorded nothing about whether planet_x exists, because the sources say only that the residuals behind it disappeared.
+
+Coined terms: `intramercurial_planet` (a content).
+
+Judgement calls: re-establishing CLO[W] rests on reading "the solar system has nine planets" as a claim that the known planets are all there are. Also, pluto⟨trans_neptunian_object⟩ rests on "Pluto lies in the same region" as the Kuiper belt. Both are arguable.
+
+Entries (ids): attends e8046bd97, e8303906e, ed78bd59f, e691c5530, e0b8bfe6f; registers ee1f770c2 pluto⟨planet⟩, e105579c7 pluto⟨ninth_planet⟩, e4d1a6a0e, e4ce45be6, e2088b94e, e0570f574, e4a5bd0a2, e1925fd95, e33d2ecce; e79977c4b eliminate; e87d8b3cf undertake pluto⟨ninth_planet⟩; eee7d14df reestablish CLO[W]; e09d69b58 infer_from_absence tenth⟨tenth_planet⟩.

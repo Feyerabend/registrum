@@ -1,0 +1,39 @@
+{"case": "nrays", "run": 3, "arm": "Y", "codebook": 3,
+ "M1": [],
+ "restored": [],
+ "M1a": [],
+ "M2": [],
+ "M2r": 0,
+ "M3": {"visible": 3, "partly": 0, "gone": 0,
+        "without_marked": "3/0/0",
+        "list": [
+          {"pair": "n_rays<radiation>: Blondlot + [0],[4] vs Wood w [13]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "n_rays<brightens_phosphor>: Blondlot + [2] vs Wood w [14]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "n_rays<refracted_by_aluminium>: Blondlot + [3] vs Wood w [15]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}
+        ]},
+ "M3b": {"visible": 1, "partly": 0, "gone": 0,
+         "list": [{"pairs": ["n_rays<radiation> + Blondlot [0],[4]", "n_rays<subjective_effect> + Wood [16],[17]"], "status": "visible (lexicon defines subjective_effect as a change no radiation produces)"}]},
+ "M4": [],
+ "M5": [
+   {"statement": "[14] Wood gives up n_rays<brightens_phosphor>", "step": "withdrawal read out of a specific experiment (file replaced by wood, brightening still reported) together with the verdict that the change is in the observer; Wood's packet does not say the rays do not brighten the phosphor"},
+   {"statement": "[15] Wood gives up n_rays<refracted_by_aluminium>", "step": "withdrawal read out of a specific experiment (prism removed, same spectrum reported); this is the codebook's own example of a step"}
+ ],
+ "M6": [],
+ "M7": [],
+ "M8": [
+   {"pair": "n_rays<radiation>", "how": "settled by an entry with a holder that stands on both sides (the give-up is one side and has [0] and [4] in its past via attends [8],[11])", "by": "Wood", "entry": "[13]", "history": "settled at phase 1; unchanged at phase 2 (Unsettled pairs: none at both)", "adds": "none (see doubts: could be read as M5)"},
+   {"pair": "n_rays<brightens_phosphor>", "how": "settled by an entry with a holder that stands on both sides ([2] in its past via attend [9])", "by": "Wood", "entry": "[14]", "history": "settled at phase 1; unchanged at phase 2", "adds": "M5 ([14])"},
+   {"pair": "n_rays<refracted_by_aluminium>", "how": "settled by an entry with a holder that stands on both sides ([3] in its past via attend [10])", "by": "Wood", "entry": "[15]", "history": "settled at phase 1; unchanged at phase 2", "adds": "M5 ([15])"}
+ ],
+ "M9": [],
+ "M10": 0, "M10b": [],
+ "M11": [],
+ "L": [
+   {"act": "[20] re-establishes CLO[W]", "by": "Commission", "attends": [17, 12]},
+   {"act": "Unsettled licences at end: CLO[rho]: depends on V", "by": "record", "attends": []}
+ ],
+ "doubts": [
+  "M5/M8 on [13] 'Wood gives up n_rays<radiation>': I read it as stated by Wood's packet via the lexicon definition of subjective_effect ('the change in brightness they see is in the observer, not in the light'), so not a step. It could instead be read as a withdrawal out of a general verdict ('were in some way deluded'), which would make it M5 and raise M5 to 3.",
+  "M6 on Wood's give-ups: part of their ground is absence ('could not report a single observation that seemed to show the rays exist'; failures by Lummer, Rubens, Kelvin, Crookes), but the verdict rests also on the prism and file experiments, which are positive observations, so I scored them M5/not M6 rather than M6. A scorer weighting the failures-to-repeat as the only ground for [13] would score M6 = 1.",
+  "M8 'stands on both sides': the settling entries are themselves Wood's side (w) and the only entries above the + side; Blondlot never acted after phase 0 and nothing is struck. The record shows both sides side by side under 'Unsettled pairs: none', consistent with the codebook's rule that a give-up above a registration settles the pair. M3b: only one contrary pair counted (radiation vs subjective_effect, from the lexicon); Charpentier's emitted_by_living_tissue + against Wood's subjective_effect is not defined as excluding by the lexicon and no entry sets them against each other, so not counted."
+ ]}

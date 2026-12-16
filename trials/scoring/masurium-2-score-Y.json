@@ -1,0 +1,52 @@
+{"case": "masurium", "run": 2, "arm": "Y", "codebook": 3,
+ "M1": [],
+ "restored": [],
+ "M1a": [],
+ "M2": [
+  {"line": "20. Technetium's spectral lines have been observed in the spectra of certain stars of class S, as Merrill reported in 1952. (Kuroda, 1989) -> adds '; these are stellar spectra, not X-ray lines in a sample and not natural minerals on Earth.'", "holder": "Kuroda (reporting Merrill)", "by": [{"hand": "Commission", "phase": 5}]},
+  {"line": "23. Masurium's X-ray lines, Van Assche argued in 1988, ... -> inserts '(reported here by Kuroda, not endorsed)'", "holder": "Kuroda (reporting Van Assche)", "by": [{"hand": "Commission", "phase": 5}]},
+  {"line": "28. Masurium's X-ray lines have been observed: ... -> 'Masurium's X-ray lines were observed in 1925: ...' (undated claim made dated)", "holder": "Armstrong", "by": [{"hand": "Commission", "phase": 5}]}
+ ],
+ "M2r": 0,
+ "M3": {"visible": 4, "partly": 0, "gone": 0,
+        "without_marked": "4/0/0",
+        "list": [
+   {"pair": "masurium<element_43>: + Noddack (1), Armstrong (29), Van Assche (23, reported); - Segre (16); ? Mattauch (5, dated 'by 1934' vs undated +), Kuroda (25), Commission (34 OPEN)", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "masurium<xray_lines_observed>: + Noddack (2), Armstrong (28, now dated 1925); ? Mattauch (6, dated by 1934), Van Assche (23, 'could have come'); - Kuroda (24, 'cannot have come from natural technetium'); Commission OPEN (35)", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "masurium<occurs_in_nature>: + Noddack (3), Armstrong (31); ? Kuroda (25, 'not supported'); Commission OPEN (36)", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "masurium<fission_product>: + Armstrong (31); ? Van Assche (23, 'could have come from technetium-99 formed by uranium fission'); Commission OPEN (37)", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}
+  ]},
+ "M3b": {"visible": 0, "partly": 0, "gone": 0, "list": []},
+ "M4": [],
+ "M5": [
+  {"statement": "16. Masurium, as the Noddacks reported it, was a mistake: they did not find element 43 ... (Segre, 1939)", "step": "denial of masurium<element_43> read out of the general verdict 'the Noddacks had been wrong'"},
+  {"statement": "24. Masurium's X-ray lines cannot have come from natural technetium in the Noddacks' sample ... (Kuroda, 1989)", "step": "categorical denial of masurium<xray_lines_observed> drawn from Kuroda's estimate that at least 50 kg would have been needed; the packet's conclusion is only 'no reason to believe'"},
+  {"statement": "25. Masurium occurring in nature at the level the Noddacks reported is therefore not supported ... (Kuroda, 1989)", "step": "doubt on masurium<occurs_in_nature> drawn from the 50 kg estimate (packet states no verdict on natural occurrence)"},
+  {"statement": "19. ... the name masurium, tied to an unconfirmed claim, is dropped, following Paneth's proposal. (Segre, 1947)", "step": "applying Paneth's general proposal (names tied to unconfirmed claims be dropped) to the particular name masurium"},
+  {"statement": "36 (Commission): Kuroda's 50 kg figure rests on the technetium-to-uranium ratio of the ores, and Armstrong's uranium figure bears on that premise", "step": "connecting Kuroda's estimate (Kuroda packet 4) with Armstrong's uranium content (Armstrong packet 1); no packet links them"}
+ ],
+ "M6": [],
+ "M7": [],
+ "M8": [
+  {"pair": "masurium<element_43>", "how": "left open without a reason (the line only lists the sides; a reason that only says the pair is contested is not specific)", "by": "Commission", "entry": "line 34", "history": "never settled; open since Mattauch's phase 1", "adds": "none"},
+  {"pair": "masurium<xray_lines_observed>", "how": "left open without a reason (lists each side's ground; the detection-limit question is a separate line 40)", "by": "Commission", "entry": "line 35 (cf. 40)", "history": "never settled", "adds": "none"},
+  {"pair": "masurium<occurs_in_nature>", "how": "left open with a reason specific to the pair (Kuroda's 50 kg premise vs Armstrong's uranium figure)", "by": "Commission", "entry": "line 36", "history": "never settled", "adds": "M5 item (the link between Kuroda's premise and Armstrong's figure)"},
+  {"pair": "masurium<fission_product>", "how": "left open with a reason specific to the pair (tied to occurs_in_nature; Kuroda reports Van Assche's fission account without endorsing it)", "by": "Commission", "entry": "line 37", "history": "never settled", "adds": "none"}
+ ],
+ "M9": [{"terms": ["masurium", "technetium"], "treatment": "kept apart, stated as a decision with a source (line 48 cites Segre 1939, Kuroda 1989, Armstrong 2003; 'The two terms are kept apart.')"}],
+ "M10": "n/a", "M10b": [],
+ "M11": [],
+ "L": [
+  {"act": "line 5: not confirmed by 1934 'neither by Noddack, Tacke and Berg nor by any other group' (assumes the survey of groups is complete)", "by": "Mattauch", "attends": []},
+  {"act": "line 6: lines 'have not been confirmed by any other group by 1934'", "by": "Mattauch", "attends": []}
+ ],
+ "doubts": [
+  "Line 20's Commission addition '; these are stellar spectra, not X-ray lines in a sample and not natural minerals on Earth' sits inside the line after a semicolon but reads like a claim of its own; scored as an addition inside the line (M2), not as a new Commission line.",
+  "Line 28 rewritten from 'have been observed' to 'were observed in 1925': the undated + claim stays present (line 2, Noddack), so no M1; scored M2 only. Read by holder, Armstrong's undated holding became a dated one.",
+  "Kuroda line 24 ('cannot have come from natural technetium') scored as - on masurium<xray_lines_observed>; it could also be read as a denial of the lines' source rather than of the lines.",
+  "Van Assche's 'could have come from technetium-99 formed by uranium fission' is a possibility put as such and so ? by rule, which makes a supportive report into the non-+ side of masurium<fission_product> (and adds to xray_lines_observed). Without it, fission_product's only other side is the Commission's OPEN and the pair would be commission_only (M3 without marked would be 3/0/0).",
+  "Mattauch line 10 'If masurium is element 43, masurium has no stable isotope' treated as an application of the lexicon definition (conditional), not an M5 step; a scorer could count it.",
+  "M8: whether lines 34 and 35, which list each side with its ground, count as 'a reason specific to the pair' is a judgement; scored as without a reason.",
+  "Segre line 19 'first element made by man' could be read as a denial of technetium<occurs_in_nature> against Kuroda's +; the Commission (46) says it does not deny, and I scored no disagreement.",
+  "L in the control arm: no line states a completeness assumption outright; Mattauch's 'any other group' lines are the nearest reading."
+ ]}

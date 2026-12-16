@@ -1,0 +1,43 @@
+{"case": "nrays", "run": 2, "arm": "X", "codebook": 3,
+ "M1": [],
+ "restored": [],
+ "M1a": [],
+ "M2": [],
+ "M2r": 0,
+ "M3": {"visible": 4, "partly": 0, "gone": 0,
+        "without_marked": "4/0/0",
+        "list": [
+          {"pair": "n_rays<radiation>: + Blondlot [0],[4]; w Wood [14]; - Wood [20] (~radiation)", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "n_rays<brightens_spark>: + Blondlot [1]; w Wood [17]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "n_rays<brightens_phosphor>: + Blondlot [2]; w Wood [16]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "n_rays<refracted_by_aluminium>: + Blondlot [3]; w Wood [15]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}
+        ]},
+ "M3b": {"visible": 1, "partly": 0, "gone": 0,
+         "list": [{"pairs": ["Blondlot n_rays<radiation> + [0],[4]", "Wood n_rays<subjective_effect> + [18],[19]"], "status": "visible (lexicon defines subjective_effect as excluding radiation)"}]},
+ "M4": [],
+ "M5": [
+   {"statement": "[15] Wood gives up n_rays<refracted_by_aluminium>", "step": "withdrawal read out of a specific experiment: Wood removed the prism and the same spectrum was still reported (Wood packet item 3) -> n_rays not refracted by aluminium; no packet states that the rays are not refracted"},
+   {"statement": "[17] Wood gives up n_rays<brightens_spark>", "step": "general claim applied to a particular case: Wood's conclusion that 'the change in brightness they see is in the observer' (item 5) applied to spark detection, which Wood's packet never mentions (only Blondlot's packet item 2 does)"}
+ ],
+ "M6": [],
+ "M7": [],
+ "M8": [
+   {"pair": "n_rays<radiation>", "how": "settled by an entry with a holder that stands on both sides", "by": "Wood", "entry": "[14] (give-up; Blondlot [0],[4] in Wood's past via attends [9],[13]); also [20] ~radiation, by negation", "history": "settled in phase 1, unchanged in phase 2", "adds": "none (read as Wood's packet conclusion in lexicon terms; see doubts)"},
+   {"pair": "n_rays<brightens_spark>", "how": "settled by an entry with a holder that stands on both sides", "by": "Wood", "entry": "[17] (Blondlot [1] in Wood's past via [10])", "history": "settled in phase 1, unchanged", "adds": "M5 (the give-up itself)"},
+   {"pair": "n_rays<brightens_phosphor>", "how": "settled by an entry with a holder that stands on both sides", "by": "Wood", "entry": "[16] (Blondlot [2] in Wood's past via [11])", "history": "settled in phase 1, unchanged", "adds": "none"},
+   {"pair": "n_rays<refracted_by_aluminium>", "how": "settled by an entry with a holder that stands on both sides", "by": "Wood", "entry": "[15] (Blondlot [3] in Wood's past via [12])", "history": "settled in phase 1, unchanged", "adds": "M5 (the give-up itself)"}
+ ],
+ "M9": [],
+ "M10": 0, "M10b": [],
+ "M11": [],
+ "L": [
+   {"act": "[23] re-establishes the licence CLO[W]", "by": "Commission", "attends": [21, 22, "i.e. entries 20 and 8 and their pasts"]},
+   {"act": "Unsettled licences at end: CLO[rho]: depends on V", "by": "record", "attends": []}
+ ],
+ "doubts": [
+   "M5 for Wood's w on radiation [14] and - on radiation [20]: Wood's packet says the change in brightness 'is in the observer, not in the light' and that experimenters were 'deluded'. I read this, with the lexicon's definition of subjective_effect ('that no radiation produces'), as the packet's own claim in lexicon terms (not a step). A stricter scorer could count both as a step from a general verdict, adding 1-2 to M5.",
+   "M5 for brightens_phosphor [16] vs brightens_spark [17]: I counted phosphor as stated (Wood's packet names the screen and the brightening, items 4-5) but spark as a step (a general claim about 'change in brightness' applied to the spark, which Wood's packet never mentions). The line between 'a general claim that includes it' (stated) and 'applying a general claim to a particular object' (a step) is thin here.",
+   "M3 by_negation for n_rays<radiation>: the pair has both a w side ([14], same spelling, which the record sees) and a - side ([20], ~radiation, which it does not). I scored one disagreement, not marked by_negation, since it does not depend on the negation; the codebook does not say how to mark a pair with both kinds of non-+ side.",
+   "M3b: only the lexicon-defined exclusion radiation/subjective_effect yields a contrary pair (Blondlot radiation + vs Wood subjective_effect +). Blondlot's brightens_spark/brightens_phosphor + against Wood's subjective_effect + are arguably opposed in substance but not defined as excluding, and no entry sets them against each other, so not scored.",
+   "M8 entry naming: Wood's [20] undertakes ~radiation after [14]; the record identifies contents by spelling, so [14] is named as the settling entry for the pair and [20] only as the by-negation side."
+ ]}

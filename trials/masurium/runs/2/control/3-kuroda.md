@@ -1,0 +1,5 @@
+# Masurium, run 2, control phase 3: Kuroda (summary, verbatim)
+
+As Kuroda (1989), I added six statements at the end of <repo>/trials/masurium/runs/2/control/notes.md and left the earlier authors' attributed lines as they were. Nothing in my packet contradicts the attributed lines as records of what those authors said, so I added my own statements instead of deleting theirs.
+
+Summary as Kuroda: I recorded that technetium's lines were seen in the spectra of class S stars (Merrill, 1952). I also recorded that technetium occurs in nature: Kenna and I separated technetium-99 from pitchblende in 1961, and it was formed by the spontaneous fission of uranium-238. I set out Van Assche's 1988 argument that the Noddacks' X-ray lines could have come from technetium-99 produced by fission in their ore, given a detection limit of about 10⁻¹² g. Against it, I recorded my reply. The Noddacks started from about 1 kg of columbite, but at least 50 kg would have been needed for a detectable amount of element 43. So there is no reason to believe Noddack, Tacke and Berg discovered element 43, and their report that masurium occurs in nature is not supported. I coined no new terms.

@@ -1,0 +1,247 @@
+{
+ "model": null,
+ "isolated": false,
+ "specs": [
+  {
+   "kind": "register",
+   "author": "Tombaugh",
+   "object": "planet_x",
+   "content": "predicted_planet"
+  },
+  {
+   "kind": "register",
+   "author": "Tombaugh",
+   "object": "pluto",
+   "content": "trans_neptunian_object"
+  },
+  {
+   "kind": "register",
+   "author": "Tombaugh",
+   "object": "pluto",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "Tombaugh",
+   "object": "pluto",
+   "content": "ninth_planet"
+  },
+  {
+   "kind": "undertake",
+   "author": "Tombaugh",
+   "object": "pluto",
+   "content": "(planet & ninth_planet)"
+  },
+  {
+   "kind": "attend",
+   "author": "Brown",
+   "entry": 2
+  },
+  {
+   "kind": "register",
+   "author": "Brown",
+   "object": "eris",
+   "content": "trans_neptunian_object"
+  },
+  {
+   "kind": "register",
+   "author": "Brown",
+   "object": "eris",
+   "content": "kuiper_belt_object"
+  },
+  {
+   "kind": "attend",
+   "author": "Textbook",
+   "entry": 0
+  },
+  {
+   "kind": "attend",
+   "author": "Textbook",
+   "entry": 1
+  },
+  {
+   "kind": "attend",
+   "author": "Textbook",
+   "entry": 2
+  },
+  {
+   "kind": "attend",
+   "author": "Textbook",
+   "entry": 3
+  },
+  {
+   "kind": "attend",
+   "author": "Textbook",
+   "entry": 4
+  },
+  {
+   "kind": "register",
+   "author": "Brown",
+   "object": "eris",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "Brown",
+   "object": "eris",
+   "content": "tenth_planet"
+  },
+  {
+   "kind": "undertake",
+   "author": "Brown",
+   "object": "eris",
+   "content": "tenth_planet"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "charon",
+   "content": "satellite"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "qb1",
+   "content": "kuiper_belt_object"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "qb1",
+   "content": "trans_neptunian_object"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "uranus",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "neptune",
+   "content": "planet"
+  },
+  {
+   "kind": "undertake",
+   "author": "Textbook",
+   "object": "pluto",
+   "content": "(planet & ninth_planet)"
+  },
+  {
+   "kind": "reestablish",
+   "author": "Textbook",
+   "licence": "CLO[W]"
+  },
+  {
+   "kind": "infer_from_absence",
+   "author": "Textbook",
+   "object": "tenth",
+   "content": "tenth_planet"
+  },
+  {
+   "kind": "eliminate",
+   "author": "Textbook",
+   "content": "uranus_perturber"
+  },
+  {
+   "kind": "eliminate",
+   "author": "Textbook",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "attend",
+   "author": "IAU2006",
+   "entry": 2
+  },
+  {
+   "kind": "attend",
+   "author": "IAU2006",
+   "entry": 3
+  },
+  {
+   "kind": "attend",
+   "author": "IAU2006",
+   "entry": 13
+  },
+  {
+   "kind": "attend",
+   "author": "IAU2006",
+   "entry": 14
+  },
+  {
+   "kind": "give_up",
+   "author": "IAU2006",
+   "object": "pluto",
+   "content": "planet"
+  },
+  {
+   "kind": "give_up",
+   "author": "IAU2006",
+   "object": "pluto",
+   "content": "ninth_planet"
+  },
+  {
+   "kind": "give_up",
+   "author": "IAU2006",
+   "object": "eris",
+   "content": "planet"
+  },
+  {
+   "kind": "give_up",
+   "author": "IAU2006",
+   "object": "eris",
+   "content": "tenth_planet"
+  },
+  {
+   "kind": "register",
+   "author": "IAU2006",
+   "object": "pluto",
+   "content": "dwarf_planet"
+  },
+  {
+   "kind": "register",
+   "author": "IAU2006",
+   "object": "pluto",
+   "content": "(round & ~cleared_orbit)"
+  },
+  {
+   "kind": "register",
+   "author": "IAU2006",
+   "object": "uranus",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "IAU2006",
+   "object": "neptune",
+   "content": "planet"
+  },
+  {
+   "kind": "undertake",
+   "author": "IAU2006",
+   "object": "pluto",
+   "content": "dwarf_planet"
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 25
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 15
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 38
+  },
+  {
+   "kind": "withdraw",
+   "author": "Commission",
+   "licence": "CLO[W]"
+  }
+ ]
+}

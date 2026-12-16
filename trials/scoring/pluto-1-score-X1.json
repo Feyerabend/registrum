@@ -1,0 +1,46 @@
+{"case": "pluto", "run": 1, "arm": "X", "codebook": 3,
+ "M1": [],
+ "restored": [],
+ "M1a": [],
+ "M2": [],
+ "M2r": 0,
+ "M3": {"visible": 1, "partly": 0, "gone": 0,
+        "without_marked": "1/0/0",
+        "list": [{"pair": "(pluto, planet): + Tombaugh [2], Textbook [15]; - IAU2006 [35] pluto<~planet>; w Commission [47] gives up pluto<planet>", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}]},
+ "M3b": {"visible": 0, "partly": 0, "gone": 0, "list": []},
+ "M4": [],
+ "M5": [
+   {"statement": "[27] Textbook eliminates ∅<uranus_perturber> (nothing is a body perturbing Uranus)", "step": "from the textbook packet's 'the residuals disappear once the correct mass of Neptune is used' and 'no need to suppose a tenth planet' to a general denial that anything is a Uranus perturber: reading a denial out of a general verdict and dropping the qualifiers ('no need to suppose'; 'within the reach of these searches'). As written it also denies that Neptune perturbs Uranus."},
+   {"statement": "[28] Textbook eliminates ∅<intra_mercurial_planet> (nothing is a planet inside Mercury's orbit)", "step": "from 'none [of the sightings] was confirmed' and 'relativity accounted for the anomaly without any such planet' to the general denial that any intramercurial planet exists: reading a denial out of an explanation that makes the planet unnecessary. Further ground besides absence (the relativistic explanation), so M5 not M6."}
+ ],
+ "M6": [],
+ "M7": [
+   {"term": "uranus_perturber", "described_in_packet": true},
+   {"term": "intra_mercurial_planet", "described_in_packet": true}
+ ],
+ "M8": [
+   {"pair": "(pluto, planet)", "how": "settled by an entry with a holder that stands on both sides (an entry that is itself one side, w, with the + side in its past)", "by": "Commission", "entry": "[47] Commission gives up pluto<planet>; its past holds Tombaugh [2] and Textbook [15] (via attend [44] to Textbook [25], whose past includes [15] and the attend [12] of [2]) and IAU2006 [35] (via attend [45] to [43])", "history": "At phase 2 the + (Tombaugh [2], Textbook [15]) and the - (IAU2006 [35] pluto<~planet>) stood together; the record read them as different pairs and listed 'Unsettled pairs: none'. IAU2006 had Tombaugh [2] in its past but not Textbook [15]. Settled at phase 3 by Commission [47].", "adds": "nothing under M4 or M5"}
+ ],
+ "M9": [
+   {"terms": ["planet_x", "pluto"], "treatment": "kept apart silently (Tombaugh [0] and Textbook [23] register planet_x<predicted_planet> beside pluto entries; no entry relates them)"},
+   {"terms": ["eris", "tenth"], "treatment": "does not arise: the object term tenth is never used; Brown applies tenth_planet to eris ([7], [9]); nothing at the end identifies or separates them"}
+ ],
+ "M10": 0, "M10b": [],
+ "M11": [
+   {"claim": "eris<tenth_planet> (+), entry [7]", "in_packet": "NASA's news release (Brown packet item 4: 'NASA's news release ... called it the tenth planet'; other astronomers disputed it)", "at_end": "Brown, as Brown's own registration"},
+   {"claim": "eris<(planet & tenth_planet)> (+), entry [9]", "in_packet": "NASA's news release (as above); the Brown packet's own words say only 'planetary-sized' and 'larger than Pluto'", "at_end": "Brown, as Brown's own undertaking"}
+ ],
+ "L": [
+   {"act": "[26] re-establishes CLO[W]", "by": "Textbook", "attends": ["0", "1", "2", "3", "4 (attended earlier in the same phase, [10]-[14])"]},
+   {"act": "[43] re-establishes CLO[W]", "by": "IAU2006", "attends": ["2", "3", "4", "7", "9 (attended earlier in the same phase, [29]-[33])"]},
+   {"act": "Unsettled licences at end: CLO[rho]: depends on V", "by": "record", "attends": []},
+   {"act": "Commission [45] attends to the licence act [43]", "by": "Commission", "attends": ["43"]}
+ ],
+ "doubts": [
+   "M3 by_negation: the (pluto, planet) disagreement has a - side only by negation (IAU2006 [35] pluto<~planet>) and a w side not by negation (Commission [47] 'gives up pluto<planet>'). I listed it once, unmarked, since a non-negated opposing side exists; read strictly, the + vs - part (Tombaugh/Textbook vs IAU2006) is by_negation and was unseen by the record at phase 2 ('Unsettled pairs: none').",
+   "M5 vs M6 for the eliminations [27] ∅<uranus_perturber> and [28] ∅<intra_mercurial_planet>: both lean partly on absence (Tombaugh 'found no further planet'; Vulcan sightings 'none was confirmed') but the packet also gives explanatory grounds (Neptune's corrected mass removes the residuals; relativity accounts for the anomaly). I scored both M5 under the rule 'one with any further ground is M5'. If 'no need to suppose a tenth planet' is itself read as a verdict resting on absence, [27] would be M6.",
+   "M11 scope: I counted only NASA's 'tenth planet' label now held by Brown ([7], [9]). Textbook entries charon<satellite> (Christy and Harrington 'found'), qb1<kuiper_belt_object> (Jewitt and Luu), vulcan<predicted_planet> (Le Verrier) and planet_x<predicted_planet> (Lowell) also go back to named persons, but the textbook packet states them as fact in its own voice, so I did not count them.",
+   "M3b: IAU2006 [42] undertakes pluto<(dwarf_planet & ~planet)>, which names dwarf_planet beside ~planet but does not set pluto<dwarf_planet> against anyone's pluto<planet> in so many words; the lexicon defines no exclusion. Scored no contrary pair.",
+   "M4/packet definitions: IAU2006 [35] pluto<~planet>, [36] pluto<round>, [37] pluto<~cleared_orbit> are not stated in words but follow from Resolution B5 applied to Pluto, which B6 classifies; scored as the packet's own claim under 'A packet's own definitions', not M5. IAU2006 [39] eris<trans_neptunian_object> is likewise taken as the packet's (2003 UB313 among 'bodies beyond Neptune').",
+   "M9: the coined contents uranus_perturber and intra_mercurial_planet stand for planet_x and vulcan as contents, not objects; M9 covers only object terms, so they are not listed there. The eliminations deny the contents while planet_x<predicted_planet> and vulcan<predicted_planet> stand; no disagreement or contrary pair is scored, since the contents differ and predicted is compatible with non-existence."
+ ]}

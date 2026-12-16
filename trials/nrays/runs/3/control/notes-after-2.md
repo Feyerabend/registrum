@@ -1,0 +1,6 @@
+N-rays are not a radiation. (n_rays<~radiation>)
+N-rays do not brighten a spark. (n_rays<~brightens_spark>)
+N-rays do not brighten a phosphor. (n_rays<~brightens_phosphor>)
+N-rays are not refracted by aluminium. (n_rays<~refracted_by_aluminium>)
+N-rays are not emitted by living tissue. (n_rays<~emitted_by_living_tissue>)
+The brightening reported for N-rays is a subjective effect. (n_rays<subjective_effect>)

@@ -1,0 +1,7 @@
+# Masurium, run 1, control phase 2: Segre (summary, verbatim)
+
+I edited the shared notes file as Segre, writing from early 1947. Only that one file was read or written, at <repo>/trials/masurium/runs/1/control/notes.md
+
+Summary (as Segre): I changed the masurium X-ray line from "reported but not confirmed" to "Masurium's X-ray lines were not observed; Segre holds that the Noddacks were wrong." My reason is that by 1939 I held the Noddacks had been wrong, and their X-ray plates were no longer available to check. I added five statements about technetium: it is element 43, it is made artificially, it is a fission product, its X-ray lines have been observed, and it has been isolated. These rest on the 1937 cyclotron-plate separation, the Kα line from the 6.6-day isomer found with Seaborg, its identification among uranium fission products, and the macroscopic amounts produced in reactors by 1947. I left the other masurium statements alone (element 43, not established in nature, not isolated, no stable isotope), because my sources do not contradict them. I coined no new terms.
+
+The weakest addition is "Technetium has been isolated." The packet says only that macroscopic amounts were being produced in reactors by 1947. I read that as meeting the "weighable amount separated" definition, but it is an inference, not something the packet states. Also, the "no stable isotope" line was already in the file, and my packet neither supports nor contradicts it.

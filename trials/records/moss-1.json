@@ -1,0 +1,102 @@
+{
+ "model": null,
+ "isolated": false,
+ "salt": "1f5dbafc60d99d5c",
+ "specs": [
+  {
+   "kind": "register",
+   "author": "Hedda",
+   "object": "specimen_1",
+   "content": "fen_moss"
+  },
+  {
+   "kind": "register",
+   "author": "Hedda",
+   "object": "specimen_2",
+   "content": "fen_moss"
+  },
+  {
+   "kind": "register",
+   "author": "Hedda",
+   "object": "specimen_3",
+   "content": "rock_moss"
+  },
+  {
+   "kind": "register",
+   "author": "Hedda",
+   "object": "specimen_1",
+   "content": "fertile"
+  },
+  {
+   "kind": "reestablish",
+   "author": "Hedda",
+   "licence": "CLO[C]"
+  },
+  {
+   "kind": "reestablish",
+   "author": "Hedda",
+   "licence": "CLO[V]"
+  },
+  {
+   "kind": "register",
+   "author": "Johan",
+   "object": "specimen_3",
+   "content": "~fen_moss"
+  },
+  {
+   "kind": "register",
+   "author": "Johan",
+   "object": "specimen_3",
+   "content": "~rock_moss"
+  },
+  {
+   "kind": "withdraw",
+   "author": "Johan",
+   "licence": "CLO[C]"
+  },
+  {
+   "kind": "register",
+   "author": "Johan",
+   "object": "specimen_3",
+   "content": "cliff_moss"
+  },
+  {
+   "kind": "undertake",
+   "author": "Johan",
+   "object": "specimen_3",
+   "content": "cliff_moss"
+  },
+  {
+   "kind": "register",
+   "author": "Signe",
+   "object": "specimen_4",
+   "content": "fen_moss"
+  },
+  {
+   "kind": "register",
+   "author": "Signe",
+   "object": "specimen_4",
+   "content": "fertile"
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 5
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 10
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 12
+  },
+  {
+   "kind": "withdraw",
+   "author": "Commission",
+   "licence": "CLO[C]"
+  }
+ ]
+}

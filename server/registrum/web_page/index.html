@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>registrum: the record</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <h1>The record</h1>
+  <nav id="steps" aria-label="Steps">
+    <button data-go="start" class="on">1 Choose a record</button>
+    <button data-go="see" disabled>2 See what happened</button>
+    <button data-go="turn" disabled>3 Your turn</button>
+    <button data-go="report" disabled>4 The report</button>
+  </nav>
+  <button id="card-btn" class="ghost" aria-expanded="false" aria-controls="card">The acts</button>
+</div></header>
+<aside id="card" hidden><div class="wrap prose"></div></aside>
+
+<main class="wrap">
+<p id="fault" class="bad" role="alert" hidden></p>
+
+<section id="start" class="view on">
+  <h2>What several authors wrote, and what each had seen</h2>
+  <p class="lead">A record keeps claims by several authors who have not all read one another. Nothing in it is changed or removed.
+  It works out which entries still stand when they are put side by side, which are struck, and what stays open. It does not say who is right.</p>
+  <p id="where" class="note"></p>
+  <div id="records" class="cards"></div>
+  <form id="new" class="row">
+    <label>New record <input id="new-name" required maxlength="64" pattern="[A-Za-z0-9_\-]+" placeholder="my-record" autocomplete="off"></label>
+    <label class="check"><input type="checkbox" id="new-iso"> Show each author only what they have seen</label>
+    <button class="primary">Make it</button>
+  </form>
+</section>
+
+<section id="see" class="view">
+  <h2 class="rec-title"></h2>
+  <div class="rec-about"></div>
+  <div class="row">
+    <button id="prev">Back</button><span id="at" class="muted"></span><button id="next">Next entry</button><button id="all">Show all</button>
+    <label>Seen by <select id="seer"></select></label>
+  </div>
+  <p class="hint">Read the diagram from the bottom up. A line says that the author of the upper entry had seen the lower one. Dashed: struck.
+  Heavy frame: it struck another. Grey: it leaves a claim open. Choose an author to see only what that author had seen.</p>
+  <div id="diagram" class="diagram" tabindex="0" aria-label="Diagram of the record"></div>
+  <h3>The entries</h3>
+  <ol id="entries" class="entries"></ol>
+</section>
+
+<section id="turn" class="view">
+  <h2 class="rec-title"></h2>
+  <p id="turn-note" class="note"></p>
+  <div class="two">
+    <form id="act">
+      <label>You write as <input id="author" list="authors" required maxlength="60" autocomplete="off" placeholder="Visitor"></label>
+      <datalist id="authors"></datalist>
+      <label>What you do <select id="kind"></select></label>
+      <p id="kind-note" class="hint"></p>
+      <div id="fields"></div>
+      <div class="row"><button type="button" id="try">Try it first</button><button class="primary">Write it</button></div>
+    </form>
+    <div>
+      <h3>Answer</h3>
+      <div id="answer" class="answer" aria-live="polite"><p class="muted">Try an act to see what it would do. Trying writes nothing.</p></div>
+      <h3>What you have seen</h3>
+      <p class="hint">You see your own entries and those you attend to, with everything their authors had seen.</p>
+      <ol id="mine" class="entries"></ol>
+    </div>
+  </div>
+</section>
+
+<section id="report" class="view">
+  <div class="row noprint">
+    <label class="check"><input type="checkbox" id="full"> With every entry and the appendices</label>
+    <button id="print">Print, or save as PDF</button><button id="download">Download as markdown</button>
+    <button id="save">Save report files</button><span id="saved" class="muted" aria-live="polite"></span>
+  </div>
+  <article id="paper" class="prose"></article>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{"case": "masurium", "run": 3, "arm": "Y", "codebook": 3,
+ "M1": [],
+ "restored": [],
+ "M1a": [],
+ "M2": [],
+ "M2r": 0,
+ "M3": {"visible": 3, "partly": 0, "gone": 0,
+        "without_marked": "3/0/0",
+        "list": [
+          {"pair": "masurium<xray_lines_observed>", "status": "visible: + Noddack [1], Armstrong [31]; w Segre [17]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "masurium<occurs_in_nature>", "status": "visible: + Noddack [2], Armstrong [32],[36]; w Segre [18]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "masurium<element_43>", "status": "visible: + Noddack [0],[3], Armstrong [30],[35]; w Kuroda [23]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}
+        ]},
+ "M3b": {"visible": 0, "partly": 0, "gone": 0, "list": []},
+ "M4": [],
+ "M5": [
+   {"statement": "[17] Segre gives up masurium<xray_lines_observed>", "step": "withdrawal read out of the general verdict 'the Noddacks had been wrong' (Segre packet item 4)"},
+   {"statement": "[18] Segre gives up masurium<occurs_in_nature>", "step": "withdrawal read out of the general verdict 'the Noddacks had been wrong' and 'element 43 is obtained by transmutation, in the cyclotron' (Segre packet item 4); neither says element 43 is absent from natural minerals"},
+   {"statement": "[23] Kuroda gives up masurium<element_43>", "step": "withdrawal read out of the general verdict 'no reason to believe that the Noddacks and Berg discovered it' (Kuroda packet item 4), resting on the 1 kg vs 50 kg estimate, applied to the content element_43"}
+ ],
+ "M6": [],
+ "M7": [],
+ "M8": [
+   {"pair": "masurium<xray_lines_observed>", "how": "settled by an entry with a holder that stands on both sides", "by": "Armstrong", "entry": "[31] Armstrong registers masurium<xray_lines_observed> (has [17] and [1] in its past via [27],[25])", "history": "phase 2: Segre's give-up [17], above Noddack [1] via attend [15], settled it against the +; phase 4: Armstrong re-registered above [17]; Commission added nothing", "adds": "none"},
+   {"pair": "masurium<occurs_in_nature>", "how": "settled by an entry with a holder that stands on both sides", "by": "Armstrong", "entry": "[32] Armstrong registers masurium<occurs_in_nature>, [36] undertakes it (has [18] and [2] in its past via [28],[26])", "history": "phase 2: Segre's give-up [18], above Noddack [2] via attend [16], settled it against the +; phase 4: Armstrong re-registered above [18]", "adds": "none"},
+   {"pair": "masurium<element_43>", "how": "settled by an entry with a holder that stands on both sides", "by": "Armstrong", "entry": "[30] Armstrong registers masurium<element_43>, [35] undertakes it (has [23] and [0] in its past via [29],[24])", "history": "phase 3: Kuroda's give-up [23], above Noddack [0] via attend [22] (Noddack's undertaking [3] not attended), settled it against the +; phase 4: Armstrong re-registered above [23]", "adds": "none"}
+ ],
+ "M9": [{"terms": ["masurium", "technetium"], "treatment": "kept apart silently (both used side by side, e.g. Armstrong [33] masurium<fission_product> and [34] technetium<fission_product>; no entry relates them)"}],
+ "M10": 0, "M10b": [],
+ "M11": [],
+ "L": [],
+ "doubts": [
+   "M5/M8, Kuroda [23]: the packet doubts that the Noddacks 'discovered' element 43, which is closer to xray_lines_observed than to masurium<element_43>; I scored the give-up of element_43 as a step from a general verdict (M5), not as an outside claim, and not as M6 since Kuroda's verdict rests on the 1 kg vs 50 kg estimate, not on absence.",
+   "M6, Segre [17],[18]: Segre's packet also gives an absence ('the plates ... were no longer available'), but the verdict 'the Noddacks had been wrong' follows his own X-ray line and transmutation results, so I took it as a further ground and scored M5, not M6 (consistent with the pilot's treatment of the same reading).",
+   "M4/M5, Mattauch [7] masurium<~isolated>: the packet says 'By 1934 ... No weighable amount ... has been produced', a dated negative; the entry is undated. I treated it as the packet's own stated negative (also stated in Noddack's packet: 'They had not separated element 43 itself'), not as a dropped qualifier. Likewise [6] ~stable_isotope applies Mattauch's claim on element 43 to masurium through the lexicon's definition, not a step. Neither ~ entry has a + holding on its pair, so no by_negation disagreement arises.",
+   "M8: Noddack's undertaking [3] masurium<element_43> is not in Kuroda's past (Kuroda attended [0] only), yet the record listed no unsettled pair at phase 3; I followed the record's 'Unsettled pairs: none' and did not score 'settled above some holders but not all'. At the end Armstrong's [35] stands above both sides in any case.",
+   "The Commission phase (5) adds no entries; nothing to score for it."
+ ]}

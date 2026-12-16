@@ -1,0 +1,11 @@
+# Run 2, phase 1: Textbook (summary, verbatim)
+
+First I attended to Tombaugh's entries 0 to 4 (my entries 8 to 12) so that his work was in my past. I then registered what my sources hold: charon⟨satellite⟩ (16), qb1⟨kuiper_belt_object⟩ (17), qb1⟨trans_neptunian_object⟩ (18), uranus⟨planet⟩ (19) and neptune⟨planet⟩ (20). I also undertook pluto⟨(planet & ninth_planet)⟩ on the textbook's own authority (21). The textbook keeps the nine-planet classification, so I did not record pluto⟨kuiper_belt_object⟩ or give up anything. Over my past, CLO[W] was dead because each registration of a new object counts against it. The textbook says the nine known planets are all there are, so I re-established CLO[W] (22). I then called `ask`, which answered that a 'no' is open and would be stable, though the record is isolated and it cannot check entries I have not seen. On the strength of the searches by Tombaugh and Standish I recorded infer_from_absence tenth⟨tenth_planet⟩ (23). Finally I eliminated two contents for things the sources say are not there: the planet whose pull was meant to explain Uranus's residuals (24), and Le Verrier's planet inside Mercury's orbit, Vulcan (25). I kept planet_x⟨predicted_planet⟩ and did not record vulcan⟨predicted_planet⟩, because the predictions themselves did happen.
+
+Coined contents: `uranus_perturber`, `intramercurial_planet`.
+
+Judgement calls: re-establishing CLO[W] treats "the solar system has nine planets" as a claim that the known planets are all there are; the kind is planets, not all objects.
+
+---
+
+**Orchestrator's check.** The new `why` worked: the first `ask` named the entries killing CLO[W] (0, 1, 16, 17, 19, 20) and said that re-establishing it would revive CLO[rho]; Textbook did so (22) and asked again. Its 'no' (23) is **attacked by Brown's entries 6, 7, 13, 14 and 15** (6 is the discovery of eris; the others have 6 in their past) and **struck from the effective record** (Def. 3.1, 5.2). It remains in the record. Over its own past it is stable, as `ask` said. CLO[W] and CLO[rho] are undecided: Textbook's re-establishment (22) and Brown's discovery (6) are concurrent maxima. Textbook never learnt any of this: under isolation its result did not say "struck".

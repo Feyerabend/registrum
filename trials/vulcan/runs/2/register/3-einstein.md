@@ -1,0 +1,5 @@
+# Vulcan, run 2, register phase 3: Einstein (summary, verbatim)
+
+All my entries are about Mercury. I recorded nothing about Vulcan. First I attended Le Verrier's two Mercury entries (ea8900c81 for mercury⟨anomalous_perihelion⟩ and eb42e3890 for mercury⟨planet⟩) so that they are in my past. Then I registered mercury⟨anomalous_perihelion⟩ myself, because my source still holds that the perihelion advances 45 ± 5″ per century more than Newtonian theory gives from the known planets. My own claim from the 18 November paper is that general relativity alone gives 43″ per century, so I recorded it as an undertaking: undertake mercury⟨relativistic_perihelion⟩. I did not give up, eliminate or infer anything about Vulcan, and I did not touch either CLO licence. My source says only that no intramercurial planet is *needed*. It does not say Vulcan is absent, and it reports no search. So no 'no' was asserted and no `ask` was needed.
+
+**Coined term:** `relativistic_perihelion`, meaning a perihelion advance that the field equations of general relativity account for without further hypothesis.

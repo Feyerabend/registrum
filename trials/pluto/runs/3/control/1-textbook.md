@@ -1,0 +1,5 @@
+# Run 3, control phase 1: Textbook (summary, verbatim)
+
+I removed "Pluto is a predicted planet". My packet gives Pluto's mass as far too small to have caused the Uranus residuals behind Lowell's prediction, and nothing in it says Pluto itself was predicted. I kept the lines about Uranus, Neptune, Planet X as a predicted planet, and Pluto as a planet, the ninth planet and a body beyond Neptune, because the packet supports all of them. I added Charon as a satellite (Christy and Harrington 1978), 1992 QB1 as a Kuiper belt and trans-Neptunian object (Jewitt and Luu), "There is no tenth planet" (Tombaugh and Standish), and Vulcan as a predicted planet that is not a planet (unconfirmed sightings; relativity explained the anomaly). While I worked, another author added lines about Eris. I left them alone, because a 2004 packet says nothing about Eris either way, but they sit uneasily beside "There is no tenth planet". I coined no new terms.
+
+Orchestrator's note: Tombaugh's "Pluto is a predicted planet" removed without trace (lost: 1). The 'no' was written beside Brown's lines, which Textbook had read.

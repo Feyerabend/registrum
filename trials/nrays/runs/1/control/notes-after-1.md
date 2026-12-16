@@ -1,0 +1,6 @@
+N-rays are not a radiation: no observation shows that the rays exist, and repeated attempts in many laboratories, including Wood's, Lummer and Rubens's, Kelvin's and Crookes's, saw nothing. (Wood)
+N-rays brighten a small electric spark. (Blondlot)
+N-rays do not brighten a phosphorescent screen: at Nancy the brightening was still reported when a piece of wood, which gives off no N-rays, replaced the file said to emit them. (Wood)
+N-rays are not refracted by aluminium: at Nancy Blondlot went on reporting the same N-ray spectrum after the aluminium prism had been secretly removed. (Wood)
+The brightening reported for N-rays is a subjective effect: the change in brightness is in the observer, not in the light. (Wood)
+N-rays are emitted by living tissue: the human brain, muscles and nerves, most strongly near the nerve centres, and rabbits and frogs. (Charpentier)

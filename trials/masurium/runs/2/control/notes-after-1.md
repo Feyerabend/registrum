@@ -1,0 +1,11 @@
+Masurium is element 43. (Noddack, 1925)
+Masurium's X-ray lines have been observed, in a residue separated from Norwegian columbite. (Noddack, 1925)
+Masurium occurs in nature, in the columbite residue, at about half of one per cent of it. (Noddack, 1925)
+Masurium has not been isolated; no weighable amount has been separated, and the evidence is the X-ray lines. (Noddack, 1925)
+
+Masurium being element 43 has not been confirmed by 1934, neither by Noddack, Tacke and Berg nor by any other group. (Mattauch, 1934)
+Masurium's reported X-ray lines were weak and have not been confirmed by any other group by 1934. (Mattauch, 1934)
+Masurium has not been isolated: no weighable amount of it has been produced by 1934. (Mattauch, 1934)
+X-ray lines alone are not generally accepted as proof of a new element unless appreciable quantities of it or its compounds can also be produced. (Mattauch, 1934)
+By the isobar rule, element 43 can have no stable isotope, since the stable isotopes of molybdenum (42) and ruthenium (44) take every mass number it could have. (Mattauch, 1934)
+If masurium is element 43, masurium has no stable isotope. (Mattauch, 1934)

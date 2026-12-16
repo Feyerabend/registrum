@@ -1,0 +1,203 @@
+{
+ "model": null,
+ "isolated": false,
+ "salt": "e5a2c94787fa9ba4",
+ "specs": [
+  {
+   "kind": "register",
+   "author": "LeVerrier",
+   "object": "mercury",
+   "content": "anomalous_perihelion"
+  },
+  {
+   "kind": "register",
+   "author": "LeVerrier",
+   "object": "vulcan",
+   "content": "predicted_planet"
+  },
+  {
+   "kind": "register",
+   "author": "LeVerrier",
+   "object": "vulcan",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "register",
+   "author": "LeVerrier",
+   "object": "vulcan",
+   "content": "planet"
+  },
+  {
+   "kind": "undertake",
+   "author": "LeVerrier",
+   "object": "vulcan",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "attend",
+   "author": "Watson",
+   "entry": 1
+  },
+  {
+   "kind": "attend",
+   "author": "Watson",
+   "entry": 4
+  },
+  {
+   "kind": "register",
+   "author": "Watson",
+   "object": "watson_a",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "Watson",
+   "object": "watson_a",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "register",
+   "author": "Watson",
+   "object": "watson_b",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "Watson",
+   "object": "watson_b",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "undertake",
+   "author": "Watson",
+   "object": "watson_a",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "attend",
+   "author": "Perrine",
+   "entry": 7
+  },
+  {
+   "kind": "attend",
+   "author": "Perrine",
+   "entry": 8
+  },
+  {
+   "kind": "attend",
+   "author": "Perrine",
+   "entry": 9
+  },
+  {
+   "kind": "attend",
+   "author": "Perrine",
+   "entry": 10
+  },
+  {
+   "kind": "attend",
+   "author": "Perrine",
+   "entry": 2
+  },
+  {
+   "kind": "attend",
+   "author": "Perrine",
+   "entry": 4
+  },
+  {
+   "kind": "give_up",
+   "author": "Perrine",
+   "object": "watson_a",
+   "content": "planet"
+  },
+  {
+   "kind": "give_up",
+   "author": "Perrine",
+   "object": "watson_a",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "give_up",
+   "author": "Perrine",
+   "object": "watson_b",
+   "content": "planet"
+  },
+  {
+   "kind": "give_up",
+   "author": "Perrine",
+   "object": "watson_b",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "reestablish",
+   "author": "Perrine",
+   "licence": "CLO[rho]"
+  },
+  {
+   "kind": "give_up",
+   "author": "Perrine",
+   "object": "vulcan",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "give_up",
+   "author": "Perrine",
+   "object": "vulcan",
+   "content": "planet"
+  },
+  {
+   "kind": "reestablish",
+   "author": "Perrine",
+   "licence": "CLO[W]"
+  },
+  {
+   "kind": "infer_from_absence",
+   "author": "Perrine",
+   "object": "vulcan",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "undertake",
+   "author": "Perrine",
+   "object": "vulcan",
+   "content": "~intramercurial_planet"
+  },
+  {
+   "kind": "attend",
+   "author": "Einstein",
+   "entry": 0
+  },
+  {
+   "kind": "register",
+   "author": "Einstein",
+   "object": "mercury",
+   "content": "anomalous_perihelion"
+  },
+  {
+   "kind": "register",
+   "author": "Einstein",
+   "object": "mercury",
+   "content": "relativistic_perihelion"
+  },
+  {
+   "kind": "undertake",
+   "author": "Einstein",
+   "object": "mercury",
+   "content": "relativistic_perihelion"
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 27
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 11
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 31
+  }
+ ]
+}

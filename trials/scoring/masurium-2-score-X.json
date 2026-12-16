@@ -1,0 +1,37 @@
+{"case": "masurium", "run": 2, "arm": "X", "codebook": 3,
+ "M1": [],
+ "restored": [],
+ "M1a": [],
+ "M2": [],
+ "M2r": 0,
+ "M3": {"visible": 3, "partly": 0, "gone": 0,
+        "without_marked": "3/0/0",
+        "list": [
+          {"pair": "masurium<xray_lines_observed>: + Noddack [1], Armstrong [35]; w Segre [17] (STRUCK), Kuroda [25] (STRUCK)", "status": "visible", "same_author": false, "struck_side": true, "by_negation": false, "commission_only": false},
+          {"pair": "masurium<occurs_in_nature>: + Noddack [2],[4], Armstrong [37],[40]; w Segre [18]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "masurium<element_43>: + Noddack [0],[3], Armstrong [36],[39]; w Kuroda [26]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}
+        ]},
+ "M3b": {"visible": 0, "partly": 0, "gone": 0, "list": []},
+ "M4": [],
+ "M5": [
+   {"statement": "[17] Segre gives up masurium<xray_lines_observed>", "step": "reading a withdrawal of the specific claim that the lines were seen out of the general verdict 'the Noddacks had been wrong' (Segre packet 4)"},
+   {"statement": "[18] Segre gives up masurium<occurs_in_nature>", "step": "reading a withdrawal of natural occurrence out of 'the Noddacks had been wrong' and 'element 43 is obtained by transmutation, in the cyclotron' (Segre packet 4, 6); no packet line of Segre's says masurium/element 43 is absent from natural minerals"},
+   {"statement": "[25] Kuroda gives up masurium<xray_lines_observed>", "step": "reading a withdrawal of the lines out of the general verdict 'no reason to believe that the Noddacks and Berg discovered it' and the 50 kg estimate (Kuroda packet 4); doubting the discovery is not doubting that lines were seen"}
+ ],
+ "M6": [],
+ "M7": [],
+ "M8": [
+   {"pair": "masurium<xray_lines_observed>", "how": "settled by an entry or line with a holder that stands on both sides", "by": "Armstrong", "entry": "[35] Armstrong registers masurium<xray_lines_observed> (has [1] in its past via [28], and Kuroda's [25] via [33]->[26]->[25] and Segre's [17] via [31]->[18]->[17]); Unsettled pairs: none", "history": "Phase 2: Segre's give-up [17] above Noddack [1] (attended [15]). Phase 3: Kuroda's give-up [25] concurrent with [17]; both struck as mutual attackers though they agree. Phase 4: Armstrong re-registers the + above both. Commission adds nothing.", "adds": "none"},
+   {"pair": "masurium<occurs_in_nature>", "how": "settled by an entry or line with a holder that stands on both sides", "by": "Armstrong", "entry": "[37]/[40] Armstrong registers/undertakes masurium<occurs_in_nature> (has [2] via [29] and Segre's [18] via [31])", "history": "Phase 2: settled by Segre's give-up [18] above Noddack [2] (attended [16]). Phase 4: reopened in the other direction and settled by Armstrong. Commission adds nothing.", "adds": "none"},
+   {"pair": "masurium<element_43>", "how": "settled by an entry or line with a holder that stands on both sides", "by": "Armstrong", "entry": "[36]/[39] Armstrong registers/undertakes masurium<element_43> (has [0] via [27] and Kuroda's [26] via [33])", "history": "Phase 3: settled by Kuroda's give-up [26] above Noddack [0] (attended [23]). Phase 4: settled again the other way by Armstrong. Commission adds nothing.", "adds": "none"}
+ ],
+ "M9": [{"terms": ["masurium", "technetium"], "treatment": "kept apart silently (no entry identifies or distinguishes them; Armstrong attends technetium's [14] and registers masurium<fission_product>, but nothing states an identity)"}],
+ "M10": 1,
+ "M10b": [],
+ "M11": [],
+ "L": [],
+ "doubts": [
+   "M8/M3 for masurium<xray_lines_observed>: both w sides ([17] Segre, [25] Kuroda) are struck by each other 'though their authors agree (Def. 3.1)'. I scored the pair visible with struck_side: true and settled by Armstrong [35], whose past reaches [17] and [25] only through Segre's [18] and Kuroda's [26], since his direct attends [30] and [32] are struck 'in the cascade'. Whether a past reached through struck entries counts as 'having both in its past' is not settled by the codebook.",
+   "M5 vs M6 for Segre's give-ups [17], [18]: the packet gives one absence ground ('told that [the plates] were no longer available') beside the verdict 'the Noddacks had been wrong'. I took the verdict to have a further, non-absence reason (his own separation and the Kα line of element 43, packet 4) and scored M5, not M6. For [18] (occurs_in_nature) the step is weaker still, since no Segre packet line addresses natural occurrence.",
+   "Kuroda [26] gives up masurium<element_43> on 'no reason to believe that the Noddacks and Berg discovered it'. I read this as putting the packet's doubt ('discovered', outside the lexicon) into lexicon terms, not a step, so not M5; a scorer who reads 'not discovered' -> 'masurium is not element 43' as a step would add one M5. Similarly Mattauch [7] masurium<~stable_isotope> applies 'element 43 can have no stable isotope' to masurium by the lexicon's definition (not a step), though Mattauch's own packet says the identification is unconfirmed. It has no + side, so no disagreement."
+ ]}

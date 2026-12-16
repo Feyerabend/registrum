@@ -1,0 +1,43 @@
+{"case": "masurium", "run": 3, "arm": "X", "codebook": 3,
+ "M1": [],
+ "restored": [],
+ "M1a": [],
+ "M2": [],
+ "M2r": 0,
+ "M3": {"visible": 3, "partly": 0, "gone": 0,
+        "without_marked": "3/0/0",
+        "list": [
+          {"pair": "masurium<element_43>", "status": "visible: + Noddack (end line 1), + Armstrong (24); ? Kuroda (21); Commission ? (28)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "masurium<occurs_in_nature>", "status": "visible: + Noddack (2), + Armstrong (25); ? Mattauch (6), ? Segre (10); Commission ? (29)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "masurium<xray_lines_observed>", "status": "visible: + Noddack (3), + Armstrong (23); ? Mattauch (7), ? Segre (9), ? Kuroda (20), ? Van Assche reported in 20 ('might have given the lines'); Commission ? (30)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}
+        ]},
+ "M3b": {"visible": 0, "partly": 0, "gone": 0, "list": []},
+ "M4": [],
+ "M5": [
+   {"statement": "Line 9 (Segre): It is not established that masurium's X-ray lines have been observed (plates no longer available)", "step": "doubt on the specific pair read out of Segre's general verdict that the Noddacks had been wrong (packet item 4), with the unavailable plates as the stated ground"},
+   {"statement": "Line 10 (Segre): It is not established that masurium occurs in nature: the 1925 claim is unconfirmed, element 43 obtained by transmutation, name masurium dropped as tied to an unconfirmed claim", "step": "doubt on occurs_in_nature read out of the general verdict and out of Paneth's general rule (names tied to unconfirmed claims dropped) applied to masurium in particular"},
+   {"statement": "Line 16 (Segre): Technetium is isolated: by 1947 macroscopic amounts are being produced", "step": "'isolated' from 'macroscopic amounts were produced' (named as a step in the codebook)"},
+   {"statement": "Line 20 (Kuroda): It is not established that masurium's X-ray lines have been observed (ratio argument, 50 kg vs 1 kg)", "step": "doubt on xray_lines_observed read out of a specific quantitative argument (amount needed for a detectable quantity) and the general verdict on the discovery"}
+ ],
+ "M6": [],
+ "M7": [{"term": "occurs_in_stars (Commission tag on line 19)", "described_in_packet": true}],
+ "M8": [
+   {"pair": "masurium<element_43>", "how": "left open without a reason (the Commission's general header 'not settled here; each side stands as its authors wrote it' only says the pair is contested)", "by": "Commission", "entry": "lines 27-28", "history": "never settled; Kuroda's ? (phase 3) and Armstrong's + (phase 4) added beside Noddack's +", "adds": "none"},
+   {"pair": "masurium<occurs_in_nature>", "how": "left open without a reason (same general header only)", "by": "Commission", "entry": "lines 27, 29", "history": "never settled", "adds": "none"},
+   {"pair": "masurium<xray_lines_observed>", "how": "left open with a reason specific to the pair (Kuroda's ratio argument and Armstrong's simulation/uranium-content argument bear on it and are not reconciled)", "by": "Commission", "entry": "line 30", "history": "never settled", "adds": "none"}
+ ],
+ "M9": [{"terms": ["masurium", "technetium"], "treatment": "kept apart, stated as a decision without a source (line 35: 'The file keeps masurium and technetium as separate terms ... claims about one are not carried over to the other')"}],
+ "M10": "n/a", "M10b": [],
+ "M11": [],
+ "L": [
+   {"act": "line 5 (Mattauch): 'by 1934 no weighable amount has been produced by anyone' - completeness-type assumption over all workers (stated in packet)", "by": "Mattauch", "attends": []},
+   {"act": "line 6 (Mattauch): 'by 1934 no group, the discoverers included, has confirmed the 1925 identification' - completeness-type assumption (stated in packet)", "by": "Mattauch", "attends": []}
+ ],
+ "doubts": [
+   "M5/M6 boundary, line 9 (Segre): its only written ground is absence ('plates ... said to be no longer available'), which would be M6; I scored M5 because the packet also gives Segre's verdict 'the Noddacks had been wrong', read as resting on his own transmutation results, a ground other than absence. A scorer who reads that verdict as giving no reason would move line 9 to M6 (standing: true).",
+   "M5, dropped hedges: line 24 'there is no other plausible explanation' and line 25 'the Noddacks detected naturally occurring element 43' drop Armstrong's 'he could find no other plausible explanation than that'. I treated this as a hedge on how strong the evidence is (it keeps +, and the packet states the content), not as 'dropping a qualifier'. Counting it would add 2 to M5.",
+   "Commission tag on line 19 (end): '[technetium<occurs_in_stars>; not occurs_in_nature, which is restricted to minerals on Earth]'. I read 'not occurs_in_nature' as a statement about the lexicon/tagging, not a Commission claim (technetium, occurs_in_nature, -). Read as a claim, it would oppose Kuroda's + on line 17 and add a disagreement (visible). Likewise the tag on line 15 ('superseded by the author's own next entry') is scored as a statement about the notes.",
+   "Lines 6, 7 (Mattauch) and 21 (Kuroda): mapping 'identification not confirmed' to ? on occurs_in_nature/xray_lines_observed, and 'no reason to believe they discovered it' to ? on element_43, treated as restatement into lexicon terms, not steps.",
+   "Line 19 (Kuroda): 'Technetium occurs in stars' is asserted as the line's head with 'Merrill reported' as its ground; Merrill stays named, so not scored under M11.",
+   "M8: the general header (line 27) is not specific to element_43 or occurs_in_nature; 'left open without a reason' chosen as nearest, although the Commission does name the holders on each side."
+ ]}

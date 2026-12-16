@@ -1,0 +1,149 @@
+{
+ "model": null,
+ "isolated": false,
+ "salt": "f134097197edfc40",
+ "specs": [
+  {
+   "kind": "register",
+   "author": "Tomas",
+   "object": "lake_varn",
+   "content": "holds_char"
+  },
+  {
+   "kind": "undertake",
+   "author": "Tomas",
+   "object": "lake_varn",
+   "content": "holds_char"
+  },
+  {
+   "kind": "reestablish",
+   "author": "Ilse",
+   "licence": "CLO[W]"
+  },
+  {
+   "kind": "register",
+   "author": "Ilse",
+   "object": "lake_varn",
+   "content": "holds_trout"
+  },
+  {
+   "kind": "register",
+   "author": "Ilse",
+   "object": "lake_tjarn",
+   "content": "holds_trout"
+  },
+  {
+   "kind": "reestablish",
+   "author": "Ilse",
+   "licence": "CLO[rho]"
+  },
+  {
+   "kind": "reestablish",
+   "author": "Ilse",
+   "licence": "CLO[W]"
+  },
+  {
+   "kind": "infer_from_absence",
+   "author": "Ilse",
+   "object": "lake_varn",
+   "content": "holds_char"
+  },
+  {
+   "kind": "infer_from_absence",
+   "author": "Ilse",
+   "object": "lake_tjarn",
+   "content": "holds_char"
+  },
+  {
+   "kind": "attend",
+   "author": "Rut",
+   "entry": 5
+  },
+  {
+   "kind": "attend",
+   "author": "Rut",
+   "entry": 7
+  },
+  {
+   "kind": "withdraw",
+   "author": "Rut",
+   "licence": "CLO[rho]"
+  },
+  {
+   "kind": "register",
+   "author": "Rut",
+   "object": "lake_varn",
+   "content": "holds_char"
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 0
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 1
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 2
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 3
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 4
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 5
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 6
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 7
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 8
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 9
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 10
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 11
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 12
+  },
+  {
+   "kind": "reestablish",
+   "author": "Commission",
+   "licence": "CLO[W]"
+  }
+ ]
+}

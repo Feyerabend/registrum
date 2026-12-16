@@ -1,0 +1,7 @@
+# Phase 1: Brown (summary, verbatim)
+
+I recorded five entries for the body found in the October 2003 images. Three are registers: eris⟨trans_neptunian_object⟩ (entry 5) and eris⟨kuiper_belt_object⟩ (entry 6), because the packet places its orbit in the scattered Kuiper belt among the trans-Neptunian objects, and eris⟨tenth_planet⟩ (entry 7), because the 29 July 2005 NASA/JPL release calls it the tenth planet. Calling it the tenth planet presupposes Pluto as the ninth, so I attended to Tombaugh's entry 3, pluto⟨ninth_planet⟩ (entry 8). I then undertook eris⟨(planet & tenth_planet)⟩ (entry 9), since the release makes that claim on its own authority, in the same form as Tombaugh's entry 4. Other astronomers disputed the label, but nothing in my packet withdraws or eliminates it, so I did not record that dispute. I also made no 'no' claims, used no CLO[W] acts and gave nothing up. I used the lexicon term `eris` even though the body was named Eris only in September 2006; in my sources it is 2003 UB313. I coined no new terms.
+
+One note: the server flagged entry 5 as "exhibits a counterexample to CLO[W]", which makes sense because it registers a new trans-Neptunian object.
+
+Entries: 5 register eris⟨trans_neptunian_object⟩; 6 register eris⟨kuiper_belt_object⟩; 7 register eris⟨tenth_planet⟩; 8 attend 3; 9 undertake eris⟨(planet & tenth_planet)⟩. One failed shell attempt (a zsh variable for the prefix), nothing recorded.

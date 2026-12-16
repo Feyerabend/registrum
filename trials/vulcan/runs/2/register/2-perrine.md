@@ -1,0 +1,9 @@
+# Vulcan, run 2, register phase 2: Perrine (summary, verbatim)
+
+I gave up the planet contents that Watson and Le Verrier had registered: watson_a and watson_b⟨(planet & intramercurial_planet)⟩, and vulcan⟨(planet & intramercurial_planet)⟩, vulcan⟨intramercurial_planet⟩ and vulcan⟨planet⟩. Before each give-up I attended to the entry that registered the pair. My grounds are packet points 1, 3 and 4: Watson's objects were never confirmed or seen again, and the plates from three eclipses showed no such body. Packet point 4 says the plates would have shown any body brighter than about the eighth magnitude, so I re-established CLO[rho].
+
+The first `ask` said no 'no' was open, because CLO[W] was dead. I then re-established CLO[W]. This is a judgement call: the cameras covered the whole region where such a planet must lie and found no unknown body, which I read as saying the known objects of that brightness are all there are. After that, `ask` answered that a 'no' was open and would be stable. The server warned that the record is isolated, so it cannot say whether entries I have not seen would make the 'no' fail.
+
+I then recorded infer_from_absence vulcan⟨intramercurial_planet⟩. I also undertook vulcan⟨~intramercurial_planet⟩, because Campbell and Perrine state on their own authority that the problem is closed. I left vulcan⟨predicted_planet⟩ and the Mercury entries alone, since my sources do not withdraw them. I did not register Watson's objects as stars: that was Peters's argument, reported in my sources, not a claim the sources make themselves. I coined no terms.
+
+Entries: attends eb59b10f1, ee28656b3, eaed661be, e73486e86, e29221d7b; give-ups ee972fd9b, ef015cf4b, e258e3332, ecdbedbf5, ef0bcca3b; ed3ad76bb reestablish CLO[rho]; e21b69549 reestablish CLO[W]; e3d03cd0c infer_from_absence vulcan⟨intramercurial_planet⟩; eba8e61e6 undertake vulcan⟨~intramercurial_planet⟩.

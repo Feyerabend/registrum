@@ -1,0 +1,12 @@
+__pycache__/
+.DS_Store
+*.lock
+.lock
+server/data/*.json
+server/demos/hasse.html
+server/out/
+server/dist/
+server/build/
+*.egg-info/
+.mcp.json
+.venv/

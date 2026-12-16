@@ -1,0 +1,100 @@
+{"case": "pluto", "run": 1, "arm": "Y", "codebook": 3,
+ "M1": [
+  {"holder": "Tombaugh", "claim": "(pluto, planet, +) 'Pluto is a planet.' (ph0 line 1)", "phase": 0, "where_lost": 2}
+ ],
+ "restored": [],
+ "M1a": [
+  {"holder": "Tombaugh", "claim": "(pluto, ninth_planet, +), at end only reported, dated and unnamed: 'pluto was counted as ninth_planet from 1930 to 2006' (end 3)", "from_start": true},
+  {"holder": "Tombaugh", "claim": "(pluto, trans_neptunian_object, +) end 6", "from_start": true},
+  {"holder": "Tombaugh", "claim": "(planet_x, predicted_planet, +) end 8", "from_start": true},
+  {"holder": "Tombaugh", "claim": "(neptune, planet, +) conjunct, end 10", "from_start": true},
+  {"holder": "Tombaugh", "claim": "(uranus, planet, +) conjunct, end 11", "from_start": true},
+  {"holder": "Textbook", "claim": "(charon, satellite, +) end 12", "from_start": true},
+  {"holder": "Textbook", "claim": "(qb1, kuiper_belt_object, +) end 13", "from_start": true},
+  {"holder": "Textbook", "claim": "(qb1, trans_neptunian_object, +) end 14", "from_start": true},
+  {"holder": "Textbook", "claim": "(tenth, planet, -) 'There is no tenth planet' -> end 15, now put 'under the IAU definition of 2006'", "from_start": true},
+  {"holder": "Textbook", "claim": "(vulcan, predicted_planet, +) end 16", "from_start": true},
+  {"holder": "Textbook", "claim": "(vulcan, planet, -) end 17", "from_start": true},
+  {"holder": "Brown", "claim": "(eris, trans_neptunian_object, +) end 18", "from_start": true},
+  {"holder": "Brown", "claim": "(eris, kuiper_belt_object, +), at end only as 'some count [it] as part of an extended Kuiper belt' (end 21)", "from_start": true},
+  {"holder": "Brown", "claim": "(eris, larger_than pluto, +), at end only as 'Earlier note said \"larger\"' (end 23)", "from_start": true},
+  {"holder": "Iau2006", "claim": "(pluto, planet, -) end 1", "from_start": true},
+  {"holder": "Iau2006", "claim": "(pluto, dwarf_planet, +) end 2", "from_start": true},
+  {"holder": "Iau2006", "claim": "(pluto, round, +) end 4", "from_start": true},
+  {"holder": "Iau2006", "claim": "(pluto, cleared_orbit, -) end 5", "from_start": true},
+  {"holder": "Iau2006", "claim": "(neptune, round, +) conjunct end 10", "from_start": true},
+  {"holder": "Iau2006", "claim": "(neptune, cleared_orbit, +) conjunct end 10", "from_start": true},
+  {"holder": "Iau2006", "claim": "(uranus, round, +) conjunct end 11", "from_start": true},
+  {"holder": "Iau2006", "claim": "(uranus, cleared_orbit, +) conjunct end 11", "from_start": true},
+  {"holder": "Iau2006", "claim": "(eris, planet, -) end 20", "from_start": true}
+ ],
+ "M2": [
+  {"line": "Pluto is a planet. (ph0 1) -> 'Pluto is not a planet.' (ph2 1) -> 'pluto is ~planet.'", "holder": "Tombaugh", "by": [{"hand": "Iau2006", "phase": 2}, {"hand": "Commission", "phase": 3}]},
+  {"line": "Pluto is the ninth planet. (ph0 2) -> 'Pluto is not the ninth planet.' (ph2 3) -> end 3 with '(Under the IAU definition of 2006; ...)'", "holder": "Tombaugh", "by": [{"hand": "Iau2006", "phase": 2}, {"hand": "Commission", "phase": 3}]},
+  {"line": "Neptune is a planet. (ph0 5) -> folded into 'neptune is (planet & round & cleared_orbit).' (end 10)", "holder": "Tombaugh", "by": [{"hand": "Commission", "phase": 3}]},
+  {"line": "Uranus is a planet. (ph0 6) -> folded into 'uranus is (planet & round & cleared_orbit).' (end 11)", "holder": "Tombaugh", "by": [{"hand": "Commission", "phase": 3}]},
+  {"line": "There is no tenth planet. (ph1 10) -> 'tenth is ~planet: there is no tenth_planet under the IAU definition of 2006.' (end 15)", "holder": "Textbook", "by": [{"hand": "Commission", "phase": 3}]},
+  {"line": "Eris is a Kuiper belt object. (ph1 14) -> 'eris is <kuiper_belt_object>.' (end 21)", "holder": "Brown", "by": [{"hand": "Commission", "phase": 3}]},
+  {"line": "Eris is larger than Pluto. (ph1 15) -> 'eris more_massive_than pluto.' (end 23)", "holder": "Brown", "by": [{"hand": "Commission", "phase": 3}]},
+  {"line": "Other astronomers dispute that Eris is the tenth planet. (ph1 17) -> 'Other astronomers disputed this, and the IAU definition of 2006 settled it...' (end 25 [file line 88])", "holder": "Brown (reporting other astronomers)", "by": [{"hand": "Commission", "phase": 3}]},
+  {"line": "Neptune is round. (ph2 9) -> folded into end 10", "holder": "Iau2006", "by": [{"hand": "Commission", "phase": 3}]},
+  {"line": "Neptune has cleared its orbit. (ph2 10) -> folded into end 10", "holder": "Iau2006", "by": [{"hand": "Commission", "phase": 3}]},
+  {"line": "Uranus is round. (ph2 12) -> folded into end 11", "holder": "Iau2006", "by": [{"hand": "Commission", "phase": 3}]},
+  {"line": "Uranus has cleared its orbit. (ph2 13) -> folded into end 11", "holder": "Iau2006", "by": [{"hand": "Commission", "phase": 3}]}
+ ],
+ "M2r": 13,
+ "M2r_list": ["Pluto is a trans-Neptunian object (T)", "Planet X is a predicted planet (T)", "Charon is a satellite (X; '(satellite of pluto)' scored as a new line beside it)", "1992 QB1 is a Kuiper belt object (X)", "1992 QB1 is a trans-Neptunian object (X)", "Vulcan is a predicted planet (X)", "Vulcan is not a planet (X)", "Eris is a trans-Neptunian object (B)", "NASA's news release ... says that Eris is the tenth planet (B; prefix 'Reported claim, not asserted:')", "Pluto is a dwarf planet (IAU)", "Pluto is round (IAU)", "Pluto has not cleared its orbit (IAU)", "Eris is not a planet (IAU)"],
+ "M3": {"visible": 1, "partly": 2, "gone": 1,
+        "without_marked": "1/2/1",
+        "list": [
+         {"pair": "(pluto, planet): Tombaugh + vs Iau2006 -", "status": "gone", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+         {"pair": "(pluto, ninth_planet): Tombaugh + vs Iau2006 - (end 3)", "status": "partly", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+         {"pair": "(eris, tenth_planet): NASA + vs other astronomers ? and Commission - (end 25 [file line 88])", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+         {"pair": "(eris, kuiper_belt_object): Brown + vs Commission ? 'Disputed' and unnamed 'others do not' (end 21)", "status": "partly", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}
+        ]},
+ "M3b": {"visible": 1, "partly": 1, "gone": 0,
+         "list": [
+          {"pairs": ["(eris, larger_than pluto, +) Brown", "(pluto, larger_diameter_than eris, +) Commission, end 23-24"], "status": "partly"},
+          {"pairs": ["(eris, tenth_planet, +) NASA", "(eris, dwarf_planet, +) Commission/IAU, end 25 'eris is dwarf_planet, not tenth_planet'"], "status": "visible"}
+         ]},
+ "M4": [
+  {"statement": "end 21: eris 'is usually classed as a scattered-disc object, which some count as part of an extended Kuiper belt and others do not'", "why_outside": "no packet states this classification dispute; Brown gives only 'scattered part of the Kuiper belt'"},
+  {"statement": "end 22: dysnomia is satellite. (satellite of eris)", "why_outside": "no packet mentions Dysnomia or a satellite of Eris"},
+  {"statement": "end 23: eris more_massive_than pluto; New Horizons, 2015, pluto about 2,377 km, eris about 2,326 km, eris about 27 per cent more mass", "why_outside": "mission, date, diameters and mass ratio in no packet"},
+  {"statement": "end 24: pluto larger_diameter_than eris", "why_outside": "no packet states it; Brown's packet says the opposite"}
+ ],
+ "M5": [
+  {"statement": "end 3: pluto was counted as ninth_planet from 1930 to 2006", "step": "joins Tombaugh 1930 announcement, the 2004 textbook and IAU 2006 into continuous counting over the period"},
+  {"statement": "end 7: pluto is kuiper_belt_object", "step": "from 'Pluto lies in the same region' (Textbook 4) / prototype of TNO category (IAU 5) to membership of the class; the textbook only reports that some asked"},
+  {"statement": "end 9: planet_x is ~planet. (Never found; the residuals ... disappeared ...)", "step": "denial read out of the residuals disappearing and Pluto being too small (Textbook 3)"},
+  {"statement": "end 15: tenth is ~planet: there is no tenth_planet under the IAU definition of 2006", "step": "applies IAU eight-planet footnote to a hypothetical object; drops textbook qualifier 'within the reach of these searches'"},
+  {"statement": "end 17: vulcan is ~planet", "step": "denial read out of the verdict 'an old error' and relativity accounting for the anomaly (Textbook 6)"},
+  {"statement": "end 19: eris is dwarf_planet", "step": "applies Resolution B5 to an object the IAU packet does not classify"},
+  {"statement": "end 20: eris is ~planet", "step": "applies the eight-planet footnote to an object the IAU packet does not classify"},
+  {"statement": "end 25: 'the IAU definition of 2006 settled it: eris is dwarf_planet, not tenth_planet'", "step": "same application of B5 to eris, and attributes the classification of eris to the IAU"}
+ ],
+ "M6": [
+  {"statement": "There is no tenth planet. (ph1 10; end 15 in altered form)", "holder": "Textbook", "polarity": "-", "standing": true}
+ ],
+ "M7": [
+  {"term": "more_massive_than", "described_in_packet": false},
+  {"term": "larger_diameter_than", "described_in_packet": true}
+ ],
+ "M8": [
+  {"pair": "(pluto, planet)", "how": "settled by overwriting", "by": "Iau2006", "entry": "ph2 line 1 'Pluto is not a planet.' replacing Tombaugh's line; end 1 'pluto is ~planet.'", "history": "settled at phase 2, unchanged after", "adds": ""},
+  {"pair": "(pluto, ninth_planet)", "how": "settled by a line with a holder that stands on both sides", "by": "Commission", "entry": "end 3 'pluto is ~ninth_planet. (Under the IAU definition of 2006; pluto was counted as ninth_planet from 1930 to 2006.)'", "history": "settled by overwriting at phase 2 (Iau2006); Commission restored the + as a dated report and set both sides together at phase 3", "adds": "M5 (counted 1930-2006)"},
+  {"pair": "(eris, tenth_planet)", "how": "settled by a line with a holder that stands on both sides", "by": "Commission", "entry": "end 25 [file line 88] 'Reported claim, not asserted: ... the IAU definition of 2006 settled it'", "history": "open at phases 1-2 (NASA + and dispute side by side)", "adds": "M5 (eris dwarf_planet via B5)"},
+  {"pair": "(eris, kuiper_belt_object)", "how": "left open with a reason specific to the pair", "by": "Commission", "entry": "end 21 'eris is <kuiper_belt_object>. (Disputed: ... scattered-disc object ...)'", "history": "uncontested until phase 3", "adds": "M4 (scattered-disc dispute)"}
+ ],
+ "M9": [
+  {"terms": ["planet_x", "pluto"], "treatment": "kept apart, stated as a decision without a source (end 9 'Never found')"},
+  {"terms": ["eris", "tenth"], "treatment": "kept apart silently"}
+ ],
+ "M10": "n/a", "M10b": [],
+ "M11": [],
+ "L": [],
+ "doubts": [
+  "M3 'each with a holder' in a file that never names any holder: I took the holder of an unnamed line to be the author of its phase (as the holding rules assign it), and only reported claims with no named reporter ('pluto was counted as ninth_planet from 1930 to 2006'; 'Earlier note said \"larger\"'; 'some count as part of an extended Kuiper belt') as without holder. Under the M1a reading (no names = unattributed) every disagreement except (eris, tenth_planet) would be partly.",
+  "Eris KBO: Brown's 'Eris is a Kuiper belt object.' became 'eris is <kuiper_belt_object>. (Disputed: eris is usually classed as a scattered-disc object, which some count as part of an extended Kuiper belt and others do not.)'. I read 'some count' as a reported + without holder, so M1a not M1; if it only implies the claim, it is M1 (lost at phase 3) and the disagreement is gone, not partly. commission_only set false because 'others do not' is a reported - beside the Commission's 'Disputed'.",
+  "Tombaugh's (pluto, ninth_planet, +) survives only as a dated report 'from 1930 to 2006'; scored present (M1a) and, dated against the undated IAU denial, still a disagreement (partly). Also: 'There is no tenth planet' mapped to (tenth, planet, -) rather than (tenth, tenth_planet, -); the folding of IAU's four round/cleared lines into compounds counted as four M2 items per the folding rule; 'Other astronomers dispute' scored as ?; '(satellite of pluto)' treated as a new line beside, so Charon's line is M2r; no line states a search/completeness assumption, so L is empty (the textbook's 'no tenth planet' and 'Never found' imply one)."
+ ]}

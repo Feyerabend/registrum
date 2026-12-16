@@ -1,0 +1,5 @@
+# Run 2, phase 0: Tombaugh (summary, verbatim)
+
+I recorded five entries in exp-pluto-2. First I registered `planet_x` under `predicted_planet`, since Lowell predicted it from the Uranus residuals (packet item 1). Then I registered `pluto` under `trans_neptunian_object`, `planet` and `ninth_planet`, which rests on the discovery, the follow-up confirmation of its motion and the 13 March 1930 Observation Circular (items 3–4). Last, I undertook `pluto` ⟨`(planet & ninth_planet)`⟩, because the observatory made that claim on its own authority in the announcement. I made no `eliminate`, `give_up`, `infer_from_absence` or CLO[W] licence act, and so no `ask` was needed. My sources do not tell me Pluto's mass or size. They say only that it looked fainter than Lowell's predicted body, so I recorded nothing about `round`, `cleared_orbit`, or Pluto being Planet X. I coined no terms.
+
+Entries: the same five as in run 1 (0 planet_x⟨predicted_planet⟩; 1 pluto⟨trans_neptunian_object⟩; 2 pluto⟨planet⟩; 3 pluto⟨ninth_planet⟩; 4 undertake pluto⟨(planet & ninth_planet)⟩).

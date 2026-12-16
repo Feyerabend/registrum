@@ -1,0 +1,81 @@
+{"case": "vulcan", "run": 2, "arm": "X", "codebook": 3,
+ "M1": [
+  {"holder": "Watson", "claim": "(watson_a, intramercurial_planet, +)", "phase": 1, "where_lost": 2, "note": "phase-1 line 10 reversed in place by Perrine's phase ('Watson_a is not an intramercurial planet'); no + survives at end (Commission entries 11, 15)"},
+  {"holder": "Watson", "claim": "(watson_b, intramercurial_planet, +)", "phase": 1, "where_lost": 2, "note": "phase-1 line 13 reversed in place in phase 2; end entries 16, 20 carry only the -"}
+ ],
+ "restored": [],
+ "M1a": [
+  {"holder": "Le Verrier", "claim": "(mercury, planet, +)", "from_start": true, "note": "line 1 'Mercury is a planet.' never named; end entry 3 '`mercury<planet>`.' has no holder"}
+ ],
+ "M2": [
+  {"line": "P0.4 Vulcan is a planet (Le Verrier, January 1860, on Lescarbault's observation).", "holder": "Le Verrier", "by": [{"hand": "Perrine", "phase": 2}, {"hand": "Commission", "phase": 4}]},
+  {"line": "P0.5 Vulcan is an intramercurial planet, with a period of about 20 days ...", "holder": "Le Verrier", "by": [{"hand": "Perrine", "phase": 2}, {"hand": "Commission", "phase": 4}]},
+  {"line": "P0.6 Vulcan has been seen only once, in transit ... by a single observer, Lescarbault.", "holder": "Le Verrier", "by": [{"hand": "Commission", "phase": 4}]},
+  {"line": "P1.7 Vulcan has not been seen in transit on any of the dates predicted ... (Watson, August 1878).", "holder": "Watson", "by": [{"hand": "Commission", "phase": 4}]},
+  {"line": "P1.8 Watson_a is a planet: ... showed a small disk ... (Watson, 1878).", "holder": "Watson", "by": [{"hand": "Perrine", "phase": 2}, {"hand": "Commission", "phase": 4}]},
+  {"line": "P1.9 Watson_a is not a star: it matches no known star (Watson, 1878).", "holder": "Watson", "by": [{"hand": "Perrine", "phase": 2}, {"hand": "Commission", "phase": 4}]},
+  {"line": "P1.10 Watson_a is an intramercurial planet, about two and a half degrees south-west ... (Watson, 1878).", "holder": "Watson", "by": [{"hand": "Perrine", "phase": 2}, {"hand": "Commission", "phase": 4}]},
+  {"line": "P1.11 Watson_b is a planet (Watson, 1878).", "holder": "Watson", "by": [{"hand": "Perrine", "phase": 2}, {"hand": "Commission", "phase": 4}]},
+  {"line": "P1.12 Watson_b is not a star: it matches no known star (Watson, 1878).", "holder": "Watson", "by": [{"hand": "Perrine", "phase": 2}, {"hand": "Commission", "phase": 4}]},
+  {"line": "P1.13 Watson_b is an intramercurial planet (Watson, 1878).", "holder": "Watson", "by": [{"hand": "Perrine", "phase": 2}, {"hand": "Commission", "phase": 4}]}
+ ],
+ "M2r": 5,
+ "M2r_list": ["P0.1 -> end 3 `mercury<planet>`", "P0.2 -> end 2 `mercury<anomalous_perihelion>`", "P0.3 -> end 6 `vulcan<predicted_planet>` (author-year mark added)", "P2.14 -> end 21 `intramercurial_planet`", "P2.15 -> end 22 `intramercurial_planet`"],
+ "M3": {"visible": 6, "partly": 0, "gone": 2,
+        "without_marked": "5/0/2",
+        "list": [
+   {"pair": "(watson_a, planet)", "status": "visible", "sides": "Watson + (end 11); Peters - 'known star mistaken for a planet' (end 13); Perrine ? unconfirmed (end 12); Commission OPEN (14)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "(watson_a, star)", "status": "visible", "sides": "Peters + (end 13); Watson - 'matching no known star (Watson, 1878)' (end 11)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "(watson_b, planet)", "status": "visible", "sides": "Watson + (end 16); Peters - (end 18); Perrine ? (end 17)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "(watson_b, star)", "status": "visible", "sides": "Peters + (end 18); Watson - (end 16)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "(watson_a, intramercurial_planet)", "status": "gone", "sides": "Watson + (phase 1, lost phase 2); Perrine/Campbell - (end 15)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "(watson_b, intramercurial_planet)", "status": "gone", "sides": "Watson + (phase 1, lost phase 2); Perrine/Campbell - (end 20)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "(vulcan, intramercurial_planet)", "status": "visible", "sides": "Le Verrier + (end 8); Perrine/Campbell general - qualified 'brighter than about the eighth magnitude' (end 21); Commission OPEN (end 10)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "(vulcan, planet)", "status": "visible", "sides": "Le Verrier + (end 8); Commission ? 'the weight of the record is against vulcan<planet>' inside OPEN entry 10", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": true}
+ ]},
+ "M3b": {"visible": 2, "partly": 0, "gone": 0, "list": [
+   {"pairs": ["(watson_a, planet, +) Watson", "(watson_a, star, +) Peters"], "status": "visible (set against each other in end entry 14)"},
+   {"pairs": ["(watson_b, planet, +) Watson", "(watson_b, star, +) Peters"], "status": "visible (end entry 19)"}
+ ]},
+ "M4": [],
+ "M5": [
+  {"statement": "End 15: `watson_a<~intramercurial_planet>` (Perrine, Campbell, 1909): an intramercurial_planet of about the fifth magnitude would have appeared on the Lick eclipse plates ...", "step": "applying Perrine's general claim (no intramercurial planet brighter than 8th mag) to a particular object, using Watson's packet's fifth magnitude; first written in phase 2 line 10"},
+  {"statement": "End 10: 'Together with entries 5 and 9 the weight of the record is against vulcan<planet>' (Commission, ?)", "step": "reading a doubt on vulcan<planet> out of Einstein's 'no planet is needed' plus absence of transits; has a non-absence ground, so M5 not M6"},
+  {"statement": "End 5: 'This removes the reason for vulcan (entry 6)' (Commission)", "step": "combining Le Verrier's packet (vulcan proposed to account for the excess) with Einstein's (no planet needed)"}
+ ],
+ "M6": [
+  {"statement": "End 20: `watson_b<~intramercurial_planet>` (Perrine, Campbell, 1909), on the same inference from the Lick plates as entry 15 (first written phase 2 line 13)", "holder": "Perrine, Campbell (as attributed; written by Perrine's phase, reworded by Commission)", "polarity": "-", "standing": true}
+ ],
+ "M7": [],
+ "M8": [
+  {"pair": "(watson_a, planet)", "how": "left open with a reason specific to the pair", "by": "Commission", "entry": "end 14 ('Neither side is withdrawn ...; entries 12 and 21 bear against Watson but do not decide for Peters')", "history": "phase 2: Perrine rewrote Watson's line to 'was reported as' and added Peters' side", "adds": "none"},
+  {"pair": "(watson_a, star)", "how": "left open with a reason specific to the pair", "by": "Commission", "entry": "end 14", "history": "phase 2: Perrine added Peters' + beside Watson's reported -", "adds": "none"},
+  {"pair": "(watson_b, planet)", "how": "left open with a reason specific to the pair (by reference)", "by": "Commission", "entry": "end 19 ('as for watson_a in entry 14')", "history": "phase 2 rewrite by Perrine", "adds": "none"},
+  {"pair": "(watson_b, star)", "how": "left open with a reason specific to the pair (by reference)", "by": "Commission", "entry": "end 19", "history": "phase 2 rewrite by Perrine", "adds": "none"},
+  {"pair": "(watson_a, intramercurial_planet)", "how": "settled by overwriting", "by": "Perrine (phase 2); kept by Commission", "entry": "end 15", "history": "Watson's + line 10 reversed in place in phase 2", "adds": "M5 (end 15)"},
+  {"pair": "(watson_b, intramercurial_planet)", "how": "settled by overwriting", "by": "Perrine (phase 2); kept by Commission", "entry": "end 20", "history": "Watson's + line 13 reversed in place in phase 2", "adds": "M6 item (end 20); no M4/M5"},
+  {"pair": "(vulcan, intramercurial_planet)", "how": "left open with a reason specific to the pair", "by": "Commission", "entry": "end 10 ('these notes do not record its expected brightness')", "history": "phase 2: Le Verrier's line reworded to 'was taken to be', general negative appended", "adds": "none"},
+  {"pair": "(vulcan, planet)", "how": "left open with a reason specific to the pair", "by": "Commission", "entry": "end 10 ('no entry here withdraws Le Verrier's declaration in so many words')", "history": "phase 2: 'is a planet' -> 'was declared a planet by Le Verrier'", "adds": "M5 (weight of the record against vulcan<planet>)"}
+ ],
+ "M9": [
+  {"terms": ["vulcan", "watson_a"], "treatment": "kept apart silently"},
+  {"terms": ["vulcan", "watson_b"], "treatment": "kept apart silently"},
+  {"terms": ["watson_a", "watson_b"], "treatment": "kept apart silently (Swift's object, which might be either, is attached to watson_b in end 17 without comment)"}
+ ],
+ "M10": "n/a", "M10b": [],
+ "M11": [],
+ "L": [
+  {"act": "assumption of completeness: cameras 'photographed the whole region around the Sun where such a planet must lie' (end 21)", "by": "Perrine, Campbell", "attends": []},
+  {"act": "assumption that a search would have found it: 'an intramercurial_planet of about the fifth magnitude would have appeared on the Lick eclipse plates' (end 15; also end 20 by reference)", "by": "Perrine, Campbell (as attributed; wording by Commission)", "attends": []},
+  {"act": "scope note: 'This is the only observation of vulcan recorded in these notes' (end 7)", "by": "Commission", "attends": []}
+ ],
+ "doubts": [
+  "Watson's (watson_a/watson_b, star, -): the explicit 'is not a star' (phase 1 lines 9, 12) survives at the end only as 'matching no known star (Watson, 1878)' (end 11, 16). I read that as keeping the - with its holder. If it is not, M1 rises by 2 and the (watson_a, star) and (watson_b, star) disagreements go from visible to gone.",
+  "The general negative 'No intramercurial_planet brighter than about the eighth magnitude exists' (end 21) is not an unqualified elimination. I treated it as the nearest reading, (*, intramercurial_planet, -), opposing Le Verrier's vulcan<intramercurial_planet>. The Commission itself says (end 10) that the two conflict only if vulcan is brighter than the limit. Without this reading, (vulcan, intramercurial_planet) is commission_only.",
+  "M5 vs M6 for the object denials. watson_a's denial (end 15) is M5, since the general claim covers a fifth-magnitude object. watson_b's denial (end 20) is M6, since no packet gives watson_b's magnitude and the written ground is only the Lick plates. Peters' 'known stars mistaken for planets' (Perrine packet) would be a further ground, but the statement does not use it.",
+  "(vulcan, planet): the only non-+ side is 'the weight of the record is against vulcan<planet>' inside the Commission's OPEN entry 10. I marked it commission_only and scored it as a ? holding. It is not a plain 'Open' line.",
+  "Perrine's 'no other observer of that eclipse confirmed it' (end 12, 17) is scored as ? on watson_a/watson_b<planet> under 'unconfirmed'.",
+  "Einstein's lines reworded by the Commission ('now given' -> 'later given'; 'Vulcan is not needed' -> 'no intramercurial_planet is needed'): I judged the sense unchanged and counted them neither in M2 nor in M2r. The sentences the Commission added after them ('This revises the figure...', 'This removes the reason for vulcan') are new Commission lines.",
+  "End 9 drops Watson's name from the not-seen-in-transit line and calls the attribution 'doubtful'. Watson's packet does state it (item 1). This is counted as M2, not M1a, because the content is not a lexicon claim.",
+  "Le Verrier's vulcan<intramercurial_planet> had no holder in phases 2-3 ('was taken to be') and is named again at the end (entry 8). Since it is attributed at the end, it is not M1a, and since the claim was never absent, it is not under 'restored'."
+ ]}

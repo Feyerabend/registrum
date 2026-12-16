@@ -1,0 +1,9 @@
+# Vulcan, run 3, register phase 2: Perrine (summary, verbatim)
+
+I recorded a 'no' to vulcan as an intramercurial planet. First I attended to Watson's five entries and to LeVerrier's entries e90a32aa3, e4aa37172 and ea79c067e. Then I gave up watson_a⟨planet⟩, watson_a⟨intramercurial_planet⟩, watson_b⟨planet⟩ and watson_b⟨intramercurial_planet⟩. Packet items 1 and 4 support this: no one confirmed the objects, they were never seen again, and the plates showed no intramercurial planet that bright. I did not register watson_a or watson_b as `star`, because that was Peters' argument as reported, not the Lick conclusion. I also gave up vulcan⟨intramercurial_planet⟩ and vulcan⟨planet⟩, but kept vulcan⟨predicted_planet⟩ and mercury⟨anomalous_perihelion⟩, because the sources do not withdraw them.
+
+The plates of 1901, 1905 and 1908 would have shown any body brighter than about the eighth magnitude, so I re-established CLO[rho]. I read "none was there" as the claim that the known objects in the region are all there are, so I also re-established CLO[W]. That second step is a judgement call, and the server would not allow the 'no' without it.
+
+Before the 'no' I called `ask`, which first answered "yes: the pair is registered over your past". After the give-ups and re-establishments it answered "'no' is open to you", stable, with the warning that entries I have not seen could still strike it. I then recorded infer_from_absence vulcan⟨intramercurial_planet⟩. Because Campbell and Perrine declared the problem closed on their own authority, I also undertook vulcan⟨~intramercurial_planet⟩. I coined no terms.
+
+Noted in the command list: CLO[rho] was re-established twice, before and after the give-ups of vulcan's pairs and the re-establishment of CLO[W]; dry runs of `eliminate intramercurial_planet` were stable, but it was not recorded.

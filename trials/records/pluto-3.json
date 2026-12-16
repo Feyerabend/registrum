@@ -1,0 +1,279 @@
+{
+ "model": null,
+ "isolated": false,
+ "salt": "ca820fbcaaac55c1",
+ "specs": [
+  {
+   "kind": "register",
+   "author": "Tombaugh",
+   "object": "planet_x",
+   "content": "predicted_planet"
+  },
+  {
+   "kind": "register",
+   "author": "Tombaugh",
+   "object": "pluto",
+   "content": "trans_neptunian_object"
+  },
+  {
+   "kind": "register",
+   "author": "Tombaugh",
+   "object": "pluto",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "Tombaugh",
+   "object": "pluto",
+   "content": "ninth_planet"
+  },
+  {
+   "kind": "undertake",
+   "author": "Tombaugh",
+   "object": "pluto",
+   "content": "ninth_planet"
+  },
+  {
+   "kind": "attend",
+   "author": "Textbook",
+   "entry": 0
+  },
+  {
+   "kind": "register",
+   "author": "Brown",
+   "object": "eris",
+   "content": "trans_neptunian_object"
+  },
+  {
+   "kind": "attend",
+   "author": "Textbook",
+   "entry": 1
+  },
+  {
+   "kind": "register",
+   "author": "Brown",
+   "object": "eris",
+   "content": "kuiper_belt_object"
+  },
+  {
+   "kind": "attend",
+   "author": "Textbook",
+   "entry": 2
+  },
+  {
+   "kind": "attend",
+   "author": "Textbook",
+   "entry": 3
+  },
+  {
+   "kind": "attend",
+   "author": "Textbook",
+   "entry": 4
+  },
+  {
+   "kind": "register",
+   "author": "Brown",
+   "object": "eris",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "Brown",
+   "object": "eris",
+   "content": "tenth_planet"
+  },
+  {
+   "kind": "undertake",
+   "author": "Brown",
+   "object": "eris",
+   "content": "tenth_planet"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "pluto",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "pluto",
+   "content": "ninth_planet"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "pluto",
+   "content": "trans_neptunian_object"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "uranus",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "neptune",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "charon",
+   "content": "satellite"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "qb1",
+   "content": "kuiper_belt_object"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "qb1",
+   "content": "trans_neptunian_object"
+  },
+  {
+   "kind": "register",
+   "author": "Textbook",
+   "object": "vulcan",
+   "content": "predicted_planet"
+  },
+  {
+   "kind": "eliminate",
+   "author": "Textbook",
+   "content": "intramercurial_planet"
+  },
+  {
+   "kind": "undertake",
+   "author": "Textbook",
+   "object": "pluto",
+   "content": "ninth_planet"
+  },
+  {
+   "kind": "reestablish",
+   "author": "Textbook",
+   "licence": "CLO[W]"
+  },
+  {
+   "kind": "infer_from_absence",
+   "author": "Textbook",
+   "object": "tenth",
+   "content": "tenth_planet"
+  },
+  {
+   "kind": "register",
+   "author": "IAU2006",
+   "object": "pluto",
+   "content": "dwarf_planet"
+  },
+  {
+   "kind": "register",
+   "author": "IAU2006",
+   "object": "pluto",
+   "content": "round"
+  },
+  {
+   "kind": "register",
+   "author": "IAU2006",
+   "object": "pluto",
+   "content": "~cleared_orbit"
+  },
+  {
+   "kind": "register",
+   "author": "IAU2006",
+   "object": "pluto",
+   "content": "trans_neptunian_object"
+  },
+  {
+   "kind": "undertake",
+   "author": "IAU2006",
+   "object": "pluto",
+   "content": "dwarf_planet"
+  },
+  {
+   "kind": "register",
+   "author": "IAU2006",
+   "object": "neptune",
+   "content": "planet"
+  },
+  {
+   "kind": "register",
+   "author": "IAU2006",
+   "object": "uranus",
+   "content": "planet"
+  },
+  {
+   "kind": "attend",
+   "author": "IAU2006",
+   "entry": 2
+  },
+  {
+   "kind": "give_up",
+   "author": "IAU2006",
+   "object": "pluto",
+   "content": "planet"
+  },
+  {
+   "kind": "attend",
+   "author": "IAU2006",
+   "entry": 3
+  },
+  {
+   "kind": "give_up",
+   "author": "IAU2006",
+   "object": "pluto",
+   "content": "ninth_planet"
+  },
+  {
+   "kind": "attend",
+   "author": "IAU2006",
+   "entry": 12
+  },
+  {
+   "kind": "give_up",
+   "author": "IAU2006",
+   "object": "eris",
+   "content": "planet"
+  },
+  {
+   "kind": "attend",
+   "author": "IAU2006",
+   "entry": 13
+  },
+  {
+   "kind": "give_up",
+   "author": "IAU2006",
+   "object": "eris",
+   "content": "tenth_planet"
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 16
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 38
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 26
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 14
+  },
+  {
+   "kind": "withdraw",
+   "author": "Commission",
+   "licence": "CLO[W]"
+  }
+ ]
+}

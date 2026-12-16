@@ -1,0 +1,3 @@
+# Seal, run 1, register phase 1: Dag (summary, verbatim)
+
+As registrar in 1953, my source is the annual return to the ministry. It states that the archive's register holds seal 7 as genuine. The return reports what the register holds and does not judge the items. So I recorded it as a `notice` of seal_7⟨genuine⟩ (e93e5d3d8), after attending to Anna's entry ed5da2f6c that registered the pair (ef0d4517f). I did not register, undertake or take up the claim that the seal is genuine, because my sources do not assert it on their own authority or accept it on Anna's. I recorded nothing about wax_seal, since the return does not mention it. I coined no terms.

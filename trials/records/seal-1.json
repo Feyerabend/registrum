@@ -1,0 +1,93 @@
+{
+ "model": null,
+ "isolated": false,
+ "salt": "4f9ea0e2db428ca9",
+ "specs": [
+  {
+   "kind": "register",
+   "author": "Anna",
+   "object": "seal_7",
+   "content": "wax_seal"
+  },
+  {
+   "kind": "register",
+   "author": "Anna",
+   "object": "seal_7",
+   "content": "genuine"
+  },
+  {
+   "kind": "undertake",
+   "author": "Anna",
+   "object": "seal_7",
+   "content": "genuine"
+  },
+  {
+   "kind": "attend",
+   "author": "Dag",
+   "entry": 1
+  },
+  {
+   "kind": "notice",
+   "author": "Dag",
+   "object": "seal_7",
+   "content": "genuine"
+  },
+  {
+   "kind": "attend",
+   "author": "Bo",
+   "entry": 2
+  },
+  {
+   "kind": "retract",
+   "author": "Anna",
+   "entry": 2
+  },
+  {
+   "kind": "give_up",
+   "author": "Anna",
+   "object": "seal_7",
+   "content": "genuine"
+  },
+  {
+   "kind": "register",
+   "author": "Bo",
+   "object": "seal_7",
+   "content": "wax_seal"
+  },
+  {
+   "kind": "uptake",
+   "author": "Bo",
+   "from_author": "Anna",
+   "issuing_entry": 2,
+   "object": "seal_7",
+   "content": "genuine"
+  },
+  {
+   "kind": "register",
+   "author": "Anna",
+   "object": "seal_7",
+   "content": "contains_modern_resin"
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 4
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 9
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 10
+  },
+  {
+   "kind": "give_up",
+   "author": "Commission",
+   "object": "seal_7",
+   "content": "<genuine>"
+  }
+ ]
+}

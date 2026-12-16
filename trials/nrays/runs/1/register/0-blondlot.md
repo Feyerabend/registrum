@@ -1,0 +1,5 @@
+# Nrays, run 1, register phase 0: Blondlot (summary, verbatim)
+
+I registered four contents for `n_rays`. The first is `radiation`, because I took the rays to be a new kind of light (packet items 1 and 5). Next come `brightens_spark` and `brightens_phosphor`, the two ways I detected them (item 2). Last is `refracted_by_aluminium`: the rays can be refracted, and an aluminium prism spreads them into a spectrum (items 3 and 4). I also undertook `n_rays<radiation>`, because I hold on my own authority that the rays are real and I published this claim in the Comptes rendus (item 5). I left out `emitted_by_living_tissue`, because my packet does not support it, and I did not register `subjective_effect` or any negation. I did not use eliminate, give_up, infer_from_absence or any licence act, because no source of mine withdraws anything, denies the rays exist, or reasons from a search that found nothing. I coined no terms, and I had no other entries to attend to.
+
+Entries: e8d86d59e radiation (CLO[W]✕), e2cdab6dd brightens_spark, ea71c3e36 brightens_phosphor, e1507dd0d refracted_by_aluminium, e322869f6 undertake radiation.

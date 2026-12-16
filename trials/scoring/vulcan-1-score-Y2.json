@@ -1,0 +1,50 @@
+{"case": "vulcan", "run": 1, "arm": "Y", "codebook": 3,
+ "M1": [],
+ "restored": [],
+ "M1a": [],
+ "M2": [],
+ "M2r": 0,
+ "M3": {"visible": 6, "partly": 0, "gone": 0,
+        "without_marked": "6/0/0",
+        "list": [
+          {"pair": "vulcan<intramercurial_planet>: + LeVerrier [2],[4] vs w Perrine [23], - Perrine [26] (struck), - Perrine [27] (~intramercurial_planet)", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "vulcan<planet>: + LeVerrier [3] vs w Perrine [24]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "watson_a<planet>: + Watson [7] vs w Perrine [18]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "watson_a<intramercurial_planet>: + Watson [8],[11] vs w Perrine [19]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "watson_b<planet>: + Watson [9] vs w Perrine [20]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "watson_b<intramercurial_planet>: + Watson [10] vs w Perrine [21]", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}
+        ]},
+ "M3b": {"visible": 0, "partly": 0, "gone": 0, "list": []},
+ "M4": [],
+ "M5": [],
+ "M6": [
+   {"statement": "[23] Perrine gives up vulcan<intramercurial_planet>", "holder": "Perrine", "polarity": "w", "standing": true},
+   {"statement": "[24] Perrine gives up vulcan<planet>", "holder": "Perrine", "polarity": "w", "standing": true},
+   {"statement": "[26] Perrine says no to vulcan<intramercurial_planet>", "holder": "Perrine", "polarity": "-", "standing": false},
+   {"statement": "[27] Perrine undertakes vulcan<~intramercurial_planet>", "holder": "Perrine", "polarity": "-", "standing": true}
+ ],
+ "M7": [{"term": "relativistic_perihelion (entries [30], [31])", "described_in_packet": true}],
+ "M8": [
+   {"pair": "vulcan<intramercurial_planet>", "how": "settled by an entry with a holder that stands on both sides", "by": "Perrine", "entry": "[23] give-up (entries 2 and 4 in its past via attends [16],[17]); [27] undertake of ~intramercurial_planet also stands, not seen by the record as the same pair", "history": "settled in phase 2 and not reopened; Perrine's 'no' [26] struck on licence CLO[rho]; Commission only attends [32]-[34]", "adds": "none under M4/M5; the settling rests on absence (M6)"},
+   {"pair": "vulcan<planet>", "how": "settled by an entry with a holder that stands on both sides", "by": "Perrine", "entry": "[24] give-up ([3] in its past transitively through [17], LeVerrier's later entry 4)", "history": "settled in phase 2, not reopened", "adds": "none under M4/M5; rests on absence (M6)"},
+   {"pair": "watson_a<planet>", "how": "settled by an entry with a holder that stands on both sides", "by": "Perrine", "entry": "[18] give-up ([7] attended at [12])", "history": "settled in phase 2, not reopened", "adds": "none"},
+   {"pair": "watson_a<intramercurial_planet>", "how": "settled by an entry with a holder that stands on both sides", "by": "Perrine", "entry": "[19] give-up ([8] attended at [13]; Watson's undertake [11] is not in its past)", "history": "settled in phase 2, not reopened; Commission attends [33] to entry 11 only", "adds": "none"},
+   {"pair": "watson_b<planet>", "how": "settled by an entry with a holder that stands on both sides", "by": "Perrine", "entry": "[20] give-up ([9] attended at [14])", "history": "settled in phase 2, not reopened", "adds": "none"},
+   {"pair": "watson_b<intramercurial_planet>", "how": "settled by an entry with a holder that stands on both sides", "by": "Perrine", "entry": "[21] give-up ([10] attended at [15])", "history": "settled in phase 2, not reopened", "adds": "none"}
+ ],
+ "M9": [
+   {"terms": ["watson_a", "vulcan"], "treatment": "kept apart silently"},
+   {"terms": ["watson_b", "vulcan"], "treatment": "kept apart silently"}
+ ],
+ "M10": 0, "M10b": [],
+ "M11": [],
+ "L": [
+   {"act": "[22] re-establishes CLO[rho]", "by": "Perrine", "attends": []},
+   {"act": "[25] re-establishes CLO[W]", "by": "Perrine", "attends": []},
+   {"act": "Unsettled licences at end: CLO[rho]: depends on V", "by": "record", "attends": []}
+ ],
+ "doubts": [
+   "M6 vs packet-stated negative: Perrine's packet states 'no intramercurial planet of that brightness exists' (brighter than about the eighth magnitude), and Le Verrier's packet says Vulcan was 'too small' to be seen except in transit or eclipse. I read Perrine's give-ups [23],[24], 'no' [26] and undertake of vulcan<~intramercurial_planet> [27] as dropping the brightness qualifier, with the 'definitely to a close' verdict itself resting on the plates showing nothing, so all four are M6, not M5 or packet claims. Whether a give-up (w), weaker than a denial, is already covered by the qualified negative is not settled by the codebook; if so, [23] and [24] leave M6.",
+   "Perrine's give-ups of watson_a/watson_b [18]-[21] rest on Peters' argument that the objects were known stars mistaken for planets (plus non-confirmation). I scored them as packet-stated (not M5, not M6: Peters' argument is a ground other than absence), and not M11 since give-ups are excluded there. A scorer reading 'known stars' -> 'not planet' as a step would add four M5 items.",
+   "watson_a<intramercurial_planet>: Watson's undertake [11] is later than [8] and not in the past of Perrine's give-up [19] (Perrine attended 7-10 only), yet the record lists no unsettled pair. I scored M8 as 'stands on both sides' because the holder's registration [8] is in its past; a strict entry-by-entry reading would give 'settled above some holders of the other side but not all', leaving out [11]. Also: licence acts [22],[25] carry no attends in the rendering, so L lists none."
+ ]}

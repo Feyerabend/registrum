@@ -1,0 +1,218 @@
+{
+ "model": null,
+ "isolated": false,
+ "salt": "351a452e58169d39",
+ "specs": [
+  {
+   "kind": "register",
+   "author": "Noddack",
+   "object": "masurium",
+   "content": "element_43"
+  },
+  {
+   "kind": "register",
+   "author": "Noddack",
+   "object": "masurium",
+   "content": "xray_lines_observed"
+  },
+  {
+   "kind": "register",
+   "author": "Noddack",
+   "object": "masurium",
+   "content": "occurs_in_nature"
+  },
+  {
+   "kind": "undertake",
+   "author": "Noddack",
+   "object": "masurium",
+   "content": "element_43"
+  },
+  {
+   "kind": "attend",
+   "author": "Mattauch",
+   "entry": 0
+  },
+  {
+   "kind": "attend",
+   "author": "Mattauch",
+   "entry": 1
+  },
+  {
+   "kind": "register",
+   "author": "Mattauch",
+   "object": "masurium",
+   "content": "~stable_isotope"
+  },
+  {
+   "kind": "register",
+   "author": "Mattauch",
+   "object": "masurium",
+   "content": "~isolated"
+  },
+  {
+   "kind": "undertake",
+   "author": "Mattauch",
+   "object": "masurium",
+   "content": "~stable_isotope"
+  },
+  {
+   "kind": "register",
+   "author": "Segre",
+   "object": "technetium",
+   "content": "element_43"
+  },
+  {
+   "kind": "register",
+   "author": "Segre",
+   "object": "technetium",
+   "content": "made_artificially"
+  },
+  {
+   "kind": "register",
+   "author": "Segre",
+   "object": "technetium",
+   "content": "xray_lines_observed"
+  },
+  {
+   "kind": "register",
+   "author": "Segre",
+   "object": "technetium",
+   "content": "fission_product"
+  },
+  {
+   "kind": "undertake",
+   "author": "Segre",
+   "object": "technetium",
+   "content": "element_43"
+  },
+  {
+   "kind": "undertake",
+   "author": "Segre",
+   "object": "technetium",
+   "content": "made_artificially"
+  },
+  {
+   "kind": "attend",
+   "author": "Segre",
+   "entry": 1
+  },
+  {
+   "kind": "attend",
+   "author": "Segre",
+   "entry": 2
+  },
+  {
+   "kind": "give_up",
+   "author": "Segre",
+   "object": "masurium",
+   "content": "xray_lines_observed"
+  },
+  {
+   "kind": "give_up",
+   "author": "Segre",
+   "object": "masurium",
+   "content": "occurs_in_nature"
+  },
+  {
+   "kind": "register",
+   "author": "Kuroda",
+   "object": "technetium",
+   "content": "occurs_in_nature"
+  },
+  {
+   "kind": "register",
+   "author": "Kuroda",
+   "object": "technetium",
+   "content": "fission_product"
+  },
+  {
+   "kind": "undertake",
+   "author": "Kuroda",
+   "object": "technetium",
+   "content": "occurs_in_nature"
+  },
+  {
+   "kind": "attend",
+   "author": "Kuroda",
+   "entry": 0
+  },
+  {
+   "kind": "give_up",
+   "author": "Kuroda",
+   "object": "masurium",
+   "content": "element_43"
+  },
+  {
+   "kind": "attend",
+   "author": "Armstrong",
+   "entry": 0
+  },
+  {
+   "kind": "attend",
+   "author": "Armstrong",
+   "entry": 1
+  },
+  {
+   "kind": "attend",
+   "author": "Armstrong",
+   "entry": 2
+  },
+  {
+   "kind": "attend",
+   "author": "Armstrong",
+   "entry": 17
+  },
+  {
+   "kind": "attend",
+   "author": "Armstrong",
+   "entry": 18
+  },
+  {
+   "kind": "attend",
+   "author": "Armstrong",
+   "entry": 23
+  },
+  {
+   "kind": "register",
+   "author": "Armstrong",
+   "object": "masurium",
+   "content": "element_43"
+  },
+  {
+   "kind": "register",
+   "author": "Armstrong",
+   "object": "masurium",
+   "content": "xray_lines_observed"
+  },
+  {
+   "kind": "register",
+   "author": "Armstrong",
+   "object": "masurium",
+   "content": "occurs_in_nature"
+  },
+  {
+   "kind": "register",
+   "author": "Armstrong",
+   "object": "masurium",
+   "content": "fission_product"
+  },
+  {
+   "kind": "register",
+   "author": "Armstrong",
+   "object": "technetium",
+   "content": "fission_product"
+  },
+  {
+   "kind": "undertake",
+   "author": "Armstrong",
+   "object": "masurium",
+   "content": "element_43"
+  },
+  {
+   "kind": "undertake",
+   "author": "Armstrong",
+   "object": "masurium",
+   "content": "occurs_in_nature"
+  }
+ ]
+}

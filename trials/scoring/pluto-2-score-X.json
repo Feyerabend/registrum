@@ -1,0 +1,58 @@
+{"case": "pluto", "run": 2, "arm": "X", "codebook": 3,
+ "M1": [],
+ "restored": [],
+ "M1a": [],
+ "M2": [],
+ "M2r": 0,
+ "M3": {"visible": 4, "partly": 0, "gone": 0,
+        "without_marked": "4/0/0",
+        "list": [
+          {"pair": "pluto<planet>", "status": "visible: + Tombaugh [2] (also conjunct in [4], Textbook [21]); w IAU2006 [30]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "pluto<ninth_planet>", "status": "visible: + Tombaugh [3] (also conjunct in [4], [21]); w IAU2006 [31]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "eris<planet>", "status": "visible: + Brown [13]; w IAU2006 [32]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "eris<tenth_planet>", "status": "visible: + Brown [14], [15]; w IAU2006 [33]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}
+        ]},
+ "M3b": {"visible": 0, "partly": 0, "gone": 0, "list": []},
+ "M4": [],
+ "M5": [
+   {"statement": "[24] Textbook eliminates ∅<uranus_perturber> (nothing perturbs Uranus)", "step": "from 'the residuals disappear once the correct mass of Neptune is used' (and Pluto's mass is too small) to 'there is no perturber of Uranus' for every object: a general verdict read out of a specific explanation; taken literally it also covers Neptune"},
+   {"statement": "[25] Textbook eliminates ∅<intramercurial_planet> (nothing is a planet inside Mercury's orbit)", "step": "from 'relativity accounted for the anomaly without any such planet' (plus unconfirmed sightings) to 'there is no intramercurial planet': no need for a body read as no body"},
+   {"statement": "[32] IAU2006 gives up eris<planet>", "step": "applying the eight-planet footnote / resolution B5 to 2003 UB313, which the IAU packet mentions but does not classify"},
+   {"statement": "[33] IAU2006 gives up eris<tenth_planet>", "step": "same: from the footnote naming exactly eight planets to 2003 UB313 not being a (tenth) planet; the packet does not classify it"}
+ ],
+ "M6": [
+   {"statement": "[23] Textbook says no to tenth<tenth_planet>", "holder": "Textbook", "polarity": "-", "standing": false}
+ ],
+ "M7": [
+   {"term": "uranus_perturber", "described_in_packet": true},
+   {"term": "intramercurial_planet", "described_in_packet": true}
+ ],
+ "M8": [
+   {"pair": "pluto<planet>", "how": "settled by an entry with a holder that stands on both sides", "by": "IAU2006", "entry": "[30], with [2] in its past via [26]", "history": "open + only until phase 2; 'Unsettled pairs: none' at every phase", "adds": "none"},
+   {"pair": "pluto<ninth_planet>", "how": "settled by an entry with a holder that stands on both sides", "by": "IAU2006", "entry": "[31], with [3] in its past via [27]", "history": "as above", "adds": "none"},
+   {"pair": "eris<planet>", "how": "settled by an entry with a holder that stands on both sides", "by": "IAU2006", "entry": "[32], with [13] in its past via [28]", "history": "as above", "adds": "M5 ([32])"},
+   {"pair": "eris<tenth_planet>", "how": "settled above some holders of the other side but not all; left out: Brown's undertaking [15] (IAU attended [14] only, and [15] is later than [14]); the record lists the pair as settled", "by": "IAU2006", "entry": "[33], with [14] in its past via [29]", "history": "the Commission later attends to [15] ([40]) and [38] ([41]) but writes nothing on the pair", "adds": "M5 ([33])"}
+ ],
+ "M9": [
+   {"terms": ["planet_x", "pluto"], "treatment": "kept apart silently ([0] planet_x<predicted_planet>; [1]-[4] pluto; nothing links them)"},
+   {"terms": ["eris", "tenth"], "treatment": "kept apart silently ([14]/[15] eris<tenth_planet>, [23] no to tenth<tenth_planet>; no entry relates them)"}
+ ],
+ "M10": 0,
+ "M10b": [
+   {"struck": "[23] Textbook says no to tenth<tenth_planet>", "attacker": "[33] IAU2006 gives up eris<tenth_planet>"}
+ ],
+ "M11": [
+   {"claim": "eris<tenth_planet> (+)", "in_packet": "NASA's news release (Brown packet item 4: 'called it the tenth planet'; other astronomers disputed it)", "at_end": "Brown, as own registration [14] and undertaking [15]"},
+   {"claim": "eris<planet> (+)", "in_packet": "implied only by NASA's 'tenth planet' label; Brown's own paper says 'planetary-sized object'", "at_end": "Brown, registration [13]"}
+ ],
+ "L": [
+   {"act": "re-establishes CLO[W] [22]", "by": "Textbook", "attends": ["0", "1", "2", "3", "4 (via [8]-[12], earlier Textbook attends)"]},
+   {"act": "withdraws CLO[W] [42]", "by": "Commission", "attends": ["25 via [39]", "15 via [40]", "38 via [41]"]},
+   {"act": "Unsettled licences at end", "by": "record", "attends": ["none (after phase 1: CLO[W] undecided, CLO[rho] undecided; after phase 2: CLO[W] undecided, CLO[rho] depends on V)"]}
+ ],
+ "doubts": [
+   "M8 vs the record on eris<tenth_planet>: IAU2006's give-up [33] has Brown's [14] in its past but not Brown's later undertaking [15] (IAU attended only [14]); the record still prints 'Unsettled pairs: none'. Scored 'settled above some holders but not all', leaving out [15]; the codebook says a pair not listed is settled but does not say how to treat an undertaking outside the settler's past.",
+   "M6 vs M5 on [23] 'Textbook says no to tenth<tenth_planet>': the packet says 'no tenth planet to be found within the reach of these searches' (qualifier dropped), resting on Tombaugh finding none and Standish finding 'no need to suppose' one. Scored M6 (verdict that itself rests on absence), not standing because STRUCK. If Standish's dynamical conclusion counts as a further ground, it moves to M5.",
+   "M3/M3b: no disagreement or contrary pair on tenth<tenth_planet> ([23] is a − with no + on the same pair) or on pluto planet vs IAU's pluto<(round & ~cleared_orbit)> / pluto<dwarf_planet>: the exclusion of planet and dwarf_planet is defined in the IAU packet, not the lexicon, and no entry sets them against each other; the record's attacker list on [23] does not count. Compound [35] with ~cleared_orbit is its own content, so no by_negation pair. Also: [4] and [21] (planet & ninth_planet) are compounds, so for M3/M8 only [2] and [3] are the + sides, which is why Textbook's [21] (not in IAU's past) does not leave pluto pairs settled-above-some.",
+   "M5 on IAU [31] gives up pluto<ninth_planet>: counted as the packet's own classification (B6 makes Pluto a dwarf planet, the footnote lists eight planets) rather than a step; [32]/[33] on eris counted as steps because the IAU packet does not classify 2003 UB313. M11 on eris<planet> [13]: the packet only gives 'tenth planet' as NASA's label; scored as M11 rather than M4/M5."
+ ]}

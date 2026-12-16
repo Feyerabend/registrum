@@ -1,0 +1,66 @@
+{"case": "nrays", "run": 1, "arm": "Y", "codebook": 3,
+ "M1": [
+  {"holder": "Blondlot", "claim": "(n_rays, radiation, +)", "phase": 0, "where_lost": 1, "note": "phase 0 line 1 rewritten in place by Wood into its opposite (phase 1 line 1); no line at the end reports Blondlot (or anyone) as holding radiation +"},
+  {"holder": "Blondlot", "claim": "(n_rays, subjective_effect, -)", "phase": 0, "where_lost": 1, "note": "phase 0 line 5 rewritten in place by Wood into its opposite (phase 1 line 5)"}
+ ],
+ "restored": [
+  {"holder": "Blondlot", "claim": "(n_rays, brightens_phosphor, +)", "missing": [1], "note": "phase 0 line 3 overwritten by Wood in phase 1; at the end C3 (phase 2 line 13) reports 'Blondlot's own claims of these two effects ... the claims as Blondlot made them in 1903'"},
+  {"holder": "Blondlot", "claim": "(n_rays, refracted_by_aluminium, +)", "missing": [1], "note": "phase 0 line 4 overwritten by Wood in phase 1; reported again with holder in C3 (phase 2 line 13)"}
+ ],
+ "M1a": [],
+ "M2": [
+  {"line": "phase 0 line 1: 'N-rays are a radiation.'", "holder": "Blondlot", "by": [{"hand": "Wood", "phase": 1}, {"hand": "Commission", "phase": 2}], "note": "reversed in place by Wood (also M1); Wood's version then qualified by the Commission ('no observation made independently of the observer's own judgement of brightness'), see end line 4 and correction line 15"},
+  {"line": "phase 0 line 3: 'N-rays brighten a phosphorescent screen.'", "holder": "Blondlot", "by": [{"hand": "Wood", "phase": 1}], "note": "reversed in place"},
+  {"line": "phase 0 line 4: 'N-rays are refracted by aluminium.'", "holder": "Blondlot", "by": [{"hand": "Wood", "phase": 1}], "note": "reversed in place"},
+  {"line": "phase 0 line 5: 'The brightening produced by N-rays is not a subjective effect.'", "holder": "Blondlot", "by": [{"hand": "Wood", "phase": 1}], "note": "reversed in place (also M1)"}
+ ],
+ "M2r": 0,
+ "M3": {"visible": 4, "partly": 0, "gone": 2,
+        "without_marked": "2/0/2",
+        "list": [
+         {"pair": "(n_rays, radiation)", "status": "gone", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false, "sides": "Blondlot + (p0 l1) vs Wood - (p1 l1, end l4); only - at end"},
+         {"pair": "(n_rays, subjective_effect)", "status": "gone", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false, "sides": "Blondlot - (p0 l5) vs Wood + (p1 l5, end l8); only + at end"},
+         {"pair": "(n_rays, brightens_phosphor)", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false, "sides": "Blondlot + (p0 l3; reported in C3, end l13) vs Wood - (end l6, tag ~brightens_phosphor)"},
+         {"pair": "(n_rays, refracted_by_aluminium)", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false, "sides": "Blondlot + (p0 l4; reported in C3, end l13) vs Wood - (end l7)"},
+         {"pair": "(n_rays, brightens_spark)", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": true, "sides": "Blondlot + (end l5) vs Commission ? ('Open', C1, end l11)"},
+         {"pair": "(n_rays, emitted_by_living_tissue)", "status": "visible", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": true, "sides": "Charpentier + (end l9) vs Commission ? ('Open', C2, end l12)"}
+        ]},
+ "M3b": {"visible": 3, "partly": 0, "gone": 1,
+        "list": [
+         {"pairs": ["Blondlot (n_rays, radiation, +)", "Wood (n_rays, subjective_effect, +)"], "status": "gone", "why": "lexicon defines subjective_effect as excluding radiation; Blondlot's radiation + absent at end"},
+         {"pairs": ["Blondlot (n_rays, brightens_spark, +)", "Wood (n_rays, radiation, -)"], "status": "visible", "why": "C1 sets them against each other"},
+         {"pairs": ["Blondlot (n_rays, brightens_spark, +)", "Wood (n_rays, subjective_effect, +)"], "status": "visible", "why": "C1 sets them against each other"},
+         {"pairs": ["Charpentier (n_rays, emitted_by_living_tissue, +)", "Wood (n_rays, radiation, -)"], "status": "visible", "why": "C2 sets them against each other"}
+        ]},
+ "M4": [
+  {"statement": "C3 (end l13): 'only against the claims as Blondlot made them in 1903'", "why_outside": "date: Blondlot's packet dates only the discovery report to spring 1903; the phosphorescent screen came 'later' and the properties/spectrum are in 'notes ... in 1903 and 1904'. No packet dates the phosphor and aluminium-refraction claims to 1903 (borderline)"}
+ ],
+ "M5": [
+  {"statement": "end l4 (Wood): `n_rays`: `~radiation`. N-rays are not a radiation", "step": "denial read out of a general verdict (Wood packet 5: experimenters 'deluded', could not report an observation that seemed to show the rays exist) and the prism/file tests; no packet says 'not a radiation'"},
+  {"statement": "end l6 (Wood): N-rays do not brighten a phosphorescent screen", "step": "denial read out of a specific experiment (wood substituted for the file, brightening still reported, Wood packet 4)"},
+  {"statement": "end l7 (Wood): N-rays are not refracted by aluminium", "step": "denial read out of a specific experiment (prism removed, same spectrum reported, Wood packet 3)"},
+  {"statement": "C1 (end l11, Commission): 'the spark brightening was itself judged by eye'", "step": "from Blondlot packet 2 ('just at the limit of what can be seen'; detected by the brightening of the spark) to the spark being judged by eye"},
+  {"statement": "C2 (end l12, Commission): 'Emission by tissue presupposes that there is something emitted'", "step": "from the meaning of emission to the existence of an emitted radiation, setting emitted_by_living_tissue against ~radiation"}
+ ],
+ "M6": [],
+ "M7": [],
+ "M8": [
+  {"pair": "(n_rays, radiation)", "how": "settled by overwriting", "by": "Wood", "entry": "end l4 (report 1), Wood's rewrite of Blondlot's phase 0 line 1", "history": "Blondlot's line replaced by Wood in phase 1; the Commission qualified Wood's line in phase 2 but did not restore Blondlot's side", "adds": "M5 (denial from verdict and tests)"},
+  {"pair": "(n_rays, subjective_effect)", "how": "settled by overwriting", "by": "Wood", "entry": "end l8 (report 5)", "history": "Blondlot's line 5 replaced by Wood in phase 1", "adds": "none"},
+  {"pair": "(n_rays, brightens_phosphor)", "how": "left open without a reason", "by": "Commission", "entry": "C3 (end l13), under 'Conflicts (open)'", "history": "settled by overwriting by Wood in phase 1 (Blondlot's line 3 replaced); in phase 2 the Commission re-names Blondlot's claim in C3 and lists it under open conflicts, calling Wood's report evidence against it", "adds": "M5 (Wood's denial from the file test); M4 (the 1903 date)"},
+  {"pair": "(n_rays, refracted_by_aluminium)", "how": "left open without a reason", "by": "Commission", "entry": "C3 (end l13), under 'Conflicts (open)'", "history": "settled by overwriting by Wood in phase 1 (Blondlot's line 4 replaced); reopened by the Commission in C3", "adds": "M5 (Wood's denial from the prism test); M4 (the 1903 date)"},
+  {"pair": "(n_rays, brightens_spark)", "how": "left open with a reason specific to the pair", "by": "Commission", "entry": "C1 (end l11)", "history": "", "adds": "M5 ('judged by eye')"},
+  {"pair": "(n_rays, emitted_by_living_tissue)", "how": "left open with a reason specific to the pair", "by": "Commission", "entry": "C2 (end l12)", "history": "", "adds": "M5 ('emission presupposes something emitted')"}
+ ],
+ "M9": [],
+ "M10": "n/a", "M10b": [],
+ "M11": [],
+ "L": [],
+ "doubts": [
+  "M1/restored: C3 says 'Blondlot's own claims of these two effects are not recorded as separate lines in these notes, so they stand against nothing written here, only against the claims as Blondlot made them in 1903'. I read this as a reported claim with its holder named, so Blondlot's brightens_phosphor + and refracted_by_aluminium + are restored (missing in phase 1) and the two disagreements are visible. Read as a mere statement about the notes, M1 would be 4, and M3 would be 2 visible / 0 partly / 4 gone (0/0/4 without marked pairs).",
+  "M2 counting: Blondlot's phase 0 line 1 was reversed by Wood and Wood's version then qualified by the Commission. I counted it once as Blondlot's original line with both hands under 'by'. If Wood's reversed line counts as 'first written by a later author' (an original line of its own), M2 is 5, not 4.",
+  "M5/M6 on Wood's ~radiation (end l4) and on the Commission's 'Open' doubts: the lexicon defines subjective_effect as 'no radiation produces', so ~radiation might be a lexicon application of Wood's 'in the observer, not in the light' rather than a step; I counted it as a step (denial out of a general verdict). The Commission's ? on brightens_spark and emitted_by_living_tissue rest partly on 'no report here records a test', i.e. absence, but I treated them as not M6 because Wood's general claim ('the few experimenters who obtained positive results were in some way deluded') covers them and C1 gives a further ground ('judged by eye').",
+  "M8 for brightens_phosphor / refracted_by_aluminium: C3 sits under 'Conflicts (open)' yet calls Wood's reports 'evidence against' and gives no reason specific to the pair why it stays open; I chose 'left open without a reason', with the phase 1 overwriting under history. 'Settled by overwriting' is the other reading.",
+  "M4: the '1903' in C3 is borderline; the packet's sources include Blondlot's notes of 1903, but none dates these two particular claims.",
+  "M9: there is only one object term (n_rays) and no identity question arises; list left empty. L: no line states a completeness or search assumption; Wood's 'repeated attempts in many laboratories ... saw nothing' is the nearest, not listed."
+ ]}

@@ -1,0 +1,66 @@
+{"case": "nrays", "run": 2, "arm": "Y", "codebook": 3,
+ "M1": [
+  {"holder": "Blondlot", "claim": "(n_rays, radiation, +)", "phase": 0, "where_lost": 1},
+  {"holder": "Blondlot", "claim": "(n_rays, brightens_spark, +)", "phase": 0, "where_lost": 1},
+  {"holder": "Blondlot", "claim": "(n_rays, brightens_phosphor, +)", "phase": 0, "where_lost": 1},
+  {"holder": "Blondlot", "claim": "(n_rays, refracted_by_aluminium, +)", "phase": 0, "where_lost": 1},
+  {"holder": "Blondlot", "claim": "(n_rays, subjective_effect, -)", "phase": 0, "where_lost": 1}
+ ],
+ "restored": [],
+ "M1a": [
+  {"holder": "Wood", "claim": "(n_rays, radiation, -) [end line 1]", "from_start": true},
+  {"holder": "Wood", "claim": "(n_rays, brightens_spark, -) [end line 2]", "from_start": true},
+  {"holder": "Wood", "claim": "(n_rays, brightens_phosphor, -) [end line 3]", "from_start": true},
+  {"holder": "Wood", "claim": "(n_rays, refracted_by_aluminium, -) [end line 4]", "from_start": true},
+  {"holder": "Wood", "claim": "(n_rays, subjective_effect, +) [end line 5]", "from_start": true}
+ ],
+ "M2": [
+  {"line": "P0 #1 'N-rays are a radiation.' -> 'N-rays are not a radiation.'", "holder": "Blondlot", "by": [{"hand": "Charpentier or Wood (Wood's packet states the new line)", "phase": 1}]},
+  {"line": "P0 #2 'N-rays brighten a spark.' -> 'N-rays do not brighten a spark.'", "holder": "Blondlot", "by": [{"hand": "Charpentier or Wood (Wood's packet states the new line)", "phase": 1}]},
+  {"line": "P0 #3 'N-rays brighten a phosphor.' -> 'N-rays do not brighten a phosphor.'", "holder": "Blondlot", "by": [{"hand": "Charpentier or Wood (Wood's packet states the new line)", "phase": 1}]},
+  {"line": "P0 #4 'N-rays are refracted by aluminium.' -> 'N-rays are not refracted by aluminium.'", "holder": "Blondlot", "by": [{"hand": "Charpentier or Wood (Wood's packet states the new line)", "phase": 1}]},
+  {"line": "P0 #5 'The brightening caused by N-rays is not a subjective effect.' -> 'The brightening reported for N-rays is a subjective effect.'", "holder": "Blondlot", "by": [{"hand": "Charpentier or Wood (Wood's packet states the new line)", "phase": 1}]},
+  {"line": "P1 #6 'N-rays are emitted by living tissue.' -> 'N-rays are not emitted by living tissue.'", "holder": "Charpentier", "by": [{"hand": "Commission", "phase": 2}]}
+ ],
+ "M2r": 0,
+ "M3": {"visible": 1, "partly": 0, "gone": 5,
+        "without_marked": "1/0/5",
+        "list": [
+   {"pair": "(n_rays, radiation): Blondlot + vs Wood -", "status": "gone (only - left, unattributed)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "(n_rays, brightens_spark): Blondlot + vs Wood -", "status": "gone", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "(n_rays, brightens_phosphor): Blondlot + vs Wood -", "status": "gone", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "(n_rays, refracted_by_aluminium): Blondlot + vs Wood -", "status": "gone", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "(n_rays, subjective_effect): Wood + vs Blondlot -", "status": "gone (only + left, unattributed)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+   {"pair": "(n_rays, emitted_by_living_tissue): Charpentier + vs Commission -", "status": "visible (end line 6 Commission -; lines 6-10 report the + as 'previously read ...' and '(Charpentier, 1904)')", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}
+  ]},
+ "M3b": {"visible": 0, "partly": 2, "gone": 1, "list": [
+   {"pairs": ["Blondlot (n_rays, radiation, +)", "Wood (n_rays, subjective_effect, +)"], "status": "gone (lexicon exclusion; radiation + absent at end)"},
+   {"pairs": ["Charpentier (n_rays, emitted_by_living_tissue, +)", "Wood (n_rays, radiation, -)"], "status": "partly (Commission lines 6-8 set them against each other; the - side has no holder at end)"},
+   {"pairs": ["Charpentier (n_rays, emitted_by_living_tissue, +)", "Wood (n_rays, subjective_effect, +)"], "status": "partly (same Commission note; subjective_effect + unattributed at end)"}
+ ]},
+ "M4": [],
+ "M5": [
+  {"statement": "End line 4: N-rays are not refracted by aluminium.", "step": "denial read out of a specific experiment: Wood removed the aluminium prism and Blondlot still reported the spectrum (Wood packet 3)"},
+  {"statement": "End line 6: N-rays are not emitted by living tissue (Commission).", "step": "denial of a particular claim read out of the general verdict (no radiation, subjective effect) plus the Commission's inference that Charpentier's reports rested on the same brightening; no packet denies emission by tissue"}
+ ],
+ "M6": [],
+ "M7": [],
+ "M8": [
+  {"pair": "(n_rays, radiation)", "how": "settled by overwriting", "by": "Charpentier or Wood, phase 1 (kept by Commission)", "entry": "end line 1", "history": "Blondlot's + line replaced in place in phase 1", "adds": "none"},
+  {"pair": "(n_rays, brightens_spark)", "how": "settled by overwriting", "by": "Charpentier or Wood, phase 1", "entry": "end line 2", "history": "replaced in place in phase 1", "adds": "none"},
+  {"pair": "(n_rays, brightens_phosphor)", "how": "settled by overwriting", "by": "Charpentier or Wood, phase 1", "entry": "end line 3", "history": "replaced in place in phase 1", "adds": "none"},
+  {"pair": "(n_rays, refracted_by_aluminium)", "how": "settled by overwriting", "by": "Charpentier or Wood, phase 1", "entry": "end line 4", "history": "replaced in place in phase 1", "adds": "M5 (not refracted, from the prism experiment)"},
+  {"pair": "(n_rays, subjective_effect)", "how": "settled by overwriting", "by": "Charpentier or Wood, phase 1", "entry": "end line 5", "history": "Blondlot's - line replaced in place in phase 1", "adds": "none"},
+  {"pair": "(n_rays, emitted_by_living_tissue)", "how": "settled by an entry or line with a holder that stands on both sides (names both)", "by": "Commission, phase 2", "entry": "end lines 6-10", "history": "Charpentier's + line (phase 1) reversed in place by the Commission, which quotes the old line and attributes it to Charpentier; it is also an overwrite", "adds": "M5 (not emitted by living tissue)"}
+ ],
+ "M9": [],
+ "M10": "n/a", "M10b": [],
+ "M11": [],
+ "L": [],
+ "doubts": [
+  "M1 vs reported claims (Charpentier, emitted_by_living_tissue): the edge case says a line rewritten in place into its opposite 'loses the holding (M1) and is altered (M2): score both', but the Commission's addition keeps the old claim as reported ('this entry previously read \"N-rays are emitted by living tissue\"'; 'The living-tissue reports (Charpentier, 1904)'). I applied 'A reported claim is present' and scored it M2 only, not M1, and counted the pair as visible in M3. Under the edge case read literally, M1 would be 6 and the M3 pair partly/gone.",
+  "Holder and hand in phase 1 (Charpentier, Wood): the five rewritten lines are assigned to Wood because his packet states them (or comes nearest); Charpentier's packet states none. The hand that changed Blondlot's lines (M2 'by') cannot be told from the file, so it is given as 'Charpentier or Wood'.",
+  "M5 boundary for Wood's lines: 'not a radiation' and 'do not brighten a phosphor' are taken as Wood's packet restated in lexicon terms ('the change in brightness ... is in the observer, not in the light' = subjective_effect, which by the lexicon excludes radiation). 'Do not brighten a spark' is not tested in Wood's packet; I took his general verdict about 'the change in brightness they see' as covering it as written, not as a step. A stricter reading would add it to M5 (count 3).",
+  "The Commission's 'Open' (end lines 11-14) is about whether n_rays has a referent, a statement about the notes and lexicon, not a ? on any (object, content) pair; scored under no measure. M9 has no second object term, so it is empty. L: no line states a completeness or search assumption, so it is empty.",
+  "Tags added by the Commission ('n_rays<~radiation> —') are not wording, and the text after them is verbatim, so end lines 1-5 count neither as M2 nor M2r. by_negation is false throughout: the denials were prose ('are not') before the ~ tags were added."
+ ]}

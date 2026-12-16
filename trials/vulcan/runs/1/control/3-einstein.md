@@ -1,0 +1,3 @@
+# Vulcan, run 1, control phase 3: Einstein (summary, verbatim)
+
+I kept "Mercury has an anomalous perihelion." My packet supports it: Mercury's perihelion advances about 45 ± 5 seconds of arc per century more than Newtonian theory gives from the known planets. I added one line: general relativity accounts for that excess without an intramercurial planet. My 18 November 1915 calculation gives 43 seconds of arc per century from the field equations alone, with no unseen matter. I left the statements about Vulcan, about Watson_a and Watson_b, and about the magnitude limit unchanged. My packet neither supports nor contradicts them: it shows that no intramercurial planet is needed, not that none exists, so I had no grounds to change or remove them. I coined no new terms.

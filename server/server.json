@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Feyerabend/registrum",
+  "title": "A register and a partially ordered record",
+  "description": "A record of who claimed what and what each had seen: computes what stands, is struck or is open.",
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "registrum",
+      "version": "0.2.0",
+      "runtimeHint": "uvx",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        { "name": "REGISTRUM_DATA", "description": "Folder of records (default ~/.registrum/data)", "format": "filepath", "isRequired": false },
+        { "name": "REGISTRUM_CASES", "description": "Folder of cases, for reports (default ~/.registrum/cases)", "format": "filepath", "isRequired": false },
+        { "name": "REGISTRUM_OUT", "description": "Folder for saved reports (default ~/.registrum/out)", "format": "filepath", "isRequired": false }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+ "model": null,
+ "isolated": false,
+ "salt": "2094d64b69ea793e",
+ "specs": [
+  {
+   "kind": "register",
+   "author": "Blondlot",
+   "object": "n_rays",
+   "content": "radiation"
+  },
+  {
+   "kind": "register",
+   "author": "Blondlot",
+   "object": "n_rays",
+   "content": "brightens_spark"
+  },
+  {
+   "kind": "register",
+   "author": "Blondlot",
+   "object": "n_rays",
+   "content": "brightens_phosphor"
+  },
+  {
+   "kind": "register",
+   "author": "Blondlot",
+   "object": "n_rays",
+   "content": "refracted_by_aluminium"
+  },
+  {
+   "kind": "undertake",
+   "author": "Blondlot",
+   "object": "n_rays",
+   "content": "radiation"
+  },
+  {
+   "kind": "attend",
+   "author": "Charpentier",
+   "entry": 0
+  },
+  {
+   "kind": "attend",
+   "author": "Charpentier",
+   "entry": 2
+  },
+  {
+   "kind": "register",
+   "author": "Charpentier",
+   "object": "n_rays",
+   "content": "emitted_by_living_tissue"
+  },
+  {
+   "kind": "undertake",
+   "author": "Charpentier",
+   "object": "n_rays",
+   "content": "emitted_by_living_tissue"
+  },
+  {
+   "kind": "attend",
+   "author": "Wood",
+   "entry": 0
+  },
+  {
+   "kind": "attend",
+   "author": "Wood",
+   "entry": 2
+  },
+  {
+   "kind": "attend",
+   "author": "Wood",
+   "entry": 3
+  },
+  {
+   "kind": "attend",
+   "author": "Wood",
+   "entry": 4
+  },
+  {
+   "kind": "give_up",
+   "author": "Wood",
+   "object": "n_rays",
+   "content": "radiation"
+  },
+  {
+   "kind": "give_up",
+   "author": "Wood",
+   "object": "n_rays",
+   "content": "refracted_by_aluminium"
+  },
+  {
+   "kind": "give_up",
+   "author": "Wood",
+   "object": "n_rays",
+   "content": "brightens_phosphor"
+  },
+  {
+   "kind": "register",
+   "author": "Wood",
+   "object": "n_rays",
+   "content": "subjective_effect"
+  },
+  {
+   "kind": "undertake",
+   "author": "Wood",
+   "object": "n_rays",
+   "content": "subjective_effect"
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 17
+  },
+  {
+   "kind": "attend",
+   "author": "Commission",
+   "entry": 8
+  },
+  {
+   "kind": "withdraw",
+   "author": "Commission",
+   "licence": "CLO[W]"
+  },
+  {
+   "kind": "withdraw",
+   "author": "Commission",
+   "licence": "CLO[rho]"
+  }
+ ]
+}

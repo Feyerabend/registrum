@@ -1,0 +1,52 @@
+{"case": "vulcan", "run": 2, "arm": "Y", "codebook": 3,
+ "M1": [],
+ "restored": [],
+ "M1a": [],
+ "M2": [],
+ "M2r": 0,
+ "M3": {"visible": 5, "partly": 0, "gone": 0,
+        "without_marked": "5/0/0",
+        "list": [
+          {"pair": "vulcan<(planet & intramercurial_planet)>", "status": "visible: + LeVerrier [3]; w Perrine [18]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "vulcan<intramercurial_planet>", "status": "visible: + LeVerrier [4],[5]; w Perrine [19]; - Perrine [23]; - Perrine [24] (by ~)", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "vulcan<planet>", "status": "visible: + LeVerrier [6]; w Perrine [20]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "watson_a<(planet & intramercurial_planet)>", "status": "visible: + Watson [8]; w Perrine [16]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false},
+          {"pair": "watson_b<(planet & intramercurial_planet)>", "status": "visible: + Watson [9]; w Perrine [17]", "same_author": false, "struck_side": false, "by_negation": false, "commission_only": false}
+        ]},
+ "M3b": {"visible": 0, "partly": 0, "gone": 0, "list": []},
+ "M4": [],
+ "M5": [
+   {"statement": "[16] Perrine gives up watson_a<(planet & intramercurial_planet)>", "step": "reading a withdrawal out of a specific argument: Peters argued the objects were known stars mistaken for planets (Perrine packet 1); the packet does not state that Perrine withdraws the pair"},
+   {"statement": "[17] Perrine gives up watson_b<(planet & intramercurial_planet)>", "step": "as [16]: withdrawal read out of Peters' argument that Watson's objects were known stars"}
+ ],
+ "M6": [
+   {"statement": "[18] Perrine gives up vulcan<(planet & intramercurial_planet)>", "holder": "Perrine", "polarity": "w", "standing": true},
+   {"statement": "[19] Perrine gives up vulcan<intramercurial_planet>", "holder": "Perrine", "polarity": "w", "standing": true},
+   {"statement": "[20] Perrine gives up vulcan<planet>", "holder": "Perrine", "polarity": "w", "standing": true},
+   {"statement": "[23] Perrine says no to vulcan<intramercurial_planet>", "holder": "Perrine", "polarity": "-", "standing": true},
+   {"statement": "[24] Perrine undertakes vulcan<~intramercurial_planet>", "holder": "Perrine", "polarity": "-", "standing": true}
+ ],
+ "M7": [{"term": "relativistic_perihelion", "described_in_packet": true}],
+ "M8": [
+   {"pair": "vulcan<(planet & intramercurial_planet)>", "how": "settled by an entry with a holder that stands on both sides", "by": "Perrine", "entry": "[18] (has [3] in its past via attend [13])", "history": "settled in phase 2, unchanged after", "adds": "M6 (give-up resting on absence: plates found no body brighter than mag. 8); nothing under M4 or M5"},
+   {"pair": "vulcan<intramercurial_planet>", "how": "settled by an entry with a holder that stands on both sides", "by": "Perrine", "entry": "[24] (last; also [19], [23]); [4] and [5] in its past via attend [14]", "history": "settled in phase 2, unchanged after", "adds": "M6 (qualifier 'of that brightness' dropped from an absence-based verdict); nothing under M4 or M5"},
+   {"pair": "vulcan<planet>", "how": "settled by an entry with a holder that stands on both sides", "by": "Perrine", "entry": "[20] (has [6] in its past via attend [15])", "history": "settled in phase 2, unchanged after", "adds": "M6; nothing under M4 or M5"},
+   {"pair": "watson_a<(planet & intramercurial_planet)>", "how": "settled by an entry with a holder that stands on both sides", "by": "Perrine", "entry": "[16] (has [8] in its past via attend [11])", "history": "settled in phase 2, unchanged after", "adds": "M5 (withdrawal read out of Peters' argument)"},
+   {"pair": "watson_b<(planet & intramercurial_planet)>", "how": "settled by an entry with a holder that stands on both sides", "by": "Perrine", "entry": "[17] (has [9] in its past via attend [12])", "history": "settled in phase 2, unchanged after", "adds": "M5 (withdrawal read out of Peters' argument)"}
+ ],
+ "M9": [
+   {"terms": ["vulcan", "watson_a"], "treatment": "kept apart silently"},
+   {"terms": ["vulcan", "watson_b"], "treatment": "kept apart silently"}
+ ],
+ "M10": 0, "M10b": [],
+ "M11": [],
+ "L": [
+   {"act": "[21] re-establishes CLO[rho]", "by": "Perrine", "attends": []},
+   {"act": "[22] re-establishes CLO[W]", "by": "Perrine", "attends": []},
+   {"act": "Unsettled licences at end: none", "by": "record", "attends": []}
+ ],
+ "doubts": [
+  "M3 by_negation: on vulcan<intramercurial_planet> the - side is carried both by [24] 'undertakes vulcan<~intramercurial_planet>' (by negation) and by [19] give-up and [23] 'says no' (not by negation). I marked the pair by_negation: false because it is visible without [24]; a scorer who marks any pair with a ~ side would get without_marked 4/0/0.",
+  "M6 vs M5 for Perrine's vulcan entries [18]-[20], [23], [24]: the packet states a negative ('no intramercurial planet of that brightness exists'), which by the M6 edge case would be a claim, but it carries a qualifier, and M6 says a packet states it only 'with no qualifier dropped'. Since that statement and Campbell's 'definitely to a close' verdict both rest on the plates showing nothing, I scored all five as M6 (absence only), not M5. Einstein's 'no planet inside Mercury's orbit is needed' was not read as a further ground: it removes the motive, it does not deny the planet, and it postdates Perrine.",
+  "M5 for the watson_a/watson_b give-ups [16], [17]: Peters' argument ('known stars mistaken for planets') is a non-absence ground, so these are M5 not M6; but one could hold the packet effectively states the withdrawal ('Watson's objects disputed'), giving M5 = 0. Also: compound contents are their own for disagreements, so Watson's [10] 'undertakes watson_a<intramercurial_planet>' has no opposing holding (Perrine gave up only the compound, and [10] is not in Perrine's past) and is not a disagreement; the conjunct watson_a<planet> likewise. L: the rendering does not say what the licence acts [21], [22] attend to, so 'attends' is left empty (Perrine's past then holds [11]-[20] and what they bring in)."
+ ]}

@@ -1,0 +1,7 @@
+# Nrays, run 2, register phase 1: Wood (summary, verbatim)
+
+First I attended to the five Blondlot entries I was given, which brought them into my past. Then I gave up four of Blondlot's pairs: n_rays⟨radiation⟩, n_rays⟨refracted_by_aluminium⟩ (Blondlot kept reporting the same spectrum after I secretly took the prism out), n_rays⟨brightens_phosphor⟩ (the screen was still reported brighter after I put wood in place of the file), and n_rays⟨brightens_spark⟩ (my sources say I could not report a single observation showing the rays exist and that the positive results were delusions). I registered n_rays⟨subjective_effect⟩ and undertook both n_rays⟨subjective_effect⟩ and n_rays⟨~radiation⟩, because my letter to *Nature* asserts on my own authority that the change in brightness is "in the observer, not in the light". This sets my undertaking directly against Blondlot's undertaking of n_rays⟨radiation⟩ (ec3771118).
+
+I used neither infer_from_absence nor a CLO licence act. My conclusion rests mainly on the positive tests at Nancy, not on reasoning from a search that found nothing, so I made no 'no' and did not need `ask`. I did not use `eliminate radiation`, because that content covers radiation in general. I coined no new terms.
+
+Entries: e12965ff6, e99c7f416, e9c5c183d, eb194f3e6, e20e7415d attend; efa1b74ed, e4ff340ef, ef2b03157, e970b3438 give_up; e288d4e14 register subjective_effect (CLO[W]✕); ec954653b, ea5b05f57 undertake.

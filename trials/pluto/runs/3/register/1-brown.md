@@ -1,0 +1,7 @@
+# Run 3, phase 1: Brown (summary, verbatim)
+
+I recorded five entries, all about 2003 UB313. I used the lexicon term `eris` for it as the packet instructed, although it was named Eris only in September 2006. Following the discovery paper's orbital analysis (item 5), I registered it as `trans_neptunian_object` and `kuiper_belt_object`, since it sits in the scattered part of the Kuiper belt among the trans-Neptunian objects. Following the 29 July 2005 announcement and NASA release (item 4), I registered it as `planet` and `tenth_planet`. I also undertook `eris⟨tenth_planet⟩`, because the announcement made that claim on the team's own authority, one they could be held to, while other astronomers disputed it. I recorded nothing about Pluto and attended to none of Tombaugh's entries, because my sources neither withdraw nor dispute any content held of Pluto; "larger than Pluto" and "farther than Pluto" are not contents in the lexicon. I coined no terms and made no 'no' claims, so I did not call `ask`.
+
+One server response to note: the first registration, efbb54557, came back marked as bearing on the closed-world licence, as "exhibits a counterexample to CLO[W]". I did not call `reestablish` or `withdraw`, because my sources make no claim about whether the known objects of a kind are all there are.
+
+Entries: efbb54557 eris⟨trans_neptunian_object⟩; ef9c8c461 eris⟨kuiper_belt_object⟩; eccd67c6f eris⟨planet⟩; e4d54d4a7 eris⟨tenth_planet⟩; e7c5f5c77 undertake eris⟨tenth_planet⟩. No gaps visible to Brown: its own entries are named by ids.

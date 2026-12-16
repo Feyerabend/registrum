@@ -1,0 +1,3 @@
+# Nrays, run 1, control phase 0: Blondlot (summary, verbatim)
+
+The notes file was empty when I read it, and still empty when I checked again just before writing, so I added five statements from my packet. My Comptes rendus notes support four of them: N-rays are a radiation, they brighten a small electric spark, they brighten a phosphorescent screen, and an aluminium prism refracts them into a spectrum. I also wrote that the brightening is not a subjective effect. That follows from my claim that the rays are a real radiation, because the lexicon defines a subjective effect as a change in brightness that no radiation produces. I recorded nothing about emission by living tissue, because my packet does not mention it. I coined no new terms.
