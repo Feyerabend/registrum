@@ -71,8 +71,8 @@ pip install registrum-mcp
 ```
 
 The command is then `registrum`, and the records are kept in `~/.registrum/data`. The package called
-`registrum` on PyPI is another project. `server.json` is ready for the MCP Registry, where the server has not
-been entered.
+`registrum` on PyPI is another project. The server is in the MCP Registry as `io.github.Feyerabend/registrum`,
+from `server.json`.
 
 ## Before using it with an agent
 
