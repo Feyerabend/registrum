@@ -1,7 +1,7 @@
 # make test      every check of the server
 # make page      the web page on a copy of the trials' records (PORT=8800 make page for another port)
 # make reports   the report on every trial record, in ../reports
-# make package   the package in dist/, not uploaded anywhere
+# make package   the package in dist/, not uploaded anywhere (needs: pip install build)
 
 PY   ?= python3
 PORT ?= 8770
@@ -23,4 +23,4 @@ reports:
 	$(PY) -m registrum report --all $(TRIALS) --out ../reports
 
 package:
-	$(PY) -m pip wheel . --no-deps -w dist
+	$(PY) -m build --outdir dist

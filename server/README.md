@@ -20,6 +20,7 @@
 | `demos/DEMO.md` | a manuscript for six demonstrations; every claim checked by `demos/scenarios.py` |
 | `demos/hasse.py` | draws records as Hasse diagrams (`--records DIR` for a store's records) |
 | `CONFORMANCE.md` | every rule with its source in the books, the server's own choices, the gaps |
+| `PYPI.md` | the text shown with the package on PyPI |
 | `data/` | the default store: named records, one JSON file each |
 
 ## Run

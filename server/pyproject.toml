@@ -6,13 +6,25 @@ build-backend = "setuptools.build_meta"
 name = "registrum-mcp"
 dynamic = ["version"]
 description = "An MCP server for a register and a partially ordered record: who claimed what, what each had seen, and what still stands"
-readme = "README.md"
+readme = "PYPI.md"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Set Lonnert" }]
 requires-python = ">=3.10"
 dependencies = []
-keywords = ["mcp", "provenance", "partial order", "representation", "audit"]
+keywords = ["mcp", "provenance", "partial order", "representation", "audit", "multi-agent", "shared memory"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Repository = "https://github.com/Feyerabend/registrum"
+Paper = "https://doi.org/10.17613/f8wrb-dqr13"
 
 [project.scripts]
 registrum = "registrum.__main__:main"
