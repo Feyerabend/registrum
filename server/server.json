@@ -7,7 +7,7 @@
   "packages": [
     {
       "registryType": "pypi",
-      "identifier": "registrum",
+      "identifier": "registrum-mcp",
       "version": "0.2.0",
       "runtimeHint": "uvx",
       "transport": { "type": "stdio" },
