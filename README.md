@@ -33,7 +33,22 @@ themselves are not included.
 
 ## Run
 
-Python 3.10 or later, standard library only. Nothing outside this repository is needed.
+Python 3.10 or later, standard library only. To use the server, install it from
+[PyPI](https://pypi.org/project/registrum-mcp/):
+
+```bash
+pip install registrum-mcp
+```
+
+To connect it to Claude Code:
+
+```bash
+claude mcp add registrum -- registrum
+```
+
+The package called `registrum` on PyPI is another project.
+
+To run the checks, from this repository. Nothing outside it is needed:
 
 ```bash
 cd server && make test

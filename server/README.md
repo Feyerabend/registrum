@@ -61,8 +61,18 @@ To connect it to Claude Code, from this folder:
 claude mcp add registrum -e "PYTHONPATH=$PWD" -- python3 -m registrum --store-dir "$PWD/data"
 ```
 
-For other clients, copy `.mcp.json.example` and put in the paths. `pyproject.toml` and `server.json` are
-ready for a package and for the MCP Registry. Neither has been published.
+For other clients, copy `.mcp.json.example` and put in the paths.
+
+The server is also on PyPI, as [registrum-mcp](https://pypi.org/project/registrum-mcp/), and can be used
+without this folder:
+
+```bash
+pip install registrum-mcp
+```
+
+The command is then `registrum`, and the records are kept in `~/.registrum/data`. The package called
+`registrum` on PyPI is another project. `server.json` is ready for the MCP Registry, where the server has not
+been entered.
 
 ## Before using it with an agent
 
