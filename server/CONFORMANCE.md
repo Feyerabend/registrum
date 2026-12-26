@@ -121,7 +121,10 @@ Volume IV's reading of a partial order, which is ported from Volume IV's own mac
    orchestrator's option, both of which an agent with a shell could reach if it disobeyed its
    brief. Under isolation entries are named by opaque ids (a hash of the entry number with a
    salt kept in the record), and numbers are refused as input, so gaps in an author's own
-   numbering no longer show that others wrote in between. The orchestrator gets the ids of the
+   numbering no longer show that others wrote in between. The residue in a dry run (item 11) names
+   its writers by the same ids. A server started with `--as AUTHOR` refuses every call that
+   names another author, so an agent that has only the server's tools cannot write, ask or read
+   the record as somebody else. The orchestrator gets the ids of the
    entries it hands on with `--show-ids`. The gate of Thm 4.6(1) reads only the act's own past, so a
    refusal reveals nothing unseen.
 10. **A closed 'no' is explained.** When `ask` or `infer_from_absence` finds CLO[rho] not live over

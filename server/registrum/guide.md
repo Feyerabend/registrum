@@ -214,8 +214,9 @@ read the packets who has not seen your table of phases.
 7. **Run it again** as `lake-2` and `lake-3`. One run shows what can happen, not whether it happens again.
    Nothing kept with a run is ever overwritten: to start over, take a new number.
 
-Isolation is kept by the server's answers. It does not stop an agent that writes under another author's name or
-reads the files in the store. The brief forbids both. Afterwards, check in the record that every entry has
+Isolation is kept by the server's answers. Start one server for each author, with `--as AUTHOR`, and a call in
+another author's name is refused. That does not stop an agent with a shell, which can start a server or use the
+command line in another name, or read the files in the store. The brief forbids all of this. Afterwards, check in the record that every entry has
 the author it should.
 
 ## 9. Read the result
@@ -264,6 +265,7 @@ local server can use it:
 | `REGISTRUM_DATA` | `--store-dir` | the records, one JSON file each | `~/.registrum/data` |
 | `REGISTRUM_CASES` | `--cases` | the cases | `~/.registrum/cases` |
 | `REGISTRUM_OUT` | `--out` | saved reports | `~/.registrum/out` |
+| `REGISTRUM_AUTHOR` | `--as` | the one author the server writes for; a call naming another is refused | any author |
 
 `--memory` keeps the records in memory only. Several servers, the command line and the web page may
 work on the same folder at once.

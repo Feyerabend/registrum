@@ -291,6 +291,33 @@ def isolation_hides_numbering():
           r.get("recorded") and r["entry"]["spec"]["entry"] == e0, str(r))
 
 
+def isolation_hides_numbers_in_a_residue():
+    """What an act would settle or leave names the writers by id under isolation (§4.9, §4.11)."""
+    import re
+    for isolated in (False, True):
+        s = Service()
+        s.isolated, s.salt = isolated, "test"
+        w = lambda kind, a, **k: s.act({"kind": kind, "author": a, **k})["entry"]["entry"]  # noqa: E731
+        e0 = w("register", "A", object="x", content="p")
+        w("register", "Z", object="z", content="p")   # nobody attends it
+        w("attend", "B", entry=e0)
+        w("attend", "C", entry=e0)
+        r = w("register", "C", object="x", content="p")
+        g = w("give_up", "B", object="x", content="p")
+        w("attend", "D", entry=r)
+        w("attend", "D", entry=g)
+        dry = lambda **k: s.act({"kind": "register", "author": "D", **k}, dry_run=True)  # noqa: E731
+        pair = [f"pair x⟨p⟩: maximal writers [{r}, {g}] disagree"]
+        settle, leave = dry(object="x", content="p"), dry(object="y", content="p")
+        how = "by id under isolation" if isolated else "by number in an open record"
+        check(f"residue: would_settle and would_leave name the writers {how}",
+              settle["would_settle"] == pair and leave["would_leave"] == pair, str((settle, leave)))
+        if isolated:
+            told = settle["would_settle"] + settle["would_leave"] + settle["would_open"] + leave["would_leave"]
+            check("residue: under isolation no entry is given by number",
+                  not re.search(r"[\[ ]\d+[,\]]", " ".join(told)), str(told))
+
+
 def refused_give_up_over_residue_is_explained():
     """A give-up cannot settle a residue that holds a give-up (Vol. IV Prop. 7.4 (1)): the refusal says why (§4.12)."""
     s = Service()
@@ -500,6 +527,7 @@ if __name__ == "__main__":
     closed_no_is_explained()
     dry_run_says_what_it_settles()
     isolation_hides_numbering()
+    isolation_hides_numbers_in_a_residue()
     refused_give_up_over_residue_is_explained()
     depends_on_v_names_what_to_reestablish_after()
     concurrent_give_ups_are_explained()

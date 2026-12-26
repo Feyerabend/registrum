@@ -423,14 +423,14 @@ class Record:
                 why[f] = "struck in the cascade: " + "; ".join(w)
         return kept, why
 
-    def residue(self, Q: Iterable[int]) -> list[str]:
-        """Thm 5.11: what is left unsettled over Q."""
+    def residue(self, Q: Iterable[int], name=str) -> list[str]:
+        """Thm 5.11: what is left unsettled over Q. `name` says how an entry is written."""
         Q = list(Q)
         out = []
         for p in sorted(self.pairs(Q)):
             if self.pair_verdict(p, Q) == RESIDUE:
                 X = [i for i in Q if p in self.items[i].act.deposits + self.items[i].act.gives_up]
-                out.append(f"pair {fmt_pair(p)}: maximal writers {sorted(self.maximal(X))} disagree")
+                out.append(f"pair {fmt_pair(p)}: maximal writers [{', '.join(str(name(i)) for i in sorted(self.maximal(X)))}] disagree")
         for name, lic in LICENCES.items():
             v = self.licence_verdict(lic, Q)
             if v in (UNDECIDED, DEPENDS_V):

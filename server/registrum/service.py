@@ -276,9 +276,10 @@ class Service:
         only an act above the side it overrules settles; Cor. 7.2: attending does not."""
         r2 = dataclasses.replace(self.rec, items=list(self.rec.items))
         new = r2.append(act, dict(spec)).idx
-        if self.isolated:
-            before = self.rec.residue(sorted(down))
-            after = r2.residue(sorted(set(down) | {new}))
+        if self.isolated:  # by id; the act has no id until it is recorded, and its number would show how many others wrote
+            name = lambda i: "this act" if i == new else self.eid(i)  # noqa: E731
+            before = self.rec.residue(sorted(down), name)
+            after = r2.residue(sorted(set(down) | {new}), name)
             over = "your own past"
         else:
             before = self.rec.residue(self.rec.effective()[0])

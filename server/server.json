@@ -20,7 +20,8 @@
       "environmentVariables": [
         { "name": "REGISTRUM_DATA", "description": "Folder of records (default ~/.registrum/data)", "format": "filepath", "isRequired": false },
         { "name": "REGISTRUM_CASES", "description": "Folder of cases, for reports (default ~/.registrum/cases)", "format": "filepath", "isRequired": false },
-        { "name": "REGISTRUM_OUT", "description": "Folder for saved reports (default ~/.registrum/out)", "format": "filepath", "isRequired": false }
+        { "name": "REGISTRUM_OUT", "description": "Folder for saved reports (default ~/.registrum/out)", "format": "filepath", "isRequired": false },
+        { "name": "REGISTRUM_AUTHOR", "description": "The one author this server writes for; a call naming another is refused (default any)", "isRequired": false }
       ]
     }
   ]

@@ -196,6 +196,33 @@ with tempfile.TemporaryDirectory() as tmp:
     alone = json.dumps(call(st, "register", {**z, "author": "B", "object": "o", "content": "q", "dry_run": True}))
     ok("an answer to one author does not show that another wrote", "kept" not in alone and "attacked" not in alone)
 
+# ----------------------------------------------- a server started for one author
+
+with tempfile.TemporaryDirectory() as tmp:
+    st = Store(tmp, out=tmp)
+    st.use("i", isolated=True)
+    q, act = Server(st, "A"), dict(record="i", object="o", content="p")
+    was = open(os.path.join(tmp, "i.json"), "rb").read()
+    no = [tool(q, "register", author="B", **act), tool(q, "ask", author="B", **act), tool(q, "record", record="i", author="B"),
+          tool(q, "register", _modern=True, author="B", **act)]
+    ok("a call in another author's name is refused", all(r["isError"] and "started for the author A" in r["content"][0]["text"] for r in no), no)
+    ok("and nothing is recorded", open(os.path.join(tmp, "i.json"), "rb").read() == was)
+    ok("a call that names no author is refused", tool(q, "register", **act)["isError"])
+    r = tool(q, "register", author="A", **act)["structuredContent"]
+    ok("a call in its own author's name goes through", r["recorded"] and r["entry"]["author"] == "A", r)
+    b = call(st, "register", {**act, "author": "B", "content": "q"})["entry"]["entry"]
+    r = tool(q, "uptake", record="i", author="A", from_author="B", object="o", content="q", issuing_entry=b)
+    ok("another author may still be named as the one taken up", not r["isError"], r)
+    ok("a server started for no author takes any", not tool(Server(st), "register", author="B", record="i", object="o2", content="p")["isError"])
+
+    def start(*a, **e):
+        line = json.dumps({"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": "register", "arguments": {
+            "author": "B", "object": "o", "content": "p"}}}).encode() + b"\n"
+        return subprocess.run([sys.executable, "-m", "registrum", "--memory", *a], input=line, capture_output=True, env={**env(), **e}, timeout=60)
+    ok("--as and REGISTRUM_AUTHOR fix the author", all(json.loads(p.stdout)["result"]["isError"] for p in (start("--as", "A"), start(REGISTRUM_AUTHOR="A"))))
+    ok("--as goes before REGISTRUM_AUTHOR", not json.loads(start("--as", "B", REGISTRUM_AUTHOR="A").stdout)["result"]["isError"])
+    ok("a name that no author can have stops the server", start("--as", "not a name").returncode == 2)
+
 # ------------------------------------------------------------------ the page
 
 with tempfile.TemporaryDirectory() as tmp:

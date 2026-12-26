@@ -15,9 +15,11 @@ import json
 import os
 import sys
 import traceback
+from typing import Optional
 
 from . import __version__
 from . import tools as T
+from .content import Malformed, object_term
 from .core import Refused
 from .service import Service
 from .store import Store, default_dir
@@ -99,8 +101,9 @@ class Problem(Exception):
 
 
 class Server:
-    def __init__(self, store: Store):
-        self.store = store
+    def __init__(self, store: Store, author: Optional[str] = None):
+        """`author`: the only author this server takes acts, questions and readings for, fixed by whoever starts it."""
+        self.store, self.author = store, object_term(author) if author else None
 
     # ------------------------------------------------------------------ messages
 
@@ -210,6 +213,7 @@ class Server:
         if not isinstance(name, str):
             raise Problem(BAD_PARAMS, "name must be the name of a tool")
         try:
+            self.own(params.get("arguments"))
             r = call(self.store, name, params.get("arguments"), named=modern)
         except T.UnknownTool:
             raise Problem(BAD_PARAMS, f"unknown tool {name!r}")
@@ -221,6 +225,13 @@ class Server:
         if isinstance(r, str):
             return {"content": [{"type": "text", "text": r}], "isError": False}
         return {"content": [{"type": "text", "text": json.dumps(r, ensure_ascii=False, indent=1)}], "structuredContent": r, "isError": False}
+
+    def own(self, args) -> None:
+        """Refuse a call in another author's name. Refused, not corrected: an act meant for one author must not be
+        recorded as another's."""
+        who = args.get("author") if isinstance(args, dict) else None
+        if self.author and isinstance(who, str) and who.strip() != self.author:
+            raise T.ToolError(f"this server was started for the author {self.author}, not {who!r}; nothing was recorded")
 
     def resource(self, uri, modern: bool) -> tuple[str, str]:
         if uri in DOCS:
@@ -270,8 +281,14 @@ def store_of(o) -> Store:
 def main(argv=None):
     ap = options(argparse.ArgumentParser(prog="registrum", description="The MCP server, on stdio."))
     ap.add_argument("--memory", action="store_true", help="keep the records in memory only: they are gone when the server stops")
+    ap.add_argument("--as", dest="author", metavar="AUTHOR", default=os.environ.get("REGISTRUM_AUTHOR"),
+                    help="the one author this server writes for; a call naming another is refused (REGISTRUM_AUTHOR, else any)")
     ap.add_argument("--version", action="version", version=f"registrum {__version__}")
-    server = Server(store_of(ap.parse_args(argv)))
+    o = ap.parse_args(argv)
+    try:
+        server = Server(store_of(o), o.author)
+    except Malformed as e:
+        ap.error(f"the author (--as or REGISTRUM_AUTHOR): {e}")
     # stdout carries messages and nothing else: whatever is printed by mistake goes to stderr
     out, sys.stdout = sys.stdout.buffer, sys.stderr
     try:
